@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:37:00.343037+01:00",
+ "generated_at": "2026-12-02T01:36:00.359770+01:00",
  "window_days": 7,
  "favourites": [],
  "favourite_boost": 0,
@@ -5505,6 +5505,147 @@
    }
   },
   {
+   "id": "fd-560673",
+   "competition": "Premier League",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-05T16:00:00+01:00",
+   "day": "2026-12-05",
+   "home": "Manchester United",
+   "away": "Coventry City",
+   "score": 51,
+   "base": 46.8,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "4.3 goals per game lately · Manchester United usually finish 7th: under par · Evenly matched",
+   "story_sides": {
+    "home": [
+     "5.0 goals per game lately",
+     "Usually finish 7th: under par"
+    ],
+    "away": [
+     "3.6 goals per game lately"
+    ],
+    "both": [
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.467,
+     "points": 11.7
+    },
+    "stakes": {
+     "value": 0.318,
+     "points": 6.4,
+     "kind": "stakes_relegation"
+    },
+    "entertainment": {
+     "value": 1.0,
+     "points": 15.0,
+     "kind": "entertainment",
+     "reason": "4.3 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.735,
+     "points": 3.7,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "par_under",
+     "reason": "Manchester United usually finish 7th: under par"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Manchester United": 19,
+    "Coventry City": 14
+   },
+   "forms": {
+    "Manchester United": [
+     [
+      "W",
+      "3-2",
+      "Roma"
+     ],
+     [
+      "D",
+      "4-4",
+      "Aston Villa"
+     ],
+     [
+      "L",
+      "0-4",
+      "Liverpool"
+     ],
+     [
+      "D",
+      "2-2",
+      "Sporting CP"
+     ],
+     [
+      "L",
+      "0-4",
+      "Brentford"
+     ]
+    ],
+    "Coventry City": [
+     [
+      "W",
+      "3-1",
+      "Sunderland"
+     ],
+     [
+      "L",
+      "1-3",
+      "Everton"
+     ],
+     [
+      "W",
+      "3-2",
+      "Crystal Palace"
+     ],
+     [
+      "L",
+      "0-3",
+      "Leeds United"
+     ],
+     [
+      "W",
+      "2-0",
+      "Ipswich Town"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401879210",
+    "league": "eng.1",
+    "teams": [
+     "360",
+     "388"
+    ],
+    "us_tv": []
+   }
+  },
+  {
    "id": "fd-558506",
    "competition": "Serie A",
    "stage": "REGULAR_SEASON",
@@ -6057,147 +6198,6 @@
     "teams": [
      "179",
      "160"
-    ],
-    "us_tv": []
-   }
-  },
-  {
-   "id": "fd-560673",
-   "competition": "Premier League",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-05T16:00:00+01:00",
-   "day": "2026-12-05",
-   "home": "Manchester United",
-   "away": "Coventry City",
-   "score": 49,
-   "base": 44.7,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "4.2 goals per game lately · Manchester United usually finish 7th: under par · Evenly matched",
-   "story_sides": {
-    "home": [
-     "5.0 goals per game lately",
-     "Usually finish 7th: under par"
-    ],
-    "away": [
-     "3.4 goals per game lately"
-    ],
-    "both": [
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.367,
-     "points": 9.2
-    },
-    "stakes": {
-     "value": 0.318,
-     "points": 6.4,
-     "kind": "stakes_relegation"
-    },
-    "entertainment": {
-     "value": 1.0,
-     "points": 15.0,
-     "kind": "entertainment",
-     "reason": "4.2 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.815,
-     "points": 4.1,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 1.0,
-     "points": 10.0,
-     "kind": "par_under",
-     "reason": "Manchester United usually finish 7th: under par"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Manchester United": 19,
-    "Coventry City": 14
-   },
-   "forms": {
-    "Manchester United": [
-     [
-      "W",
-      "3-2",
-      "Roma"
-     ],
-     [
-      "D",
-      "4-4",
-      "Aston Villa"
-     ],
-     [
-      "L",
-      "0-4",
-      "Liverpool"
-     ],
-     [
-      "D",
-      "2-2",
-      "Sporting CP"
-     ],
-     [
-      "L",
-      "0-4",
-      "Brentford"
-     ]
-    ],
-    "Coventry City": [
-     [
-      "L",
-      "0-1",
-      "Fulham"
-     ],
-     [
-      "W",
-      "3-1",
-      "Sunderland"
-     ],
-     [
-      "L",
-      "1-3",
-      "Everton"
-     ],
-     [
-      "W",
-      "3-2",
-      "Crystal Palace"
-     ],
-     [
-      "L",
-      "0-3",
-      "Leeds United"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401879210",
-    "league": "eng.1",
-    "teams": [
-     "360",
-     "388"
     ],
     "us_tv": []
    }
@@ -7899,287 +7899,6 @@
    }
   },
   {
-   "id": "fd-560668",
-   "competition": "Premier League",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-01T21:00:00+01:00",
-   "day": "2026-12-01",
-   "home": "Coventry City",
-   "away": "Ipswich Town",
-   "score": 44,
-   "base": 40.2,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "3.2 goals per game lately · Luke Woolfenden faces his former club · Evenly matched",
-   "story_sides": {
-    "home": [
-     "3.4 goals per game lately",
-     "Luke Woolfenden faces his former club"
-    ],
-    "away": [
-     "3.0 goals per game lately"
-    ],
-    "both": [
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.3,
-     "points": 7.5
-    },
-    "stakes": {
-     "value": 0.318,
-     "points": 6.4,
-     "kind": "stakes_relegation"
-    },
-    "entertainment": {
-     "value": 0.8,
-     "points": 12.0,
-     "kind": "entertainment",
-     "reason": "3.2 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.857,
-     "points": 4.3,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 1.0,
-     "points": 10.0,
-     "kind": "revenge",
-     "reason": "Luke Woolfenden faces his former club"
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Coventry City": 14,
-    "Ipswich Town": 16
-   },
-   "forms": {
-    "Coventry City": [
-     [
-      "L",
-      "0-1",
-      "Fulham"
-     ],
-     [
-      "W",
-      "3-1",
-      "Sunderland"
-     ],
-     [
-      "L",
-      "1-3",
-      "Everton"
-     ],
-     [
-      "W",
-      "3-2",
-      "Crystal Palace"
-     ],
-     [
-      "L",
-      "0-3",
-      "Leeds United"
-     ]
-    ],
-    "Ipswich Town": [
-     [
-      "D",
-      "1-1",
-      "Nottingham Forest"
-     ],
-     [
-      "D",
-      "2-2",
-      "Hull City"
-     ],
-     [
-      "L",
-      "1-2",
-      "AFC Bournemouth"
-     ],
-     [
-      "L",
-      "0-2",
-      "Tottenham Hotspur"
-     ],
-     [
-      "D",
-      "2-2",
-      "Aston Villa"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401879221",
-    "league": "eng.1",
-    "teams": [
-     "388",
-     "373"
-    ],
-    "us_tv": [
-     "USA Net",
-     "Universo"
-    ]
-   }
-  },
-  {
-   "id": "fd-560674",
-   "competition": "Premier League",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-05T16:00:00+01:00",
-   "day": "2026-12-05",
-   "home": "Leeds United",
-   "away": "Ipswich Town",
-   "score": 43,
-   "base": 39.6,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Leeds United usually finish 17th: punching above their weight · 2.6 goals per game lately",
-   "story_sides": {
-    "home": [
-     "Usually finish 17th: punching above their weight",
-     "2.2 goals per game lately"
-    ],
-    "away": [
-     "3.0 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.433,
-     "points": 10.8
-    },
-    "stakes": {
-     "value": 0.318,
-     "points": 6.4,
-     "kind": "stakes_europe"
-    },
-    "entertainment": {
-     "value": 0.65,
-     "points": 9.8,
-     "kind": "entertainment",
-     "reason": "2.6 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.529,
-     "points": 2.6
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 1.0,
-     "points": 10.0,
-     "kind": "par_over",
-     "reason": "Leeds United usually finish 17th: punching above their weight"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Leeds United": 7,
-    "Ipswich Town": 16
-   },
-   "forms": {
-    "Leeds United": [
-     [
-      "D",
-      "0-0",
-      "Sunderland"
-     ],
-     [
-      "L",
-      "0-2",
-      "AFC Bournemouth"
-     ],
-     [
-      "W",
-      "1-0",
-      "Tottenham Hotspur"
-     ],
-     [
-      "W",
-      "4-1",
-      "Chelsea"
-     ],
-     [
-      "W",
-      "3-0",
-      "Coventry City"
-     ]
-    ],
-    "Ipswich Town": [
-     [
-      "D",
-      "1-1",
-      "Nottingham Forest"
-     ],
-     [
-      "D",
-      "2-2",
-      "Hull City"
-     ],
-     [
-      "L",
-      "1-2",
-      "AFC Bournemouth"
-     ],
-     [
-      "L",
-      "0-2",
-      "Tottenham Hotspur"
-     ],
-     [
-      "D",
-      "2-2",
-      "Aston Villa"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401879211",
-    "league": "eng.1",
-    "teams": [
-     "357",
-     "373"
-    ],
-    "us_tv": []
-   }
-  },
-  {
    "id": "fd-558813",
    "competition": "Eredivisie",
    "stage": "REGULAR_SEASON",
@@ -8460,6 +8179,143 @@
     "teams": [
      "3822",
      "21581"
+    ],
+    "us_tv": []
+   }
+  },
+  {
+   "id": "fd-560674",
+   "competition": "Premier League",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-05T16:00:00+01:00",
+   "day": "2026-12-05",
+   "home": "Leeds United",
+   "away": "Ipswich Town",
+   "score": 42,
+   "base": 38.7,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Leeds United usually finish 17th: punching above their weight · 2.6 goals per game lately",
+   "story_sides": {
+    "home": [
+     "Usually finish 17th: punching above their weight",
+     "2.2 goals per game lately"
+    ],
+    "away": [
+     "3.0 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.4,
+     "points": 10.0
+    },
+    "stakes": {
+     "value": 0.318,
+     "points": 6.4,
+     "kind": "stakes_europe"
+    },
+    "entertainment": {
+     "value": 0.65,
+     "points": 9.8,
+     "kind": "entertainment",
+     "reason": "2.6 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.502,
+     "points": 2.5
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "par_over",
+     "reason": "Leeds United usually finish 17th: punching above their weight"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Leeds United": 7,
+    "Ipswich Town": 16
+   },
+   "forms": {
+    "Leeds United": [
+     [
+      "D",
+      "0-0",
+      "Sunderland"
+     ],
+     [
+      "L",
+      "0-2",
+      "AFC Bournemouth"
+     ],
+     [
+      "W",
+      "1-0",
+      "Tottenham Hotspur"
+     ],
+     [
+      "W",
+      "4-1",
+      "Chelsea"
+     ],
+     [
+      "W",
+      "3-0",
+      "Coventry City"
+     ]
+    ],
+    "Ipswich Town": [
+     [
+      "D",
+      "2-2",
+      "Hull City"
+     ],
+     [
+      "L",
+      "1-2",
+      "AFC Bournemouth"
+     ],
+     [
+      "L",
+      "0-2",
+      "Tottenham Hotspur"
+     ],
+     [
+      "D",
+      "2-2",
+      "Aston Villa"
+     ],
+     [
+      "L",
+      "0-2",
+      "Coventry City"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401879211",
+    "league": "eng.1",
+    "teams": [
+     "357",
+     "373"
     ],
     "us_tv": []
    }
@@ -12369,144 +12225,144 @@
  ],
  "warnings": [],
  "crests": {
-  "Everton": "https://crests.football-data.org/62.png",
-  "Como": "https://crests.football-data.org/7397.png",
-  "SC Freiburg": "https://crests.football-data.org/17.png",
-  "Casa Pia": "https://crests.football-data.org/6618.png",
-  "Estoril Praia": "https://crests.football-data.org/582.png",
-  "FC Augsburg": "https://crests.football-data.org/16.png",
-  "Liverpool": "https://crests.football-data.org/64.png",
-  "Valencia": "https://crests.football-data.org/95.png",
-  "SC Heerenveen": "https://crests.football-data.org/673.png",
-  "Sassuolo": "https://crests.football-data.org/471.png",
-  "FC Groningen": "https://crests.football-data.org/677.png",
-  "Lorient": "https://crests.football-data.org/525.png",
-  "1. FC Köln": "https://crests.football-data.org/1.png",
+  "Juventus": "https://crests.football-data.org/109.png",
+  "Celta Vigo": "https://crests.football-data.org/558.png",
   "SC Cambuur": "https://crests.football-data.org/1909.png",
-  "ADO Den Haag": "https://crests.football-data.org/680.png",
-  "Moreirense": "https://crests.football-data.org/583.png",
-  "Atlético Madrid": "https://crests.football-data.org/78.png",
+  "Santa Clara": "https://crests.football-data.org/5530.png",
+  "Leeds United": "https://crests.football-data.org/341.png",
+  "Fortuna Sittard": "https://crests.football-data.org/1920.png",
+  "Rayo Vallecano": "https://crests.football-data.org/87.png",
+  "Parma": "https://crests.football-data.org/112.png",
+  "Le Havre": "https://crests.football-data.org/533.png",
+  "Go Ahead Eagles": "https://crests.football-data.org/718.png",
+  "Club Brugge": "https://crests.football-data.org/851.png",
+  "Elche": "https://crests.football-data.org/285.png",
+  "Excelsior": "https://crests.football-data.org/670.png",
+  "Elversberg": "https://crests.football-data.org/719.png",
+  "Gil Vicente": "https://crests.football-data.org/5533.png",
+  "Arsenal": "https://crests.football-data.org/57.png",
+  "Sevilla": "https://crests.football-data.org/559.png",
+  "Galatasaray": "https://crests.football-data.org/610.png",
+  "Alverca": "https://crests.football-data.org/7822.png",
+  "Auxerre": "https://crests.football-data.org/519.png",
+  "Willem II": "https://crests.football-data.org/672.png",
+  "Monaco": "https://crests.football-data.org/548.png",
+  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
+  "Borussia Mönchengladbach": "https://crests.football-data.org/18.png",
+  "Ajax": "https://crests.football-data.org/678.png",
   "Angers": "https://crests.football-data.org/532.png",
+  "Hull City": "https://crests.football-data.org/322.png",
+  "Strasbourg": "https://crests.football-data.org/576.png",
+  "Real Sociedad": "https://crests.football-data.org/92.png",
+  "Osasuna": "https://crests.football-data.org/79.png",
+  "Coventry City": "https://crests.football-data.org/1076.png",
+  "Inter": "https://crests.football-data.org/108.png",
   "Mainz": "https://crests.football-data.org/15.png",
+  "Viking": "https://crests.football-data.org/5720.png",
+  "Liverpool": "https://crests.football-data.org/64.png",
+  "Estoril Praia": "https://crests.football-data.org/582.png",
+  "Eintracht Frankfurt": "https://crests.football-data.org/19.png",
+  "Werder Bremen": "https://crests.football-data.org/12.png",
+  "Rennes": "https://crests.football-data.org/529.png",
+  "Nottingham Forest": "https://crests.football-data.org/351.png",
+  "Troyes": "https://crests.football-data.org/531.png",
+  "PEC Zwolle": "https://crests.football-data.org/684.png",
+  "Moreirense": "https://crests.football-data.org/583.png",
+  "Brest": "https://crests.football-data.org/512.png",
+  "Slavia Praha": "https://crests.football-data.org/930.png",
+  "Nice": "https://crests.football-data.org/522.png",
+  "Levante": "https://crests.football-data.org/88.png",
+  "ADO Den Haag": "https://crests.football-data.org/680.png",
+  "Amadora": "https://crests.football-data.org/9136.png",
+  "SC Paderborn": "https://crests.football-data.org/29.png",
+  "Deportivo La Coruña": "https://crests.football-data.org/560.png",
+  "Marseille": "https://crests.football-data.org/516.png",
+  "Athletic Club": "https://crests.football-data.org/77.png",
+  "Casa Pia": "https://crests.football-data.org/6618.png",
+  "Málaga": "https://crests.football-data.org/84.png",
+  "RB Leipzig": "https://crests.football-data.org/721.png",
+  "Atalanta": "https://crests.football-data.org/102.png",
+  "Vitória SC": "https://crests.football-data.org/5543.png",
+  "Bologna": "https://crests.football-data.org/103.png",
+  "Fiorentina": "https://crests.football-data.org/99.png",
+  "Napoli": "https://crests.football-data.org/113.png",
+  "Venezia": "https://crests.football-data.org/454.png",
+  "Barcelona": "https://crests.football-data.org/81.png",
+  "Lecce": "https://crests.football-data.org/5890.png",
+  "Roma": "https://crests.football-data.org/100.png",
+  "Lens": "https://crests.football-data.org/546.png",
+  "Newcastle United": "https://crests.football-data.org/67.png",
+  "FC Groningen": "https://crests.football-data.org/677.png",
+  "Schalke 04": "https://crests.football-data.org/6.png",
+  "Chelsea": "https://crests.football-data.org/61.png",
+  "Torino": "https://crests.football-data.org/586.png",
+  "AC Milan": "https://crests.football-data.org/98.png",
+  "Nacional": "https://crests.football-data.org/5529.png",
+  "Famalicão": "https://crests.football-data.org/5531.png",
+  "Borussia Dortmund": "https://crests.football-data.org/4.png",
+  "Toulouse": "https://crests.football-data.org/511.png",
+  "Lyon": "https://crests.football-data.org/523.png",
+  "Bayern Munich": "https://crests.football-data.org/5.png",
+  "Como": "https://crests.football-data.org/7397.png",
+  "PAE AEK": "https://crests.football-data.org/1899.png",
+  "Genoa": "https://crests.football-data.org/107.png",
+  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
+  "Sparta Rotterdam": "https://crests.football-data.org/6806.png",
+  "Crystal Palace": "https://crests.football-data.org/354.png",
+  "Ipswich Town": "https://crests.football-data.org/349.png",
+  "Lorient": "https://crests.football-data.org/525.png",
+  "FC Twente": "https://crests.football-data.org/666.png",
+  "Racing Santander": "https://crests.football-data.org/5335.png",
+  "Feyenoord": "https://crests.football-data.org/675.png",
+  "Arouca": "https://crests.football-data.org/712.png",
+  "Espanyol": "https://crests.football-data.org/80.png",
+  "NEC": "https://crests.football-data.org/1915.png",
+  "Real Madrid": "https://crests.football-data.org/86.png",
+  "Hoffenheim": "https://crests.football-data.org/2.png",
+  "Alavés": "https://crests.football-data.org/263.png",
+  "Manchester City": "https://crests.football-data.org/65.png",
+  "Fulham": "https://crests.football-data.org/63.png",
+  "1. FC Köln": "https://crests.football-data.org/1.png",
+  "Marítimo": "https://crests.football-data.org/5575.png",
+  "Paris FC": "https://crests.football-data.org/1045.png",
+  "Cagliari": "https://crests.football-data.org/104.png",
+  "Monza": "https://crests.football-data.org/5911.png",
+  "Manchester United": "https://crests.football-data.org/66.png",
+  "Utrecht": "https://crests.football-data.org/676.png",
+  "Sassuolo": "https://crests.football-data.org/471.png",
+  "Everton": "https://crests.football-data.org/62.png",
+  "Sporting CP": "https://crests.football-data.org/498.png",
+  "Rio Ave": "https://crests.football-data.org/496.png",
+  "Real Betis": "https://crests.football-data.org/90.png",
+  "Braga": "https://crests.football-data.org/5613.png",
+  "SC Freiburg": "https://crests.football-data.org/17.png",
+  "Benfica": "https://crests.football-data.org/1903.png",
   "VfB Stuttgart": "https://crests.football-data.org/10.png",
+  "PSV": "https://crests.football-data.org/674.png",
+  "FC Augsburg": "https://crests.football-data.org/16.png",
   "Le Mans": "https://crests.football-data.org/535.png",
   "Porto": "https://crests.football-data.org/503.png",
-  "Brest": "https://crests.football-data.org/512.png",
-  "Levante": "https://crests.football-data.org/88.png",
-  "Borussia Dortmund": "https://crests.football-data.org/4.png",
-  "PSV": "https://crests.football-data.org/674.png",
-  "Viking": "https://crests.football-data.org/5720.png",
-  "Nottingham Forest": "https://crests.football-data.org/351.png",
-  "Arsenal": "https://crests.football-data.org/57.png",
-  "Parma": "https://crests.football-data.org/112.png",
-  "Willem II": "https://crests.football-data.org/672.png",
-  "Real Sociedad": "https://crests.football-data.org/92.png",
-  "Marítimo": "https://crests.football-data.org/5575.png",
-  "FC Twente": "https://crests.football-data.org/666.png",
-  "Toulouse": "https://crests.football-data.org/511.png",
-  "Paris Saint-Germain": "https://crests.football-data.org/524.png",
-  "Torino": "https://crests.football-data.org/586.png",
-  "Sporting CP": "https://crests.football-data.org/498.png",
-  "Hamburger SV": "https://crests.football-data.org/7.png",
-  "Lille": "https://crests.football-data.org/521.png",
-  "Famalicão": "https://crests.football-data.org/5531.png",
-  "Sevilla": "https://crests.football-data.org/559.png",
-  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
-  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
-  "Cagliari": "https://crests.football-data.org/104.png",
-  "Lens": "https://crests.football-data.org/546.png",
-  "Vitória SC": "https://crests.football-data.org/5543.png",
-  "Udinese": "https://crests.football-data.org/115.png",
-  "Excelsior": "https://crests.football-data.org/670.png",
-  "Manchester United": "https://crests.football-data.org/66.png",
-  "Aston Villa": "https://crests.football-data.org/58.png",
-  "Nacional": "https://crests.football-data.org/5529.png",
-  "Utrecht": "https://crests.football-data.org/676.png",
-  "Gil Vicente": "https://crests.football-data.org/5533.png",
-  "Hull City": "https://crests.football-data.org/322.png",
-  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
-  "Fulham": "https://crests.football-data.org/63.png",
-  "Benfica": "https://crests.football-data.org/1903.png",
-  "Le Havre": "https://crests.football-data.org/533.png",
-  "Galatasaray": "https://crests.football-data.org/610.png",
-  "Roma": "https://crests.football-data.org/100.png",
-  "Braga": "https://crests.football-data.org/5613.png",
-  "Ipswich Town": "https://crests.football-data.org/349.png",
-  "Lyon": "https://crests.football-data.org/523.png",
-  "Acad. Viseu": "https://crests.football-data.org/5527.png",
-  "Eintracht Frankfurt": "https://crests.football-data.org/19.png",
-  "Villarreal": "https://crests.football-data.org/94.png",
-  "Genoa": "https://crests.football-data.org/107.png",
-  "Napoli": "https://crests.football-data.org/113.png",
-  "Troyes": "https://crests.football-data.org/531.png",
-  "Borussia Mönchengladbach": "https://crests.football-data.org/18.png",
-  "Sparta Rotterdam": "https://crests.football-data.org/6806.png",
-  "Fiorentina": "https://crests.football-data.org/99.png",
-  "Club Brugge": "https://crests.football-data.org/851.png",
-  "Celta Vigo": "https://crests.football-data.org/558.png",
-  "RB Leipzig": "https://crests.football-data.org/721.png",
-  "Real Madrid": "https://crests.football-data.org/86.png",
-  "Bayer Leverkusen": "https://crests.football-data.org/3.png",
-  "Telstar": "https://crests.football-data.org/1912.png",
-  "Crystal Palace": "https://crests.football-data.org/354.png",
-  "Schalke 04": "https://crests.football-data.org/6.png",
-  "Arouca": "https://crests.football-data.org/712.png",
-  "Alavés": "https://crests.football-data.org/263.png",
-  "Amadora": "https://crests.football-data.org/9136.png",
-  "Bologna": "https://crests.football-data.org/103.png",
+  "Atlético Madrid": "https://crests.football-data.org/78.png",
   "Sabah FK": "https://crests.football-data.org/10233.png",
-  "Monaco": "https://crests.football-data.org/548.png",
-  "Inter": "https://crests.football-data.org/108.png",
-  "Bayern Munich": "https://crests.football-data.org/5.png",
-  "Brentford": "https://crests.football-data.org/402.png",
-  "PEC Zwolle": "https://crests.football-data.org/684.png",
-  "Coventry City": "https://crests.football-data.org/1076.png",
-  "Rio Ave": "https://crests.football-data.org/496.png",
-  "Paris FC": "https://crests.football-data.org/1045.png",
-  "Frosinone": "https://crests.football-data.org/470.png",
-  "Ajax": "https://crests.football-data.org/678.png",
-  "NEC": "https://crests.football-data.org/1915.png",
-  "Nice": "https://crests.football-data.org/522.png",
-  "Málaga": "https://crests.football-data.org/84.png",
+  "Paris Saint-Germain": "https://crests.football-data.org/524.png",
+  "Valencia": "https://crests.football-data.org/95.png",
   "Union Berlin": "https://crests.football-data.org/28.png",
-  "Espanyol": "https://crests.football-data.org/80.png",
-  "Marseille": "https://crests.football-data.org/516.png",
-  "Rennes": "https://crests.football-data.org/529.png",
-  "Newcastle United": "https://crests.football-data.org/67.png",
+  "Acad. Viseu": "https://crests.football-data.org/5527.png",
   "Getafe": "https://crests.football-data.org/82.png",
-  "Elche": "https://crests.football-data.org/285.png",
-  "Chelsea": "https://crests.football-data.org/61.png",
-  "Strasbourg": "https://crests.football-data.org/576.png",
-  "Atalanta": "https://crests.football-data.org/102.png",
-  "SC Paderborn": "https://crests.football-data.org/29.png",
-  "Leeds United": "https://crests.football-data.org/341.png",
+  "Brentford": "https://crests.football-data.org/402.png",
+  "Lille": "https://crests.football-data.org/521.png",
+  "Telstar": "https://crests.football-data.org/1912.png",
+  "Villarreal": "https://crests.football-data.org/94.png",
+  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
+  "Udinese": "https://crests.football-data.org/115.png",
+  "Aston Villa": "https://crests.football-data.org/58.png",
   "AZ": "https://crests.football-data.org/682.png",
-  "Lazio": "https://crests.football-data.org/110.png",
+  "SC Heerenveen": "https://crests.football-data.org/673.png",
   "Sunderland": "https://crests.football-data.org/71.png",
-  "PAE AEK": "https://crests.football-data.org/1899.png",
-  "Slavia Praha": "https://crests.football-data.org/930.png",
-  "Athletic Club": "https://crests.football-data.org/77.png",
-  "Real Betis": "https://crests.football-data.org/90.png",
-  "Go Ahead Eagles": "https://crests.football-data.org/718.png",
-  "Lecce": "https://crests.football-data.org/5890.png",
-  "Elversberg": "https://crests.football-data.org/719.png",
-  "Osasuna": "https://crests.football-data.org/79.png",
-  "Deportivo La Coruña": "https://crests.football-data.org/560.png",
-  "Racing Santander": "https://crests.football-data.org/5335.png",
-  "Juventus": "https://crests.football-data.org/109.png",
-  "Feyenoord": "https://crests.football-data.org/675.png",
-  "Manchester City": "https://crests.football-data.org/65.png",
-  "Fortuna Sittard": "https://crests.football-data.org/1920.png",
-  "Monza": "https://crests.football-data.org/5911.png",
-  "Barcelona": "https://crests.football-data.org/81.png",
-  "Venezia": "https://crests.football-data.org/454.png",
-  "Santa Clara": "https://crests.football-data.org/5530.png",
-  "Rayo Vallecano": "https://crests.football-data.org/87.png",
-  "Alverca": "https://crests.football-data.org/7822.png",
-  "Hoffenheim": "https://crests.football-data.org/2.png",
-  "AC Milan": "https://crests.football-data.org/98.png",
-  "Auxerre": "https://crests.football-data.org/519.png",
-  "Werder Bremen": "https://crests.football-data.org/12.png"
+  "Frosinone": "https://crests.football-data.org/470.png",
+  "Lazio": "https://crests.football-data.org/110.png",
+  "Hamburger SV": "https://crests.football-data.org/7.png",
+  "Bayer Leverkusen": "https://crests.football-data.org/3.png"
  },
  "styles": {
   "1. FC Köln": {
