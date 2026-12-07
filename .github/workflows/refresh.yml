@@ -8,6 +8,9 @@ on:
   schedule:
     # Off the hour and half hour, because GitHub delays (or skips) runs set exactly on :00 and :30 when it is busy.
     - cron: "17,47 * * * *"
+  # Redeploy right after a merge, so nobody has to press "Run workflow" by hand.
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
