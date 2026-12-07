@@ -40,7 +40,12 @@ jobs:
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
         run: |
-          python scripts/fetch_fd.py --teams
+          # One retry pass after a pause: the football-data.org free tier sometimes errors or rate-limits.
+          for attempt in 1 2 3; do
+            python scripts/fetch_fd.py --teams && break
+            echo "fetch attempt $attempt failed"; [ "$attempt" = 3 ] && exit 1
+            sleep 90
+          done
           python scripts/fd_teams_flat.py
 
       - name: Fetch Europa and Conference League
