@@ -75,7 +75,7 @@ jobs:
           cp output/matches_ranked.json output/results.json data/broadcasters.json _site/
           python scripts/calendars.py _site/calendars
           python scripts/team_pages.py _site/teams
-          sed -i -E "s/(app\.js|account\.js|style\.css)\"/\1?v=$(git rev-parse --short=7 HEAD)\"/g" _site/index.html
+          sed -i -E "s/(app\.js|account\.js|icons\.js|style\.css)\"/\1?v=$(git rev-parse --short=7 HEAD)\"/g" _site/index.html
 
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

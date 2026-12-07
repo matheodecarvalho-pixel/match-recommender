@@ -155,7 +155,8 @@ function save(key, value) {
 }
 
 function icon(name, extra = "") {
-  return el("span", { class: `icon i-${name}${extra}`, "aria-hidden": "true" });
+  const span = el("span", { class: `icon i-${name}${extra}`, "aria-hidden": "true" });
+  return window.eyeballIcons ? window.eyeballIcons.fill(span) : span;
 }
 
 function el(tag, attrs = {}, ...children) {
