@@ -98,6 +98,14 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 .brand-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
 .brand-link .wordmark { font-size: 1.6rem; }
 .appbar-tools { display: flex; align-items: center; gap: 8px; }
+/* Narrow phones: room for the account button next to country and favourites. */
+@media (max-width: 400px) {
+  .appbar-inner { gap: 8px; }
+  .appbar-tools { gap: 6px; }
+  .brand-link .wordmark { font-size: 1.4rem; }
+  .appbar .tool { padding: 0 8px; }
+  .appbar .tool select { max-width: 5em; }
+}
 .tool { display: flex; align-items: center; gap: 4px; height: 36px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 0.85rem; cursor: pointer; }
 .tool select { border: none; background: transparent; color: var(--ink); font: inherit; max-width: 7.5em; cursor: pointer; }
 .fav-btn { color: var(--gold); font-weight: 600; }
@@ -415,3 +423,16 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .team-pick .quiet { grid-column: 2; font-size: 0.75rem; }
 .crest-gap.small { width: 24px; height: 24px; grid-row: span 2; }
 .retry { width: auto; padding: 10px 20px; }
+
+/* Account (account.js) */
+.acct-btn.on { border-color: var(--accent); background: var(--accent-soft); }
+.acct-form { margin: 12px 0 0; }
+.acct-label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 6px; }
+#acct-email-input, #acct-code {
+  width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); font: inherit; font-size: 16px;  /* 16px: no zoom on iOS */
+}
+#acct-code { letter-spacing: 0.3em; font-variant-numeric: tabular-nums; }
+#acct-status:empty { display: none; }
+.link.danger { color: var(--live); }  /* 5.8:1 on the panel */
+.foot a, #account a { color: inherit; }
