@@ -436,6 +436,10 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 #acct-status:empty { display: none; }
 .link.danger { color: var(--live); }  /* 5.8:1 on the panel */
 .foot a, #account a { color: inherit; }
+.socials { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 16px; margin: 4px 0 0; color: var(--muted); font-size: 0.85rem; }
+.socials a { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); text-decoration: none; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; }
+.socials a:hover { border-color: var(--muted); }
+.foot .socials { justify-content: flex-start; margin-top: 14px; }
 
 /* Icons: inline SVG from icons.js (built from icons/*.svg), drawn in the surrounding text colour. */
 .icon { display: inline-block; flex: none; width: 1.15em; height: 1.15em; vertical-align: -0.2em; }

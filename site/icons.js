@@ -8,6 +8,7 @@
     "competitions": "<path d=\"M8 4h8v5a4 4 0 0 1-8 0z\"/><path d=\"M8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3M12 13v7M8 20h8\"/>",
     "feed": "<path d=\"M4 6h3M11 6h9M4 12h9M17 12h3M4 18h2M10 18h10\"/><circle cx=\"9\" cy=\"6\" r=\"2\"/><circle cx=\"15\" cy=\"12\" r=\"2\"/><circle cx=\"8\" cy=\"18\" r=\"2\"/>",
     "goal": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><polygon points=\"12 7.6 16.18 10.64 14.59 15.56 9.41 15.56 7.82 10.64\"/><path d=\"M12 7.6V3M16.18 10.64l4.38-1.42M14.59 15.56l2.7 3.72M9.41 15.56l-2.7 3.72M7.82 10.64L3.44 9.22\"/>",
+    "instagram": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/>",
     "red-card": "<rect x=\"6\" y=\"3.5\" width=\"12\" height=\"17\" rx=\"2.5\" transform=\"rotate(12 12 12)\" fill=\"currentColor\" stroke=\"none\"/>",
     "star": "<polygon points=\"12 3 14.8 8.8 21 9.6 16.5 14 17.6 20.2 12 17.2 6.4 20.2 7.5 14 3 9.6 9.2 8.8\"/>",
     "style-chaos": "<path d=\"M12 21V3M8.5 6.5L12 3l3.5 3.5M4.5 21V9M1.8 11.7L4.5 9l2.7 2.7M19.5 21V9M16.8 11.7L19.5 9l2.7 2.7\"/>",
@@ -17,6 +18,7 @@
     "style-pragmatic": "<path d=\"M12 4v16M8 20h8M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z\"/>",
     "style-press": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M2 12h4.5M3.8 8.7L6.5 12l-2.7 3.3M22 12h-4.5M20.2 8.7L17.5 12l2.7 3.3\"/>",
     "style": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M12 5v14\"/><circle cx=\"6.5\" cy=\"15.5\" r=\"1\" fill=\"currentColor\"/><circle cx=\"17\" cy=\"15.5\" r=\"1\" fill=\"currentColor\"/><path d=\"M8 12.5c1.5-3.5 4.5-4.2 7.5-3.2M13.2 7.8l2.6 1.4-1.4 2.6\"/>",
+    "tiktok": "<path d=\"M14 3v11.5a4 4 0 1 1-4-4\"/><path d=\"M14 3c.4 2.9 2.3 4.6 5 5\"/>",
     "tv": "<rect x=\"3\" y=\"8\" width=\"18\" height=\"12\" rx=\"3\"/><path d=\"M8 3l4 5 4-5\"/>",
     "yellow-card": "<rect x=\"6\" y=\"3.5\" width=\"12\" height=\"17\" rx=\"2.5\" transform=\"rotate(-12 12 12)\" fill=\"currentColor\" stroke=\"none\"/>"
   };
