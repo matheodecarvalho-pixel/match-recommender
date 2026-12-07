@@ -437,26 +437,11 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .link.danger { color: var(--live); }  /* 5.8:1 on the panel */
 .foot a, #account a { color: inherit; }
 
-/* Icons: one SVG per file in icons/, drawn as a mask so each takes the surrounding text colour. */
-.icon { display: inline-block; flex: none; width: 1.15em; height: 1.15em; vertical-align: -0.2em; background: currentColor;
-  -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+/* Icons: inline SVG from icons.js (built from icons/*.svg), drawn in the surrounding text colour. */
+.icon { display: inline-block; flex: none; width: 1.15em; height: 1.15em; vertical-align: -0.2em; }
+.icon svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .icon.sm { width: 1em; height: 1em; vertical-align: -0.14em; }
-.i-tv { --i: url(icons/tv.svg); }
-.i-star { --i: url(icons/star.svg); }
-.i-account { --i: url(icons/account.svg); }
-.i-feed { --i: url(icons/feed.svg); }
-.i-style { --i: url(icons/style.svg); }
-.i-competitions { --i: url(icons/competitions.svg); }
-.i-chevron-down { --i: url(icons/chevron-down.svg); }
-.i-calendar { --i: url(icons/calendar.svg); }
-.i-goal { --i: url(icons/goal.svg); }
-.i-red-card { --i: url(icons/red-card.svg); color: var(--live); }
-.i-yellow-card { --i: url(icons/yellow-card.svg); color: var(--gold); }
-.i-style-possession { --i: url(icons/style-possession.svg); }
-.i-style-press { --i: url(icons/style-press.svg); }
-.i-style-low_block { --i: url(icons/style-low-block.svg); }
-.i-style-direct { --i: url(icons/style-direct.svg); }
-.i-style-chaos { --i: url(icons/style-chaos.svg); }
-.i-style-pragmatic { --i: url(icons/style-pragmatic.svg); }
+.i-red-card { color: var(--live); }
+.i-yellow-card { color: var(--gold); }
 .fav-btn, .acct-btn, .country-pick { display: inline-flex; align-items: center; gap: 4px; }
 .feed-btn > span:first-child { display: inline-flex; align-items: center; gap: 6px; }

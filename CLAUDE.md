@@ -80,6 +80,7 @@ Rules for scraping: identify the client in the User-Agent, wait at least 4 secon
 - Filter by competition. Favourite teams picker, saved in `localStorage` (wrap in try/catch).
 - Works well on a phone.
 - Use the identity in `brand/BRAND.md`: night background, chalk text, emerald accent, Bricolage Grotesque + Instrument Sans, `brand/logo.svg` in the header, `brand/favicon.svg` as favicon.
+- Icons: one SVG per file in `site/icons/` (rules in `brand/icon-prompts.md`). After adding or editing one, run `python scripts/build_icons.py` to regenerate `site/icons.js`; use it as `<span class="icon i-NAME" aria-hidden="true"></span>` in HTML or `icon("NAME")` in app.js.
 
 ## Build order
 
