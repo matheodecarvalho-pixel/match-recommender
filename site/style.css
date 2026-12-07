@@ -414,3 +414,4 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .team-pick .crest { width: 24px; height: 24px; grid-row: span 2; }
 .team-pick .quiet { grid-column: 2; font-size: 0.75rem; }
 .crest-gap.small { width: 24px; height: 24px; grid-row: span 2; }
+.retry { width: auto; padding: 10px 20px; }
