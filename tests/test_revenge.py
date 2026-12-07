@@ -164,3 +164,17 @@ def test_signal_prefers_player_over_manager(config):
     value, (key, values) = signal_revenge({"revenge": [{"person": "M", "role": "manager"},
                                                        {"person": "P", "role": "player"}]}, cfg)
     assert value == cfg["player"] and values == {"person": "P", "team": None}
+
+
+def test_player_ruled_out_loses_the_flag_but_a_manager_keeps_it(registry, config):
+    from availability import Availability
+    out = Availability({"players": [{"name": "Recent Signing", "until": "2026-12-31"},
+                                    {"name": "The Manager", "until": "2026-12-31"}]})
+    rev = Revenge(SNAPSHOT, registry, {**config["signals"]["revenge"], "transfer_window_months": 18},
+                  availability=out)
+    assert names(rev.flags("Arsenal", "Chelsea", KICKOFF)) == ["The Manager"]
+    # once his absence is over the flag comes back
+    later = Availability({"players": [{"name": "Recent Signing", "until": "2026-10-01"}]})
+    rev = Revenge(SNAPSHOT, registry, {**config["signals"]["revenge"], "transfer_window_months": 18},
+                  availability=later)
+    assert "Recent Signing" in names(rev.flags("Arsenal", "Chelsea", KICKOFF))

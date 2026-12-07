@@ -6,7 +6,7 @@ Run after fetch_fd.py and scrape_europe.py:
 import json, sys
 from datetime import datetime, timedelta, timezone
 
-import euro_results, records, revenge, teams
+import availability, euro_results, records, revenge, teams
 from fd_client import ROOT
 from match_teams import norm
 from score import EUROPE, context, score_match
@@ -51,7 +51,8 @@ def load_inputs(now):
     snapshot = revenge.load_snapshot(OUTPUT / "transfermarkt")
     if snapshot is None:
         warnings.append("No Transfermarkt snapshot: revenge games not flagged")
-    moves = revenge.Revenge(snapshot, registry, config["signals"]["revenge"], warnings)
+    out_list = availability.load(ROOT, now.date(), warnings)
+    moves = revenge.Revenge(snapshot, registry, config["signals"]["revenge"], warnings, out_list)
 
     european = euro_results.load(ROOT, registry)
     stature_path = ROOT / "data" / "club_stature.json"

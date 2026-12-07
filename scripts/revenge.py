@@ -24,8 +24,9 @@ def months_before(day, months):
 
 
 class Revenge:
-    def __init__(self, snapshot, registry, cfg, warnings=None):
+    def __init__(self, snapshot, registry, cfg, warnings=None, availability=None):
         self.cfg = cfg
+        self.availability = availability
         self.squads = {}
         # Opponent ids: teams.csv first (covers clubs outside the 7 leagues), then the snapshot.
         self.tm_ids = {key: tm for tm, key in registry.by_tm.items()}
@@ -53,6 +54,9 @@ class Revenge:
                 if p["transfer"] == "loan" and not self.cfg["include_current_loans"]:
                     continue
                 if since <= date.fromisoformat(p["joined"]) <= kickoff.date():
+                    # A player ruled out (injured or suspended) cannot face his old club: no flag.
+                    if p["role"] == "player" and self.availability and self.availability.is_out(p["name"], kickoff.date()):
+                        continue
                     out.append({"person": p["name"], "role": p["role"], "team": team,
                                 "from": opponent, "joined": p["joined"]})
         return out
