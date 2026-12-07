@@ -169,5 +169,20 @@
 </div>
 
 <script src="app.js"></script>
+<!-- Analytics: Cloudflare Web Analytics (free, no cookies, no fingerprinting, no personal data
+     stored). OFF until a token is set. To turn on: Cloudflare dashboard > Analytics & Logs >
+     Web Analytics > Add a site > www.eyeball.observer, copy the token from the JS snippet
+     (the value of "token"), and paste it between the quotes below. Leave it empty to stay off. -->
+<script>
+(function () {
+  var CF_WEB_ANALYTICS_TOKEN = ""; // <-- PLACEHOLDER: paste your Cloudflare Web Analytics token here
+  if (!CF_WEB_ANALYTICS_TOKEN || location.hostname !== "www.eyeball.observer") return;
+  var s = document.createElement("script");
+  s.defer = true;
+  s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+  s.setAttribute("data-cf-beacon", JSON.stringify({ token: CF_WEB_ANALYTICS_TOKEN }));
+  document.body.appendChild(s);
+})();
+</script>
 </body>
 </html>
