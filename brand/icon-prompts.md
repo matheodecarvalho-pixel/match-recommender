@@ -33,6 +33,9 @@ that looks drawn by one hand, for this brand, and feels at home next to the logo
    Optical size: the icons should look equally heavy side by side.
 4. **Simple enough to read at 16 px:** at most about 5 to 7 strokes, no detail smaller than 2 px,
    with gaps between lines of at least 2 px.
+   Lesson from the first set: on the site these show at about 16 to 18 px. Dots must be at
+   least r=2, arrowheads at least 3 units per side, and no more than three separate parts,
+   or the icon turns to mush.
 5. Geometric and slightly rounded (corner radius about 2 px on rectangles), echoing the logo's
    pentagons and the eye shape where it fits naturally. No text and no letters inside icons.
 6. Football-literate: where an idea can be shown with something from football (a pitch,
