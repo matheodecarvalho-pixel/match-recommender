@@ -111,9 +111,14 @@
       "club_loss": 0.5
     },
     "big_match": {
-      "_how": "How big both clubs are: UEFA 5-year club coefficient. Stature = sqrt(points / points_for_full), capped at 1; the match value is home stature x away stature.",
+      "_how": "How big both clubs are: UEFA 5-year club coefficient. Stature = sqrt(points / points_for_full), capped at 1; the match value is home stature x away stature. European league phase: the current table counts too (see table); the bigger value wins.",
       "points_for_full": 100,
-      "min_value_for_reason": 0.7
+      "min_value_for_reason": 0.7,
+      "table": {
+        "_how": "Standing = 1 in 1st place, falling in a straight line to 0 at places_for_zero. Match value = home standing x away standing, scaled by games played / full_weight_from_games (positions mean little after one game).",
+        "places_for_zero": 24,
+        "full_weight_from_games": 4
+      }
     },
     "par": {
       "_how": "Current league position against the team's usual place (average final position over the last 5 seasons, data/league_history.json). places_start places away scores 0, places_full or more scores 1, in either direction: under par, or punching above their weight. Teams that usually finish in the top title_contender_places also count by points off the top.",
@@ -167,7 +172,8 @@
       "big_match": "Heavyweights: #{home_rank} v #{away_rank} in the UEFA rankings",
       "giant_gap": "{team} {gap} pts off the top: under par",
       "par_under": "{team} usually finish {usual}: under par",
-      "par_over": "{team} usually finish {usual}: punching above their weight"
+      "par_over": "{team} usually finish {usual}: punching above their weight",
+      "big_match_table": "Top of the table: {home_pos} v {away_pos}"
     },
     "_side_templates": "The card splits reasons by team: 'pair' facts give each side its own line (home_x/away_x values become x), 'team' facts go to the side named by team_field. Reasons not listed stay in the middle. 'hidden' facts show no line: the card's form bar already says it.",
     "side_templates": {

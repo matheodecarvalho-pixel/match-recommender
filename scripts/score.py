@@ -162,10 +162,34 @@ def stature(team, clubs, cfg):
     return min(1.0, math.sqrt(club["points"] / cfg["points_for_full"])) if club else 0.0
 
 
+def table_standing(ctx, cfg):
+    """European league phase: how high both teams stand right now, 0-1 (home x away standing).
+    Standing is 1 in 1st place, falling to 0 at `places_for_zero`; damped early in the phase."""
+    t = cfg.get("table")
+    if not t or ctx.get("competition") not in EUROPE or ctx.get("stage") in KNOCKOUT_STAGES or ctx.get("knockout"):
+        return 0.0, None, None
+    table = ctx.get("table") or []
+    home, away = _row(table, ctx["home"]), _row(table, ctx["away"])
+    if not home or not away:
+        return 0.0, None, None
+    stand = lambda r: max(0.0, 1 - (r["position"] - 1) / (t["places_for_zero"] - 1))
+    played = sum(r["played"] for r in table) / len(table)
+    damp = min(1.0, played / t["full_weight_from_games"])
+    return stand(home) * stand(away) * damp, home, away
+
+
 def signal_big_match(ctx, cfg):
-    """Two big clubs: the product of both statures, so one giant against a minnow stays low."""
+    """Two big clubs: the product of both statures, so one giant against a minnow stays low.
+    In the European league phase, two teams high in the table also make a big match: the
+    bigger of the two values counts."""
     clubs = ctx.get("stature") or {}
     value = stature(ctx["home"], clubs, cfg) * stature(ctx["away"], clubs, cfg)
+    table, home, away = table_standing(ctx, cfg)
+    if table > value:
+        if table < cfg["min_value_for_reason"]:
+            return table, None
+        return table, ("big_match_table", {"home_pos": ordinal(home["position"]),
+                                           "away_pos": ordinal(away["position"])})
     if value < cfg["min_value_for_reason"]:
         return value, None
     return value, ("big_match", {"home": ctx["home"], "away": ctx["away"],

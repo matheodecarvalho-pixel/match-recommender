@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 import euro_results, records, revenge, teams
 from fd_client import ROOT
 from match_teams import norm
-from score import context, score_match
+from score import EUROPE, context, score_match
 from stats import CRESTS, PARIS, load_europe, load_fd, team_results
 
 OUTPUT = ROOT / "output"
@@ -58,7 +58,9 @@ def load_inputs(now):
     clubs = json.loads(stature_path.read_text(encoding="utf-8"))["clubs"] if stature_path.exists() else {}
     if not clubs:
         warnings.append("No club_stature.json: big-match signal scores 0")
-    add_other_clubs(clubs, stature_path, matches)
+    missing = add_other_clubs(clubs, stature_path, matches)
+    if missing:
+        warnings.append("No UEFA coefficient (add to data/stature_aliases.json): " + ", ".join(missing))
     history_path = ROOT / "data" / "league_history.json"
     history = json.loads(history_path.read_text(encoding="utf-8"))["leagues"] if history_path.exists() else {}
     add_team_forms(results, registry)
@@ -157,10 +159,16 @@ def add_other_clubs(clubs, path, matches):
     for other in json.loads(path.read_text(encoding="utf-8")).get("others", []):
         for name in other["names"]:
             index.setdefault(name, other)
+    alias_path = path.parent / "stature_aliases.json"
+    aliases = json.loads(alias_path.read_text(encoding="utf-8")) if alias_path.exists() else {}
+    missing = set()
     for team in {t for m in matches for t in (m["home"], m["away"])} - set(clubs):
-        hit = index.get(norm(team))
+        hit = index.get(norm(team)) or index.get(aliases.get(team, ""))
         if hit:
             clubs[team] = {k: hit[k] for k in ("points", "rank", "uefa_name")}
+        elif any(m["competition"] in EUROPE for m in matches if team in (m["home"], m["away"])):
+            missing.add(team)
+    return sorted(missing)
 
 
 def add_team_forms(results, registry):

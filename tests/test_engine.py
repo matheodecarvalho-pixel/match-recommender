@@ -192,6 +192,57 @@ def test_big_match_is_the_product_of_statures(config):
     assert signal_big_match({"home": "X", "away": "Y", "stature": CLUBS}, cfg) == (0.0, None)
 
 
+
+def phase_table(played=6):
+    return [{"team": f"T{i}", "position": i, "played": played, "points": 20 - i} for i in range(1, 37)]
+
+
+def test_european_table_top_two_is_a_big_match(config):
+    # Brighton v Monaco: 1st v 2nd in the Conference League, small UEFA coefficients.
+    cfg = config["signals"]["big_match"]
+    ctx = {"home": "T1", "away": "T2", "stature": CLUBS, "competition": "Conference League",
+           "table": phase_table(), "stage": "LEAGUE_STAGE"}
+    value, story = signal_big_match(ctx, cfg)
+    assert value == pytest.approx(1 - 1 / 23)
+    assert story == ("big_match_table", {"home_pos": "1st", "away_pos": "2nd"})
+    # 1st v 2nd counts more than 3rd v 4th, which counts more than 4th v 7th.
+    third_fourth, _ = signal_big_match({**ctx, "home": "T3", "away": "T4"}, cfg)
+    fourth_seventh, _ = signal_big_match({**ctx, "home": "T4", "away": "T7"}, cfg)
+    assert value > third_fourth > fourth_seventh > 0.5
+
+
+def test_european_table_never_lowers_a_big_club_match(config):
+    cfg = config["signals"]["big_match"]
+    clubs = {**CLUBS, "T30": CLUBS["Giant"], "T31": CLUBS["Giant"]}
+    ctx = {"home": "T30", "away": "T31", "stature": clubs, "competition": "Champions League",
+           "table": phase_table(), "stage": "LEAGUE_STAGE"}
+    value, story = signal_big_match(ctx, cfg)
+    assert value == pytest.approx(1.0) and story[0] == "big_match"
+
+
+def test_european_table_ignored_early_in_knockouts_and_in_leagues(config):
+    cfg = config["signals"]["big_match"]
+    ctx = {"home": "T1", "away": "T2", "stature": CLUBS, "competition": "Conference League",
+           "table": phase_table(played=1), "stage": "LEAGUE_STAGE"}
+    early, story = signal_big_match(ctx, cfg)
+    assert early == pytest.approx((1 - 1 / 23) / 4) and story is None  # one game in: a quarter
+    assert signal_big_match({**ctx, "table": phase_table(), "stage": "QUARTER_FINALS"}, cfg) == (0.0, None)
+    assert signal_big_match({**ctx, "table": phase_table(), "competition": "Ligue 1"}, cfg) == (0.0, None)
+
+
+def test_stature_aliases_fill_uefa_spellings(tmp_path):
+    import json
+    from build import add_other_clubs
+    path = tmp_path / "club_stature.json"
+    path.write_text(json.dumps({"clubs": {}, "others": [
+        {"names": ["crvena zvezda"], "points": 35.5, "rank": 63, "uefa_name": "Crvena Zvezda"}]}))
+    (tmp_path / "stature_aliases.json").write_text(json.dumps({"Red Star Belgrade": "crvena zvezda"}))
+    matches = [{"home": "Red Star Belgrade", "away": "Nowhere FC", "competition": "Europa League"}]
+    clubs = {}
+    missing = add_other_clubs(clubs, path, matches)
+    assert clubs["Red Star Belgrade"]["rank"] == 63
+    assert missing == ["Nowhere FC"]
+
 def par_ctx(position, points, history, leader=30):
     rows = [{"team": f"T{i}", "position": i, "played": 10, "points": leader - i} for i in range(1, 21)]
     rows = [r for r in rows if r["position"] != position] + [{"team": "Club", "position": position, "played": 10, "points": points}]
