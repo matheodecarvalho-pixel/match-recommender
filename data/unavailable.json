@@ -1,0 +1,11 @@
+{
+  "_how": "Players who will miss matches. Each entry needs an 'until' date (last day he is out), so a forgotten entry stops working by itself. Revenge flags and their story lines are dropped for these players. Source in 'reason'. Keep it short: the injuries feed (output/injuries.json) covers the rest once API_FOOTBALL_KEY is set.",
+  "players": [
+    {
+      "name": "Benjamin Sesko",
+      "team": "Manchester United",
+      "until": "2026-12-31",
+      "reason": "Shin injury; SI reported him out for the rest of 2026, back in January (7 Dec 2026)"
+    }
+  ]
+}
