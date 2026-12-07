@@ -478,13 +478,16 @@ function breakdown(m) {
   const rows = shown.map(({ name, b, max }) => {
     const pct = max ? Math.round((b.points / max) * 100) : 0;
     const k = m.parts?.[name] ?? 1;
+    const label = `${b.points}/${max}` + (k !== 1 ? ` ×${k}` : "");
     return el("div", { class: "row" },
       el("div", { class: "lbl" },
         el("span", { class: "name" }, SIGNAL_LABELS[name] || name),
         b.reason && !m.story_sides?.both?.includes(b.reason) ? el("span", { class: "why" }, b.reason) : null),
+      // The points sit inside the bar: chalk on the dark part, night on the filled part.
       el("div", { class: "track", role: "img", "aria-label": `${b.points} of ${max}` },
-        el("div", { class: "fill", style: `width:${pct}%` })),
-      el("span", { class: "pts" }, `${b.points}/${max}`, k !== 1 ? el("small", { class: "mult" }, ` ×${k}`) : null));
+        el("div", { class: "fill", style: `width:${pct}%` }),
+        el("span", { class: "pts" }, label),
+        el("span", { class: "pts on-fill", "aria-hidden": "true", style: `clip-path:inset(0 ${100 - pct}% 0 0)` }, label)));
   });
   const zeroLine = zero.length
     ? el("p", { class: "zero" }, zero.map(({ name, max }) => `${SIGNAL_LABELS[name] || name} 0/${max}`).join(" · "))
@@ -501,7 +504,7 @@ function breakdown(m) {
     return [`${t}: `, icon(name), ` ${label}`];
   });
   return el("div", { class: "breakdown" },
-    styleLine.length ? el("p", { class: "styles-line" }, styleLine.flatMap((s, i) => i ? [" · ", ...s] : s)) : null,
+    styleLine.length ? el("p", { class: "styles-line" }, styleLine.flatMap((s, i) => i ? [el("br"), ...s] : s)) : null,
     rows,
     zeroLine,
     extras.length || tvSource ? el("p", { class: "extras" }, extras.join(" · "), tvSource ? [extras.length ? " · TV: " : "TV: ", tvSource] : null) : null);
