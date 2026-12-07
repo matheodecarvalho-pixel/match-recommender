@@ -208,15 +208,18 @@ function watchLine(m) {
   return w ? el("div", { class: "watch" }, icon("tv", " sm"), " " + w.channels.join(" · ")) : null;
 }
 
+// The channel name is already on the card, so the detail only speaks when there is no listing.
 function watchDetail(m) {
+  if (!country || watchInfo(m)) return null;
   const name = tv?.countries?.[country] || country;
+  return el("p", { class: "watch-detail" }, `No listing for ${m.competition} in ${name}.`);
+}
+
+// Where the channel comes from, as a small link at the end of the breakdown.
+function watchSource(m) {
   const w = watchInfo(m);
-  if (!country) return null;
-  if (!w) return el("p", { class: "watch-detail" }, `No listing for ${m.competition} in ${name}.`);
-  const src = w.source === "ESPN" ? "ESPN" : el("a", { href: w.source, target: "_blank", rel: "noopener" }, "source");
-  return el("p", { class: "watch-detail" },
-    `${w.perMatch ? "On" : "Usually on"} in ${name}: `, el("strong", {}, w.channels.join(", ")),
-    " · ", src);
+  if (!w) return null;
+  return w.source === "ESPN" ? "ESPN" : el("a", { href: w.source, target: "_blank", rel: "noopener" }, "source");
 }
 
 function setupCountry() {
@@ -468,17 +471,25 @@ function ordinal(n) {
 }
 
 function breakdown(m) {
-  const rows = Object.entries(m.breakdown).map(([name, b]) => {
-    const max = data.weights[name];
+  const all = Object.entries(m.breakdown).map(([name, b]) => ({ name, b, max: data.weights[name] }));
+  // A signal with no points and no reason says nothing: one muted line instead of an empty bar.
+  const shown = all.filter(({ b }) => b.points > 0 || b.reason);
+  const zero = all.filter(({ b }) => !(b.points > 0 || b.reason));
+  const rows = shown.map(({ name, b, max }) => {
     const pct = max ? Math.round((b.points / max) * 100) : 0;
     const k = m.parts?.[name] ?? 1;
     return el("div", { class: "row" },
-      el("span", { class: "name" }, SIGNAL_LABELS[name] || name),
+      el("div", { class: "lbl" },
+        el("span", { class: "name" }, SIGNAL_LABELS[name] || name),
+        b.reason && !m.story_sides?.both?.includes(b.reason) ? el("span", { class: "why" }, b.reason) : null),
       el("div", { class: "track", role: "img", "aria-label": `${b.points} of ${max}` },
         el("div", { class: "fill", style: `width:${pct}%` })),
-      el("span", { class: "pts" }, `${b.points}/${max}`, k !== 1 ? el("small", { class: "mult" }, ` ×${k}`) : null),
-      b.reason ? el("span", { class: "why" }, b.reason) : null);
+      el("span", { class: "pts" }, `${b.points}/${max}`, k !== 1 ? el("small", { class: "mult" }, ` ×${k}`) : null));
   });
+  const zeroLine = zero.length
+    ? el("p", { class: "zero" }, zero.map(({ name, max }) => `${SIGNAL_LABELS[name] || name} 0/${max}`).join(" · "))
+    : null;
+  const tvSource = watchSource(m);
   const extras = [];
   if (m.competition_bonus) extras.push(`+${m.competition_bonus} ${m.competition} bonus`);
   if (m.stage_bonus) extras.push(`+${m.stage_bonus} knockout round`);
@@ -492,7 +503,8 @@ function breakdown(m) {
   return el("div", { class: "breakdown" },
     styleLine.length ? el("p", { class: "styles-line" }, styleLine.flatMap((s, i) => i ? [" · ", ...s] : s)) : null,
     rows,
-    extras.length ? el("p", { class: "extras" }, extras.join(" · ")) : null);
+    zeroLine,
+    extras.length || tvSource ? el("p", { class: "extras" }, extras.join(" · "), tvSource ? [extras.length ? " · TV: " : "TV: ", tvSource] : null) : null);
 }
 
 function card(m) {
