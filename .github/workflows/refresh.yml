@@ -16,6 +16,10 @@ permissions:
   id-token: write
 
 # Same group as the daily job, so the two never run at the same time and never fight over the deploy.
+# GitHub keeps one running and one pending run per group, and a newly queued run cancels the pending
+# one. A pending Daily update could only be cancelled if a second refresh were queued while the first
+# still runs; timeout-minutes (25) is below the 30-minute gap between refreshes, so that needs GitHub
+# to fire two delayed refreshes back to back. Keep the timeout under 30 if you change it.
 concurrency:
   group: daily
   cancel-in-progress: false
