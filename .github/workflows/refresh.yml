@@ -1,0 +1,72 @@
+name: Refresh matches
+
+# A lighter run of the daily job, every 30 minutes: fixtures, results, tables and rankings.
+# It does NOT scrape players, UEFA stature, league history or broadcasters (the daily job keeps those).
+# It does NOT commit: it rebuilds from the last committed data and redeploys the site only.
+# Live scores and clocks do not depend on this job: the site reads them from ESPN in the browser.
+on:
+  schedule:
+    # Off the hour and half hour, because GitHub delays (or skips) runs set exactly on :00 and :30 when it is busy.
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Same group as the daily job, so the two never run at the same time and never fight over the deploy.
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests beautifulsoup4 pytest
+
+      - name: Tests
+        run: python -m pytest -q tests
+
+      - name: Fetch football-data.org (8 competitions)
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+        run: |
+          python scripts/fetch_fd.py --teams
+          python scripts/fd_teams_flat.py
+
+      - name: Fetch Europa and Conference League
+        run: python scripts/scrape_europe.py
+
+      - name: Link fixtures to ESPN games (live scores on the site)
+        run: python scripts/espn_ids.py
+
+      - name: Score matches
+        run: python scripts/build.py
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          cp -r site/* _site/
+          cp output/matches_ranked.json output/results.json data/broadcasters.json _site/
+          python scripts/calendars.py _site/calendars
+          python scripts/team_pages.py _site/teams
+          sed -i -E "s/(app\.js|style\.css)\"/\1?v=${GITHUB_SHA::7}\"/g" _site/index.html
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
