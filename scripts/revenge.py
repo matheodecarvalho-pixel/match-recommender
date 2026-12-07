@@ -7,6 +7,8 @@ a club's U21 side never counts as coming from the first team.
 import json
 from datetime import date
 
+import lineups
+
 
 def load_snapshot(folder):
     paths = sorted(folder.glob("squads_*.json"))
@@ -24,9 +26,11 @@ def months_before(day, months):
 
 
 class Revenge:
-    def __init__(self, snapshot, registry, cfg, warnings=None, availability=None):
+    def __init__(self, snapshot, registry, cfg, warnings=None, availability=None, lineups=None):
         self.cfg = cfg
         self.availability = availability
+        self.lineups = lineups or {}  # {match id: names on the published squad lists}
+        self.warnings = warnings
         self.squads = {}
         # Opponent ids: teams.csv first (covers clubs outside the 7 leagues), then the snapshot.
         self.tm_ids = {key: tm for tm, key in registry.by_tm.items()}
@@ -39,7 +43,7 @@ class Revenge:
             self.squads[key] = club["people"]
             self.tm_ids.setdefault(key, club["tm_id"])
 
-    def flags(self, home, away, kickoff):
+    def flags(self, home, away, kickoff, match_id=None):
         """[{'person', 'role', 'team', 'from', 'joined'}] for one match; kickoff is a datetime."""
         since = months_before(kickoff.date(), self.cfg["transfer_window_months"])
         out = []
@@ -56,6 +60,11 @@ class Revenge:
                 if since <= date.fromisoformat(p["joined"]) <= kickoff.date():
                     # A player ruled out (injured or suspended) cannot face his old club: no flag.
                     if p["role"] == "player" and self.availability and self.availability.is_out(p["name"], kickoff.date()):
+                        continue
+                    squad = self.lineups.get(match_id)
+                    if p["role"] == "player" and squad is not None and not lineups.in_squad(p["name"], squad):
+                        if self.warnings is not None:
+                            self.warnings.append(f"Revenge dropped: {p['name']} is not in the squad for {home} v {away}")
                         continue
                     out.append({"person": p["name"], "role": p["role"], "team": team,
                                 "from": opponent, "joined": p["joined"]})

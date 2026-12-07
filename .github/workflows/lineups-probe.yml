@@ -1,0 +1,16 @@
+name: Lineups probe (temporary)
+on:
+  push:
+    branches: [lineups-squad-check]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python scripts/lineups.py --probe 20261125
