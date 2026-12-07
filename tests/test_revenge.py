@@ -178,3 +178,19 @@ def test_player_ruled_out_loses_the_flag_but_a_manager_keeps_it(registry, config
     rev = Revenge(SNAPSHOT, registry, {**config["signals"]["revenge"], "transfer_window_months": 18},
                   availability=later)
     assert "Recent Signing" in names(rev.flags("Arsenal", "Chelsea", KICKOFF))
+
+
+def test_flag_dropped_only_when_a_full_squad_is_published_without_him(registry, config):
+    cfg = {**config["signals"]["revenge"], "transfer_window_months": 18}
+    squad_without = [f"Someone {i}" for i in range(40)]
+    squad_with = squad_without[:-1] + ["Recent Signing"]
+    warnings = []
+    out = Revenge(SNAPSHOT, registry, cfg, warnings, lineups={"m1": squad_without})
+    assert "Recent Signing" not in names(out.flags("Arsenal", "Chelsea", KICKOFF, "m1"))
+    assert any("Recent Signing" in w for w in warnings)
+    # on the list (starter or bench): flag stays. No list for the match: flag stays. Managers never dropped.
+    on_list = Revenge(SNAPSHOT, registry, cfg, lineups={"m1": squad_with})
+    assert "Recent Signing" in names(on_list.flags("Arsenal", "Chelsea", KICKOFF, "m1"))
+    no_list = Revenge(SNAPSHOT, registry, cfg, lineups={"other": squad_without})
+    assert "Recent Signing" in names(no_list.flags("Arsenal", "Chelsea", KICKOFF, "m1"))
+    assert "The Manager" in names(out.flags("Arsenal", "Chelsea", KICKOFF, "m1"))

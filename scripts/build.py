@@ -3,10 +3,10 @@
 Run after fetch_fd.py and scrape_europe.py:
   python scripts/build.py
 """
-import json, sys
+import json, os, sys
 from datetime import datetime, timedelta, timezone
 
-import availability, euro_results, records, revenge, teams
+import availability, euro_results, lineups, records, revenge, teams
 from fd_client import ROOT
 from match_teams import norm
 from score import EUROPE, context, score_match
@@ -52,7 +52,11 @@ def load_inputs(now):
     if snapshot is None:
         warnings.append("No Transfermarkt snapshot: revenge games not flagged")
     out_list = availability.load(ROOT, now.date(), warnings)
-    moves = revenge.Revenge(snapshot, registry, config["signals"]["revenge"], warnings, out_list)
+    squads = {}
+    ids_file = OUTPUT / "espn_ids.json"
+    if os.environ.get("EYEBALL_LINEUPS") and ids_file.exists():  # set by the 30-minute refresh job only
+        squads = lineups.fetch(json.loads(ids_file.read_text(encoding="utf-8")), matches, now, warnings)
+    moves = revenge.Revenge(snapshot, registry, config["signals"]["revenge"], warnings, out_list, squads)
 
     european = euro_results.load(ROOT, registry)
     stature_path = ROOT / "data" / "club_stature.json"
@@ -82,7 +86,7 @@ def score_fixture(m, inp, tables, knockout, chases=True):
     extras = {"knockout": m["competition"] in knockout, "stature": inp["clubs"], "history": inp["history"],
               "record_chases": [c for team in (m["home"], m["away"]) for c in inp["chases"].get(team, [])
                                 if c["competition"] == m["competition"]] if chases else [],
-              "revenge": inp["moves"].flags(m["home"], m["away"], m["kickoff_utc"]),
+              "revenge": inp["moves"].flags(m["home"], m["away"], m["kickoff_utc"], m["id"]),
               "club_revenge": euro_results.club_revenge(m["home"], m["away"], m["kickoff_utc"], inp["european"],
                                                         inp["elims"], config["signals"]["revenge"]),
               "european_meetings": inp["meetings"].get("-".join(str(i) for i in sorted(m["fd_ids"])))

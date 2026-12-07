@@ -68,7 +68,9 @@ jobs:
       - name: Link fixtures to ESPN games (live scores on the site)
         run: python scripts/espn_ids.py
 
-      - name: Score matches
+      - name: Score matches (checks the squad lists of matches about to start)
+        env:
+          EYEBALL_LINEUPS: "1"
         run: python scripts/build.py
 
       - name: Assemble site

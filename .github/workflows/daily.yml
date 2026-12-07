@@ -48,11 +48,6 @@ jobs:
           done
           python scripts/fd_teams_flat.py
 
-      - name: Fetch injuries (skipped when API_FOOTBALL_KEY is not set)
-        env:
-          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
-        run: python scripts/fetch_injuries.py
-
       - name: Fetch Europa and Conference League
         run: python scripts/scrape_europe.py
 
