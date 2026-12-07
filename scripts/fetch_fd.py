@@ -144,7 +144,9 @@ def main(with_teams=False):
     endpoints = {"matches": {}, "standings": {}, "scorers": {"limit": 100}}
     if with_teams:
         endpoints["teams"] = {}
-    failures = []
+    # Two lists: the season data the site is built from (fatal if any is missing), and the
+    # cached extras (last season, head-to-heads) that keep their previous copy when a call fails.
+    failures, extras_failed = [], []
     for code, name in COMPETITIONS.items():
         for endpoint, params in endpoints.items():
             try:
@@ -156,12 +158,16 @@ def main(with_teams=False):
             count = len(data.get(endpoint, [])) if endpoint != "standings" else len(data.get("standings", []))
             print(f"{name:18} {endpoint:9} {count}")
     for code in COMPETITIONS:
-        previous_season(client, code, failures)
+        previous_season(client, code, extras_failed)
     if (RAW / "CL_matches.json").exists():
-        head_to_heads(client, failures)
-    next_meetings(client, failures)
+        head_to_heads(client, extras_failed)
+    next_meetings(client, extras_failed)
     save("_fetched_at.json", {"fetched_at": datetime.now(ZoneInfo("Europe/Paris")).isoformat(),
-                              "failures": failures})
+                              "failures": failures + extras_failed})
+    for f in extras_failed:
+        # A missing head-to-head or last season stays as cached (or absent) until the next run:
+        # worth a warning in the log, not a failed run and an undeployed site.
+        print(f"::warning::football-data.org extra skipped: {f}", file=sys.stderr)
     for f in failures:
         print("FAILED:", f, file=sys.stderr)
     return 1 if failures else 0
