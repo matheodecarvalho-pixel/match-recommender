@@ -20,7 +20,7 @@ import requests
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 WINDOW_MINUTES = 150
 MIN_FULL_SQUAD = 32  # both teams together; fewer means ESPN only has the starting XIs, so nothing is concluded
-HEADERS = {"User-Agent": "eyeball.observer (hello via eyeball.observer@gmail.com)"}
+HEADERS = {"User-Agent": "personal-match-recommender/0.1 (personal use)"}
 
 
 def tokens(name):
