@@ -75,7 +75,9 @@ def fetch(espn_ids, matches, now, warnings=None, get=requests.get, sleep=time.sl
 def probe():
     """Print what a finished Champions League match's summary holds, to confirm the parser reads it."""
     day = sys.argv[sys.argv.index("--probe") + 1] if len(sys.argv) > sys.argv.index("--probe") + 1 else "20261125"
-    board = requests.get(f"{BASE}/uefa.champions/scoreboard", params={"dates": day}, headers=HEADERS, timeout=30).json()
+    resp = requests.get(f"{BASE}/uefa.champions/scoreboard", params={"dates": day}, headers=HEADERS, timeout=30)
+    print("scoreboard status", resp.status_code, resp.headers.get("content-type"), resp.text[:200].replace("\n", " "))
+    board = resp.json()
     events = board.get("events") or []
     print(f"{len(events)} events on {day}")
     for ev in events[:2]:
