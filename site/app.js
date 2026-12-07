@@ -78,12 +78,12 @@ const FEED_KEY = "mr.feed";
 // ---------- My Style: how you like football to be played ----------
 
 const STYLE_INFO = {
-  possession: ["🎯", "Possession & control", "Tiki-taka, patient build-up"],
-  press: ["⚡", "High press & transition", "Win it high, attack fast"],
-  low_block: ["🧱", "Low block & counter", "Compact, deep, strike on the break"],
-  direct: ["💪", "Direct & physical", "Long balls, duels, set pieces"],
-  chaos: ["🎢", "All-out attack", "Open games, risks at both ends"],
-  pragmatic: ["♟️", "Pragmatic", "Adapt, control risk, manage the game"],
+  possession: ["style-possession", "Possession & control", "Tiki-taka, patient build-up"],
+  press: ["style-press", "High press & transition", "Win it high, attack fast"],
+  low_block: ["style-low_block", "Low block & counter", "Compact, deep, strike on the break"],
+  direct: ["style-direct", "Direct & physical", "Long balls, duels, set pieces"],
+  chaos: ["style-chaos", "All-out attack", "Open games, risks at both ends"],
+  pragmatic: ["style-pragmatic", "Pragmatic", "Adapt, control risk, manage the game"],
 };
 const STYLE_LEVELS = ["Avoid", "Not really", "Neutral", "Like", "Love"];  // -1 .. 1
 const STYLE_POINTS = 12;   // a match with two teams you love gains up to 12 points
@@ -154,6 +154,10 @@ function save(key, value) {
   window.eyeballAccount?.changed(key);  // signed in: also save to the account (account.js)
 }
 
+function icon(name, extra = "") {
+  return el("span", { class: `icon i-${name}${extra}`, "aria-hidden": "true" });
+}
+
 function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) {
@@ -200,7 +204,7 @@ function watchInfo(m) {
 
 function watchLine(m) {
   const w = watchInfo(m);
-  return w ? el("div", { class: "watch" }, "📺 " + w.channels.join(" · ")) : null;
+  return w ? el("div", { class: "watch" }, icon("tv", " sm"), " " + w.channels.join(" · ")) : null;
 }
 
 function watchDetail(m) {
@@ -399,7 +403,7 @@ async function paintCentre(node) {
   centre.hidden = false;
   const line = ev => el("li", { class: ev.side },
     el("span", { class: "min" }, ev.minute),
-    el("span", {}, (ev.kind === "red" ? "🟥 " : "⚽ ") + ev.who + (["own goal", "pen"].includes(ev.kind) ? ` (${ev.kind})` : "")));
+    el("span", {}, icon(ev.kind === "red" ? "red-card" : "goal", " sm"), " " + ev.who + (["own goal", "pen"].includes(ev.kind) ? ` (${ev.kind})` : "")));
   const stats = await loadStats(m);
   const rows = stats ? STAT_ROWS.filter(([k]) => stats.home[k] != null || stats.away[k] != null).map(([k, label, fmt]) => {
     const f = fmt || (v => v ?? "–");
@@ -425,7 +429,7 @@ function crest(name) {
 
 // A team name with its badge and table position; `after` puts the badge on the right (away side of a result).
 function team(name, after = false, m = null) {
-  const label = isFavourite(name) ? el("span", { class: "fav" }, "★ " + name) : el("span", {}, name);
+  const label = isFavourite(name) ? el("span", { class: "fav" }, icon("star", " sm"), " " + name) : el("span", {}, name);
   const p = m?.positions?.[name];
   const pos = p ? el("span", { class: "pos", title: `${ordinal(p)} in the ${m.competition} table` }, String(p)) : null;
   return el("span", { class: "team" }, after ? [label, pos, crest(name)] : [crest(name), label, pos]);
@@ -453,7 +457,7 @@ function formBar(results) {
 function teamStack(name, m) {
   const p = m?.positions?.[name];
   return el("div", { class: "vs-team" }, crest(name) || el("span", { class: "crest-gap" }),
-    el("span", { class: "vs-name" + (isFavourite(name) ? " fav" : "") }, (isFavourite(name) ? "★ " : "") + name,
+    el("span", { class: "vs-name" + (isFavourite(name) ? " fav" : "") }, ...(isFavourite(name) ? [icon("star", " sm"), " "] : []), name,
       p ? el("span", { class: "pos", title: `${ordinal(p)} in the ${m.competition} table` }, String(p)) : null));
 }
 
@@ -481,11 +485,11 @@ function breakdown(m) {
   if (m.styleBonus?.text) extras.push(m.styleBonus.text);
   if (Object.keys(feed.mults).length) extras.push("Weighted by My Feed");
   const styleLine = [m.home, m.away].filter(t => teamStyles[t]).map(t => {
-    const [icon, label] = STYLE_INFO[teamStyles[t].style];
-    return `${t}: ${icon} ${label}`;
+    const [name, label] = STYLE_INFO[teamStyles[t].style];
+    return [`${t}: `, icon(name), ` ${label}`];
   });
   return el("div", { class: "breakdown" },
-    styleLine.length ? el("p", { class: "styles-line" }, styleLine.join(" · ")) : null,
+    styleLine.length ? el("p", { class: "styles-line" }, styleLine.flatMap((s, i) => i ? [" · ", ...s] : s)) : null,
     rows,
     extras.length ? el("p", { class: "extras" }, extras.join(" · ")) : null);
 }
@@ -789,7 +793,7 @@ function teamPicker(mine) {
   const other = el("button", { type: "button", class: "tm-chip other", onclick: () => { teamPicking = true; renderTeam(); } },
     mine && !favs.includes(mine) ? [crest(mine), mine, " · change"] : "Pick a team");
   return el("div", { class: "tm-picker" },
-    el("p", { class: "hint" }, favs.length ? "Your favourite teams (★). Tap one to open its page." : "Pick your team. Teams you star with ★ also show up here."),
+    el("p", { class: "hint" }, favs.length ? "Your favourite teams. Tap one to open its page." : "Pick your team. Teams you add to your favourites also show up here."),
     el("div", { class: "tm-chips" }, chips, other));
 }
 
@@ -816,7 +820,7 @@ function calendarButtons(row) {
   });
   const only = row.competitions.every(c => EUROPEAN.has(c)) ? " (European matches only: we don't follow its league)" : "";
   return el("details", { class: "tm-cal" },
-    el("summary", {}, "📅 Add the whole season to my calendar"),
+    el("summary", {}, icon("calendar"), " Add the whole season to my calendar"),
     el("p", { class: "hint" }, `Every ${row.team} match this season${only}, with a reminder 1 hour before kickoff. Moved or postponed matches update in your calendar on their own.`),
     el("div", { class: "cal-links" },
       el("a", { class: "cal-link primary", href: webcal(row) }, "Apple Calendar (iPhone, Mac)"),
@@ -838,7 +842,7 @@ function teamHeader(p) {
     el("h2", { class: "tm-name" }, p.team),
     t ? el("p", { class: "tm-place" }, el("strong", {}, ordinal(t.position)), ` in ${p.league} · ${t.points} pts from ${t.played}`) : null,
     formBar(p.form),
-    style ? el("p", { class: "quiet" }, `${style[0]} ${style[1]}`) : null);
+    style ? el("p", { class: "quiet" }, icon(style[0]), ` ${style[1]}`) : null);
 }
 
 function nextMatch(p, row) {
@@ -1088,7 +1092,7 @@ function saveStyle() {
 
 function drawStyleSliders() {
   const box = document.getElementById("style-sliders");
-  box.replaceChildren(...Object.entries(STYLE_INFO).map(([id, [icon, label, hint]]) => {
+  box.replaceChildren(...Object.entries(STYLE_INFO).map(([id, [name, label, hint]]) => {
     const value = myStyle.prefs[id] ?? 0;
     const out = el("output", {}, STYLE_LEVELS[(value + 1) * 2]);
     const input = el("input", { type: "range", min: "-1", max: "1", step: "0.5", "aria-label": label });
@@ -1100,7 +1104,7 @@ function drawStyleSliders() {
       saveStyle();
     });
     return el("div", { class: "slider" },
-      el("div", { class: "slider-head" }, el("strong", {}, `${icon} ${label}`), out),
+      el("div", { class: "slider-head" }, el("strong", {}, icon(name), ` ${label}`), out),
       input, el("span", { class: "hint" }, hint));
   }));
   const clash = document.getElementById("style-clash");
@@ -1134,7 +1138,7 @@ function startStyleQuiz() {
     const profile = top && top[1] > 0 ? STYLE_PROFILES[top[0]] : "The Open Mind";
     myStyle = { prefs, clash, profile };
     saveStyle();
-    const loved = Object.entries(prefs).filter(([, v]) => v > 0).sort((x, y) => y[1] - x[1]).map(([k]) => STYLE_INFO[k][0] + " " + STYLE_INFO[k][1]);
+    const loved = Object.entries(prefs).filter(([, v]) => v > 0).sort((x, y) => y[1] - x[1]).map(([k]) => STYLE_INFO[k][1]);
     const picks = data.matches.map(rescore).filter(m => m.styleBonus.points > 0).sort((x, y) => y.score - x.score).slice(0, 3);
     view.replaceChildren(
       el("p", { class: "quiz-step" }, "Your football style"),
