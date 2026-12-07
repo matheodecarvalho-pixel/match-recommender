@@ -219,12 +219,12 @@
 <script src="app.js"></script>
 <script src="account.js"></script>
 <!-- Analytics: Cloudflare Web Analytics (free, no cookies, no fingerprinting, no personal data
-     stored). OFF until a token is set. To turn on: Cloudflare dashboard > Analytics & Logs >
-     Web Analytics > Add a site > www.eyeball.observer, copy the token from the JS snippet
-     (the value of "token"), and paste it between the quotes below. Leave it empty to stay off. -->
+     stored). Token from Cloudflare dashboard > Web Analytics > www.eyeball.observer. It is public
+     by design (it ships in the page). Only runs on the live hostname, so local testing is not counted.
+     Empty the token to turn it off. -->
 <script>
 (function () {
-  var CF_WEB_ANALYTICS_TOKEN = ""; // <-- PLACEHOLDER: paste your Cloudflare Web Analytics token here
+  var CF_WEB_ANALYTICS_TOKEN = "2a2d5d24e25948dca81eacf234665747";
   if (!CF_WEB_ANALYTICS_TOKEN || location.hostname !== "www.eyeball.observer") return;
   var s = document.createElement("script");
   s.defer = true;
