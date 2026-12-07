@@ -39,3 +39,13 @@ Clean sheets, minutes without conceding, fewest goals conceded, career totals an
 | Last season's Champions League (knockouts included) | football-data.org `competitions/CL/matches?season=<last>` | Fetched once into output/history/ (free tier allows the previous season) |
 | Last 13 months of Europa/Conference League | ESPN scoreboard, one request per month (`dates=YYYYMM`), with round (`season.slug`) and winner flags | Cached in output/europe_history/; a finished month is never refetched |
 | European meetings since 2020 per pair | football-data.org `matches/{id}/head2head` for upcoming Champions League fixtures | Cached in output/h2h_cache.json, refetched only after the pair meets again. Free history starts around 2020. Europa/Conference fixtures can't use it (not in the free tier), so classics are only detected for Champions League matches |
+
+## Transfermarkt on a public site (checked 7 Dec 2026)
+**Status: not confirmed safe. Treat as unresolved until Matheo reads the terms himself.**
+
+- Transfermarkt's current terms of use and robots.txt could **not** be read for this check: automated fetching of transfermarkt.com was refused from the tools used. Nothing below about their wording is assumed or paraphrased from memory.
+- The data is already public: `output/transfermarkt/squads_2026-10-18.json` and `clubs.json` are committed to a public repo, and the site shows revenge lines built from them ("Benjamin Šeško faces his former club"). Each line is a fact (who joined from whom, and when), not copied text, but the snapshot file itself is a bulk extract of their squad pages.
+- The 18 Oct note above says robots.txt allowed `/kader/` and `/mitarbeiter/` at that time. robots.txt is about crawling, not reuse: it does not grant a right to republish.
+- Nothing was changed in the scraper and no new scraping was added.
+
+To decide, read in a browser: transfermarkt.com/intern/anb (terms; look for clauses on automated access, crawlers or data extraction, and on reproducing content) and transfermarkt.com/robots.txt. Options if the terms forbid it: (a) keep the revenge signal but stop committing the raw snapshot (gitignore `output/transfermarkt/`, keep only the derived flags), (b) switch revenge moves to a free source with clear terms (Wikidata has player clubs with dates, CC0), or (c) turn the revenge signal off (it then scores 0, per the rules).

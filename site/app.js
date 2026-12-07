@@ -291,7 +291,7 @@ function dayLabel(iso) {
   const tomorrow = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date(Date.now() + 864e5));
   if (iso === today) return "Today";
   if (iso === tomorrow) return "Tomorrow";
-  return dayFmt.format(new Date(iso + "T12:00:00"));
+  return dayFmt.format(new Date(iso + "T12:00:00Z"));  // noon UTC: the same date in Paris
 }
 
 // ---------- Live scores (ESPN public feed, read straight from the browser) ----------
@@ -331,8 +331,12 @@ function readEvent(e) {
   };
 }
 
+// Runs for as long as the page is open: every 30 s it asks ESPN about the games around kickoff.
+// When none is near (or the tab is hidden) it asks nothing and just checks again later, so a page
+// opened at 18:00 still picks up the 21:00 games.
 async function pollLive() {
-  const wanted = liveCandidates();
+  const wanted = document.hidden ? []
+    : liveCandidates().filter(m => live.get(m.espn.id)?.state !== "post");
   const boards = new Set(wanted.map(m => `${m.espn.league}|${ymd(new Date(m.kickoff_paris))}`));
   await Promise.all([...boards].map(async key => {
     const [league, date] = key.split("|");
@@ -342,9 +346,8 @@ async function pollLive() {
       for (const e of (await r.json()).events || []) live.set(e.id, readEvent(e));
     } catch { /* offline or feed down: keep the last known state */ }
   }));
-  document.querySelectorAll("[data-espn]").forEach(paintLive);
-  const active = wanted.some(m => (live.get(m.espn.id)?.state ?? "pre") !== "post");
-  if (active) setTimeout(pollLive, LIVE_POLL_MS);
+  if (wanted.length) document.querySelectorAll("[data-espn]").forEach(paintLive);
+  setTimeout(pollLive, LIVE_POLL_MS);
 }
 
 function paintLive(node) {
@@ -528,7 +531,10 @@ function render() {
   document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.view === view)));
   if (view === "results") return renderResults();
   if (view === "team") return renderTeam();
-  const matches = data.matches.map(rescore).filter(m => !hidden.has(m.competition));
+  // Days already over drop off even if the last update is older (scheduled runs can be hours late):
+  // finished games live in the Results tab.
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date());
+  const matches = data.matches.map(rescore).filter(m => !hidden.has(m.competition) && m.day >= today);
   const byDay = new Map();
   for (const m of matches) {
     if (!byDay.has(m.day)) byDay.set(m.day, []);
@@ -537,7 +543,9 @@ function render() {
   const root = document.getElementById("days");
   root.replaceChildren();
   if (!matches.length) {
-    root.append(el("p", { class: "empty" }, "No matches for these filters this week."));
+    root.append(el("p", { class: "empty" }, data.matches.some(m => m.day >= today)
+      ? "No matches for these filters this week."
+      : `No matches in the next ${data.window_days} days in these competitions.`));
     return;
   }
   for (const day of [...byDay.keys()].sort()) {
@@ -1179,8 +1187,10 @@ Promise.all([fetchData(), fetchJson(TV_SOURCES)]).then(([d, t]) => {
   Object.assign(teamStyles, d.styles || {});
   setupCountry();
   const when = new Date(d.generated_at);
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date());
+  const upcoming = d.matches.filter(m => m.day >= today).length;
   document.getElementById("updated").textContent =
-    `${d.matches.length} matches in the next ${d.window_days} days · updated ${dayFmt.format(when)}, ${timeFmt.format(when)}`;
+    `${upcoming} match${upcoming === 1 ? "" : "es"} in the next ${d.window_days} days · updated ${dayFmt.format(when)}, ${timeFmt.format(when)}`;
   renderChips();
   setupFavourites();
   setupFeed();
@@ -1190,6 +1200,10 @@ Promise.all([fetchData(), fetchJson(TV_SOURCES)]).then(([d, t]) => {
   render();
   pollLive();
   watchForUpdates(d.generated_at);
-}).catch(err => {
-  document.getElementById("updated").textContent = "Couldn't load matches: " + err.message;
+}).catch(() => {
+  // Offline, or the site is mid-deploy: say so plainly and offer a retry instead of a blank page.
+  document.getElementById("updated").textContent = "Couldn't load this week's matches.";
+  document.getElementById("days").replaceChildren(el("div", { class: "empty" },
+    el("p", {}, "Check your connection, then try again. If it keeps failing, the site is being updated: give it a minute."),
+    el("button", { type: "button", class: "primary retry", onclick: () => location.reload() }, "Try again")));
 });

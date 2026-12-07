@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -90,11 +90,21 @@ jobs:
           # One page of data per team for the My team tab (teams/<team>.json).
           python scripts/team_pages.py _site/teams
           # A new file name for every deploy, so browsers never keep an old app.js or style.css.
-          sed -i -E "s/(app\.js|style\.css)\"/\1?v=${GITHUB_SHA::7}\"/g" _site/index.html
+          sed -i -E "s/(app\.js|style\.css)\"/\1?v=$(git rev-parse --short=7 HEAD)\"/g" _site/index.html
 
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+      # deploy-pages sometimes fails on GitHub's side right after a good upload: "No artifacts
+      # named github-pages were found" (the artifact is not listed yet) or HTTP 500 creating the
+      # deployment. That was 4 of the last 5 failed Daily update runs. One retry after a pause.
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - name: Wait before retrying the deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5

@@ -1,5 +1,43 @@
 /* eyeball brand (brand/BRAND.md): one night theme by design.
    night #0F1A14 · chalk #F2EFE6 · emerald #129A55 · muted #A7B3A9 */
+/* Fonts are served from this site, not Google Fonts, so no visitor's IP reaches Google.
+   Files from Google Fonts (latin + latin-ext subsets), SIL Open Font License: fonts/OFL-*.txt.
+   Instrument Sans is one variable file covering 400-600. */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/bricolage-grotesque-800-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/bricolage-grotesque-800-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("fonts/instrument-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("fonts/instrument-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Contrast (WCAG AA, 4.5:1 for small text): text on emerald or coral is night, not white
+   (white on emerald is 3.6:1); small emerald text on --accent-soft uses #2FBF71 (5.4:1). */
 :root {
   --night: #0F1A14;
   --bg: #0F1A14;
@@ -89,7 +127,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   cursor: pointer;
   white-space: nowrap;
 }
-.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--night); }
 
 .day h2 {
   font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em;
@@ -197,7 +235,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
   padding: 2px 7px; border-radius: 6px;
   background: var(--bar); color: var(--ink);
 }
-.live.on .live-tag { background: var(--live); color: #fff; animation: pulse 2s ease-in-out infinite; }
+.live.on .live-tag { background: var(--live); color: var(--night); animation: pulse 2s ease-in-out infinite; }
 @keyframes pulse { 50% { opacity: 0.6; } }
 @media (prefers-reduced-motion: reduce) { .live.on .live-tag { animation: none; } }
 
@@ -238,7 +276,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .feed-btn.on #feed-name, .feed-btn.on #style-name { color: var(--night); }
 .quiz-cta {
   all: unset; box-sizing: border-box; cursor: pointer; display: grid; gap: 4px; width: 100%;
-  padding: 14px; border-radius: 12px; background: var(--accent); color: #fff;
+  padding: 14px; border-radius: 12px; background: var(--accent); color: var(--night);
 }
 .quiz-cta span { font-size: 0.85rem; opacity: 0.9; }
 .quiz-cta:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
@@ -260,7 +298,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
   border: 1px solid var(--line); background: var(--bg); color: var(--ink);
 }
 .answer:hover { border-color: var(--accent); }
-.primary { font: inherit; font-weight: 650; cursor: pointer; width: 100%; padding: 12px; border: none; border-radius: 10px; background: var(--accent); color: #fff; margin-top: 8px; }
+.primary { font: inherit; font-weight: 650; cursor: pointer; width: 100%; padding: 12px; border: none; border-radius: 10px; background: var(--accent); color: var(--night); margin-top: 8px; }
 .link { all: unset; cursor: pointer; display: block; text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 10px; text-decoration: underline; }
 .profile { font-size: 1.4rem !important; color: var(--accent); }
 .picks { padding-left: 1.2em; margin: 4px 0 8px; }
@@ -311,8 +349,8 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 
 /* Frozen pre-match score on results */
 .interest { margin-left: auto; font-weight: 750; font-variant-numeric: tabular-nums; font-size: 0.8rem;
-  padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
-.interest.must { background: var(--must-soft); color: var(--must); }
+  padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: #2FBF71; }
+.interest.must { background: var(--must-soft); color: #2FBF71; }
 .interest.rec { background: #3a2c12; color: var(--rec); }
 .before { margin: 0 0 10px; font-size: 0.86rem; }
 .quiet.block { display: block; margin-top: 2px; }
@@ -343,7 +381,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .tm-list .interest { margin-left: auto; }
 .block { flex-basis: 100%; }
 .res { display: inline-grid; place-items: center; min-width: 1.6em; height: 1.6em; padding: 0 4px; border-radius: 5px; font-size: 0.72rem; font-weight: 700; color: var(--night); }
-.res.W { background: #2FBF71; } .res.D { background: #B9C2BB; } .res.L { background: #E5534B; color: #fff; }
+.res.W { background: #2FBF71; } .res.D { background: #B9C2BB; } .res.L { background: #E5534B; }
 .tm-tally { display: flex; gap: 6px; align-items: center; margin: 0 0 8px; }
 .tm-when { font-variant-numeric: tabular-nums; min-width: 6.5em; color: var(--muted); }
 .delta { font-weight: 700; font-variant-numeric: tabular-nums; }
@@ -376,3 +414,4 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .team-pick .crest { width: 24px; height: 24px; grid-row: span 2; }
 .team-pick .quiet { grid-column: 2; font-size: 0.75rem; }
 .crest-gap.small { width: 24px; height: 24px; grid-row: span 2; }
+.retry { width: auto; padding: 10px 20px; }
