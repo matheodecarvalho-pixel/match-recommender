@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:07:46.397904+01:00",
+ "generated_at": "2026-12-07T18:45:34.629397+01:00",
  "window_days": 7,
  "favourites": [],
  "favourite_boost": 0,
@@ -473,7 +473,7 @@
    "home": "Lazio",
    "away": "Roma",
    "score": 93,
-   "base": 85.9,
+   "base": 86.0,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -501,8 +501,8 @@
      "reason": "Both teams in form"
     },
     "stakes": {
-     "value": 0.726,
-     "points": 14.5,
+     "value": 0.732,
+     "points": 14.6,
      "kind": "stakes_title",
      "reason": "Title race: 3 pts between them"
     },
@@ -3079,7 +3079,7 @@
      "reason": "Wins in last 5: 1 v 5"
     },
     "stakes": {
-     "value": 0.363,
+     "value": 0.366,
      "points": 7.3,
      "kind": "stakes_title"
     },
@@ -4586,6 +4586,152 @@
    }
   },
   {
+   "id": "fd-558493",
+   "competition": "Serie A",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-13T18:00:00+01:00",
+   "day": "2026-12-13",
+   "home": "Parma",
+   "away": "Fiorentina",
+   "score": 64,
+   "base": 58.5,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Relegation battle · 3.4 goals per game lately · Mateo Pellegrino faces his former club",
+   "story_sides": {
+    "home": [
+     "3.2 goals per game lately"
+    ],
+    "away": [
+     "3.6 goals per game lately",
+     "Mateo Pellegrino faces his former club"
+    ],
+    "both": [
+     "Relegation battle"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.267,
+     "points": 6.7
+    },
+    "stakes": {
+     "value": 0.732,
+     "points": 14.6,
+     "kind": "stakes_relegation",
+     "reason": "Relegation battle"
+    },
+    "entertainment": {
+     "value": 0.85,
+     "points": 12.8,
+     "kind": "entertainment",
+     "reason": "3.4 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.884,
+     "points": 4.4,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "revenge",
+     "reason": "Mateo Pellegrino faces his former club"
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "par_under",
+     "reason": "Fiorentina usually finish 9th: under par"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Parma": 19,
+    "Fiorentina": 17
+   },
+   "forms": {
+    "Parma": [
+     [
+      "W",
+      "3-0",
+      "Atalanta"
+     ],
+     [
+      "L",
+      "1-2",
+      "Bologna"
+     ],
+     [
+      "L",
+      "1-5",
+      "Roma"
+     ],
+     [
+      "L",
+      "0-3",
+      "Frosinone"
+     ],
+     [
+      "L",
+      "0-1",
+      "AC Milan"
+     ]
+    ],
+    "Fiorentina": [
+     [
+      "D",
+      "2-2",
+      "Atalanta"
+     ],
+     [
+      "W",
+      "4-2",
+      "Sassuolo"
+     ],
+     [
+      "D",
+      "2-2",
+      "Juventus"
+     ],
+     [
+      "L",
+      "0-3",
+      "Monza"
+     ],
+     [
+      "L",
+      "0-1",
+      "Udinese"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401874761",
+    "league": "ita.1",
+    "teams": [
+     "115",
+     "109"
+    ],
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
    "id": "fd-575413",
    "competition": "Champions League",
    "stage": "LEAGUE_STAGE",
@@ -5420,152 +5566,6 @@
    "espn": {
     "league": "uefa.europa.conf",
     "id": "401915792",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
-   "id": "fd-558493",
-   "competition": "Serie A",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-13T18:00:00+01:00",
-   "day": "2026-12-13",
-   "home": "Parma",
-   "away": "Fiorentina",
-   "score": 62,
-   "base": 57.0,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Relegation battle · 3.4 goals per game lately · Mateo Pellegrino faces his former club",
-   "story_sides": {
-    "home": [
-     "3.2 goals per game lately"
-    ],
-    "away": [
-     "3.6 goals per game lately",
-     "Mateo Pellegrino faces his former club"
-    ],
-    "both": [
-     "Relegation battle"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.267,
-     "points": 6.7
-    },
-    "stakes": {
-     "value": 0.726,
-     "points": 14.5,
-     "kind": "stakes_relegation",
-     "reason": "Relegation battle"
-    },
-    "entertainment": {
-     "value": 0.85,
-     "points": 12.8,
-     "kind": "entertainment",
-     "reason": "3.4 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.852,
-     "points": 4.3,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 1.0,
-     "points": 10.0,
-     "kind": "revenge",
-     "reason": "Mateo Pellegrino faces his former club"
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.867,
-     "points": 8.7,
-     "kind": "par_under",
-     "reason": "Fiorentina usually finish 9th: under par"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Parma": 19,
-    "Fiorentina": 16
-   },
-   "forms": {
-    "Parma": [
-     [
-      "W",
-      "3-0",
-      "Atalanta"
-     ],
-     [
-      "L",
-      "1-2",
-      "Bologna"
-     ],
-     [
-      "L",
-      "1-5",
-      "Roma"
-     ],
-     [
-      "L",
-      "0-3",
-      "Frosinone"
-     ],
-     [
-      "L",
-      "0-1",
-      "AC Milan"
-     ]
-    ],
-    "Fiorentina": [
-     [
-      "D",
-      "2-2",
-      "Atalanta"
-     ],
-     [
-      "W",
-      "4-2",
-      "Sassuolo"
-     ],
-     [
-      "D",
-      "2-2",
-      "Juventus"
-     ],
-     [
-      "L",
-      "0-3",
-      "Monza"
-     ],
-     [
-      "L",
-      "0-1",
-      "Udinese"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401874761",
-    "league": "ita.1",
-    "teams": [
-     "115",
-     "109"
-    ],
     "us_tv": [
      "Paramount+"
     ]
@@ -7403,6 +7403,150 @@
    }
   },
   {
+   "id": "fd-558503",
+   "competition": "Serie A",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-07T20:45:00+01:00",
+   "day": "2026-12-07",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "score": 54,
+   "base": 49.5,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "3.1 goals per game lately · M'Bala Nzola faces his former club · Fiorentina usually finish 9th: under par",
+   "story_sides": {
+    "home": [
+     "3.6 goals per game lately",
+     "Usually finish 9th: under par"
+    ],
+    "away": [
+     "2.6 goals per game lately",
+     "M'Bala Nzola faces his former club"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.267,
+     "points": 6.7
+    },
+    "stakes": {
+     "value": 0.366,
+     "points": 7.3,
+     "kind": "stakes_relegation"
+    },
+    "entertainment": {
+     "value": 0.775,
+     "points": 11.6,
+     "kind": "entertainment",
+     "reason": "3.1 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.789,
+     "points": 3.9,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "revenge",
+     "reason": "M'Bala Nzola faces his former club"
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "par_under",
+     "reason": "Fiorentina usually finish 9th: under par"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Fiorentina": 17,
+    "Cagliari": 12
+   },
+   "forms": {
+    "Fiorentina": [
+     [
+      "D",
+      "2-2",
+      "Atalanta"
+     ],
+     [
+      "W",
+      "4-2",
+      "Sassuolo"
+     ],
+     [
+      "D",
+      "2-2",
+      "Juventus"
+     ],
+     [
+      "L",
+      "0-3",
+      "Monza"
+     ],
+     [
+      "L",
+      "0-1",
+      "Udinese"
+     ]
+    ],
+    "Cagliari": [
+     [
+      "L",
+      "2-4",
+      "Roma"
+     ],
+     [
+      "L",
+      "1-2",
+      "Lazio"
+     ],
+     [
+      "W",
+      "1-0",
+      "Frosinone"
+     ],
+     [
+      "L",
+      "0-2",
+      "Como"
+     ],
+     [
+      "L",
+      "0-1",
+      "AC Milan"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401875107",
+    "league": "ita.1",
+    "teams": [
+     "109",
+     "2925"
+    ],
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
    "id": "espn-401915486",
    "competition": "Europa League",
    "stage": "league-phase",
@@ -7669,150 +7813,6 @@
    "espn": {
     "league": "uefa.europa",
     "id": "401915490",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
-   "id": "fd-558503",
-   "competition": "Serie A",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-07T20:45:00+01:00",
-   "day": "2026-12-07",
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "score": 53,
-   "base": 48.4,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "3.1 goals per game lately · M'Bala Nzola faces his former club · Fiorentina usually finish 9th: under par",
-   "story_sides": {
-    "home": [
-     "3.6 goals per game lately",
-     "Usually finish 9th: under par"
-    ],
-    "away": [
-     "2.6 goals per game lately",
-     "M'Bala Nzola faces his former club"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.267,
-     "points": 6.7
-    },
-    "stakes": {
-     "value": 0.363,
-     "points": 7.3,
-     "kind": "stakes_relegation"
-    },
-    "entertainment": {
-     "value": 0.775,
-     "points": 11.6,
-     "kind": "entertainment",
-     "reason": "3.1 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.82,
-     "points": 4.1,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 1.0,
-     "points": 10.0,
-     "kind": "revenge",
-     "reason": "M'Bala Nzola faces his former club"
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.867,
-     "points": 8.7,
-     "kind": "par_under",
-     "reason": "Fiorentina usually finish 9th: under par"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Fiorentina": 16,
-    "Cagliari": 12
-   },
-   "forms": {
-    "Fiorentina": [
-     [
-      "D",
-      "2-2",
-      "Atalanta"
-     ],
-     [
-      "W",
-      "4-2",
-      "Sassuolo"
-     ],
-     [
-      "D",
-      "2-2",
-      "Juventus"
-     ],
-     [
-      "L",
-      "0-3",
-      "Monza"
-     ],
-     [
-      "L",
-      "0-1",
-      "Udinese"
-     ]
-    ],
-    "Cagliari": [
-     [
-      "L",
-      "2-4",
-      "Roma"
-     ],
-     [
-      "L",
-      "1-2",
-      "Lazio"
-     ],
-     [
-      "W",
-      "1-0",
-      "Frosinone"
-     ],
-     [
-      "L",
-      "0-2",
-      "Como"
-     ],
-     [
-      "L",
-      "0-1",
-      "AC Milan"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401875107",
-    "league": "ita.1",
-    "teams": [
-     "109",
-     "2925"
-    ],
     "us_tv": [
      "Paramount+"
     ]
@@ -9339,151 +9339,6 @@
    }
   },
   {
-   "id": "fd-558506",
-   "competition": "Serie A",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-07T18:30:00+01:00",
-   "day": "2026-12-07",
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "score": 50,
-   "base": 46.2,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Relegation battle · 2.9 goals per game lately · Jay Idzes faces his former club",
-   "story_sides": {
-    "home": [
-     "2.0 goals per game lately"
-    ],
-    "away": [
-     "3.8 goals per game lately",
-     "Jay Idzes faces his former club"
-    ],
-    "both": [
-     "Relegation battle"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.167,
-     "points": 4.2
-    },
-    "stakes": {
-     "value": 0.726,
-     "points": 14.5,
-     "kind": "stakes_relegation",
-     "reason": "Relegation battle"
-    },
-    "entertainment": {
-     "value": 0.725,
-     "points": 10.9,
-     "kind": "entertainment",
-     "reason": "2.9 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.825,
-     "points": 4.1,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 1.0,
-     "points": 10.0,
-     "kind": "revenge",
-     "reason": "Jay Idzes faces his former club"
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.25,
-     "points": 2.5,
-     "kind": "par_under"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Venezia": 20,
-    "Sassuolo": 17
-   },
-   "forms": {
-    "Venezia": [
-     [
-      "L",
-      "0-2",
-      "Inter"
-     ],
-     [
-      "L",
-      "0-1",
-      "Como"
-     ],
-     [
-      "W",
-      "2-1",
-      "Udinese"
-     ],
-     [
-      "L",
-      "0-4",
-      "Juventus"
-     ],
-     [
-      "D",
-      "0-0",
-      "Bologna"
-     ]
-    ],
-    "Sassuolo": [
-     [
-      "L",
-      "2-6",
-      "Lazio"
-     ],
-     [
-      "L",
-      "2-4",
-      "Fiorentina"
-     ],
-     [
-      "L",
-      "0-3",
-      "Roma"
-     ],
-     [
-      "L",
-      "0-2",
-      "Genoa"
-     ],
-     [
-      "D",
-      "0-0",
-      "Napoli"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401875011",
-    "league": "ita.1",
-    "teams": [
-     "17530",
-     "3997"
-    ],
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
    "id": "espn-401915736",
    "competition": "Conference League",
    "stage": "league-phase",
@@ -10170,6 +10025,296 @@
      "125"
     ],
     "us_tv": []
+   }
+  },
+  {
+   "id": "fd-558497",
+   "competition": "Serie A",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-14T18:30:00+01:00",
+   "day": "2026-12-14",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "score": 49,
+   "base": 44.8,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Wins in last 5: 3 v 2 · 3.7 goals per game lately · Atalanta usually finish 5th: under par",
+   "story_sides": {
+    "home": [
+     "4.2 goals per game lately",
+     "Usually finish 5th: under par"
+    ],
+    "away": [
+     "3.2 goals per game lately"
+    ],
+    "both": [
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.6,
+     "points": 15.0,
+     "kind": "form",
+     "reason": "Wins in last 5: 3 v 2"
+    },
+    "stakes": {
+     "value": 0.366,
+     "points": 7.3,
+     "kind": "stakes_europe"
+    },
+    "entertainment": {
+     "value": 0.925,
+     "points": 13.9,
+     "kind": "entertainment",
+     "reason": "3.7 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.862,
+     "points": 4.3,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.433,
+     "points": 4.3,
+     "kind": "par_under",
+     "reason": "Atalanta usually finish 5th: under par"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Atalanta": 10,
+    "Genoa": 11
+   },
+   "forms": {
+    "Atalanta": [
+     [
+      "W",
+      "1-0",
+      "Monza"
+     ],
+     [
+      "D",
+      "4-4",
+      "Inter"
+     ],
+     [
+      "W",
+      "3-2",
+      "Borac Banja Luka"
+     ],
+     [
+      "W",
+      "2-1",
+      "Lecce"
+     ],
+     [
+      "D",
+      "2-2",
+      "Lazio"
+     ]
+    ],
+    "Genoa": [
+     [
+      "W",
+      "2-1",
+      "Lecce"
+     ],
+     [
+      "L",
+      "1-2",
+      "AC Milan"
+     ],
+     [
+      "W",
+      "2-0",
+      "Sassuolo"
+     ],
+     [
+      "L",
+      "0-4",
+      "Inter"
+     ],
+     [
+      "D",
+      "2-2",
+      "Torino"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401875032",
+    "league": "ita.1",
+    "teams": [
+     "105",
+     "3263"
+    ],
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
+   "id": "fd-558506",
+   "competition": "Serie A",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-07T18:30:00+01:00",
+   "day": "2026-12-07",
+   "home": "Venezia",
+   "away": "Sassuolo",
+   "score": 48,
+   "base": 44.5,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Relegation battle · 2.9 goals per game lately · Jay Idzes faces his former club",
+   "story_sides": {
+    "home": [
+     "2.0 goals per game lately"
+    ],
+    "away": [
+     "3.8 goals per game lately",
+     "Jay Idzes faces his former club"
+    ],
+    "both": [
+     "Relegation battle"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.167,
+     "points": 4.2
+    },
+    "stakes": {
+     "value": 0.732,
+     "points": 14.6,
+     "kind": "stakes_relegation",
+     "reason": "Relegation battle"
+    },
+    "entertainment": {
+     "value": 0.725,
+     "points": 10.9,
+     "kind": "entertainment",
+     "reason": "2.9 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.794,
+     "points": 4.0,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "revenge",
+     "reason": "Jay Idzes faces his former club"
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.083,
+     "points": 0.8,
+     "kind": "par_under"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Venezia": 20,
+    "Sassuolo": 16
+   },
+   "forms": {
+    "Venezia": [
+     [
+      "L",
+      "0-2",
+      "Inter"
+     ],
+     [
+      "L",
+      "0-1",
+      "Como"
+     ],
+     [
+      "W",
+      "2-1",
+      "Udinese"
+     ],
+     [
+      "L",
+      "0-4",
+      "Juventus"
+     ],
+     [
+      "D",
+      "0-0",
+      "Bologna"
+     ]
+    ],
+    "Sassuolo": [
+     [
+      "L",
+      "2-6",
+      "Lazio"
+     ],
+     [
+      "L",
+      "2-4",
+      "Fiorentina"
+     ],
+     [
+      "L",
+      "0-3",
+      "Roma"
+     ],
+     [
+      "L",
+      "0-2",
+      "Genoa"
+     ],
+     [
+      "D",
+      "0-0",
+      "Napoli"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401875011",
+    "league": "ita.1",
+    "teams": [
+     "17530",
+     "3997"
+    ],
+    "us_tv": [
+     "Paramount+"
+    ]
    }
   },
   {
@@ -13000,7 +13145,7 @@
      "points": 9.2
     },
     "stakes": {
-     "value": 0.363,
+     "value": 0.366,
      "points": 7.3,
      "kind": "stakes_europe"
     },
@@ -13142,7 +13287,7 @@
      "reason": "Wins in last 5: 3 v 3"
     },
     "stakes": {
-     "value": 0.363,
+     "value": 0.366,
      "points": 7.3,
      "kind": "stakes_europe"
     },
@@ -13945,149 +14090,6 @@
    }
   },
   {
-   "id": "fd-558492",
-   "competition": "Serie A",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-12T18:00:00+01:00",
-   "day": "2026-12-12",
-   "home": "Lecce",
-   "away": "Sassuolo",
-   "score": 40,
-   "base": 37.1,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Relegation battle · 3.1 goals per game lately · Evenly matched",
-   "story_sides": {
-    "home": [
-     "2.4 goals per game lately"
-    ],
-    "away": [
-     "3.8 goals per game lately"
-    ],
-    "both": [
-     "Relegation battle",
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.167,
-     "points": 4.2
-    },
-    "stakes": {
-     "value": 0.726,
-     "points": 14.5,
-     "kind": "stakes_relegation",
-     "reason": "Relegation battle"
-    },
-    "entertainment": {
-     "value": 0.775,
-     "points": 11.6,
-     "kind": "entertainment",
-     "reason": "3.1 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.857,
-     "points": 4.3,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.25,
-     "points": 2.5,
-     "kind": "par_under"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Lecce": 15,
-    "Sassuolo": 17
-   },
-   "forms": {
-    "Lecce": [
-     [
-      "L",
-      "1-2",
-      "Genoa"
-     ],
-     [
-      "D",
-      "1-1",
-      "Torino"
-     ],
-     [
-      "L",
-      "0-3",
-      "Lazio"
-     ],
-     [
-      "L",
-      "1-2",
-      "Atalanta"
-     ],
-     [
-      "W",
-      "1-0",
-      "Napoli"
-     ]
-    ],
-    "Sassuolo": [
-     [
-      "L",
-      "2-6",
-      "Lazio"
-     ],
-     [
-      "L",
-      "2-4",
-      "Fiorentina"
-     ],
-     [
-      "L",
-      "0-3",
-      "Roma"
-     ],
-     [
-      "L",
-      "0-2",
-      "Genoa"
-     ],
-     [
-      "D",
-      "0-0",
-      "Napoli"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401874982",
-    "league": "ita.1",
-    "teams": [
-     "113",
-     "3997"
-    ],
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
    "id": "fd-559598",
    "competition": "Ligue 1",
    "stage": "REGULAR_SEASON",
@@ -14361,6 +14363,149 @@
     "us_tv": [
      "ESPN Deportes",
      "ESPN+"
+    ]
+   }
+  },
+  {
+   "id": "fd-558492",
+   "competition": "Serie A",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-12T18:00:00+01:00",
+   "day": "2026-12-12",
+   "home": "Lecce",
+   "away": "Sassuolo",
+   "score": 39,
+   "base": 35.6,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Relegation battle · 3.1 goals per game lately · Evenly matched",
+   "story_sides": {
+    "home": [
+     "2.4 goals per game lately"
+    ],
+    "away": [
+     "3.8 goals per game lately"
+    ],
+    "both": [
+     "Relegation battle",
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.167,
+     "points": 4.2
+    },
+    "stakes": {
+     "value": 0.732,
+     "points": 14.6,
+     "kind": "stakes_relegation",
+     "reason": "Relegation battle"
+    },
+    "entertainment": {
+     "value": 0.775,
+     "points": 11.6,
+     "kind": "entertainment",
+     "reason": "3.1 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.888,
+     "points": 4.4,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.083,
+     "points": 0.8,
+     "kind": "par_under"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Lecce": 15,
+    "Sassuolo": 16
+   },
+   "forms": {
+    "Lecce": [
+     [
+      "L",
+      "1-2",
+      "Genoa"
+     ],
+     [
+      "D",
+      "1-1",
+      "Torino"
+     ],
+     [
+      "L",
+      "0-3",
+      "Lazio"
+     ],
+     [
+      "L",
+      "1-2",
+      "Atalanta"
+     ],
+     [
+      "W",
+      "1-0",
+      "Napoli"
+     ]
+    ],
+    "Sassuolo": [
+     [
+      "L",
+      "2-6",
+      "Lazio"
+     ],
+     [
+      "L",
+      "2-4",
+      "Fiorentina"
+     ],
+     [
+      "L",
+      "0-3",
+      "Roma"
+     ],
+     [
+      "L",
+      "0-2",
+      "Genoa"
+     ],
+     [
+      "D",
+      "0-0",
+      "Napoli"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401874982",
+    "league": "ita.1",
+    "teams": [
+     "113",
+     "3997"
+    ],
+    "us_tv": [
+     "Paramount+"
     ]
    }
   },
@@ -15233,7 +15378,7 @@
      "points": 10.8
     },
     "stakes": {
-     "value": 0.363,
+     "value": 0.366,
      "points": 7.3,
      "kind": "stakes_title"
     },
@@ -16342,7 +16487,7 @@
      "points": 5.8
     },
     "stakes": {
-     "value": 0.363,
+     "value": 0.366,
      "points": 7.3,
      "kind": "stakes_relegation"
     },
@@ -16732,192 +16877,193 @@
  ],
  "warnings": [],
  "crests": {
-  "Elche": "https://crests.football-data.org/285.png",
-  "Hoffenheim": "https://crests.football-data.org/2.png",
-  "VfB Stuttgart": "https://crests.football-data.org/10.png",
-  "Lech Poznan": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
-  "AC Milan": "https://crests.football-data.org/98.png",
-  "Rayo Vallecano": "https://crests.football-data.org/87.png",
-  "Pafos": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
   "Club Brugge": "https://crests.football-data.org/851.png",
-  "Casa Pia": "https://crests.football-data.org/6618.png",
-  "CSKA Sofia": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
-  "Udinese": "https://crests.football-data.org/115.png",
-  "Chelsea": "https://crests.football-data.org/61.png",
-  "Amadora": "https://crests.football-data.org/9136.png",
-  "Valencia": "https://crests.football-data.org/95.png",
-  "Lillestrom": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
-  "Union Berlin": "https://crests.football-data.org/28.png",
-  "PSV": "https://crests.football-data.org/674.png",
-  "Kauno Zalgiris": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
-  "FC Thun": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
-  "Riga FC": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
-  "Celta Vigo": "https://crests.football-data.org/558.png",
-  "Sint-Truidense": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
-  "Fortuna Sittard": "https://crests.football-data.org/1920.png",
-  "Atalanta": "https://crests.football-data.org/102.png",
-  "Red Star Belgrade": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
-  "Sabah FK": "https://crests.football-data.org/10233.png",
-  "Lincoln Red Imps": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
-  "Galatasaray": "https://crests.football-data.org/610.png",
-  "Acad. Viseu": "https://crests.football-data.org/5527.png",
-  "Crystal Palace": "https://crests.football-data.org/354.png",
-  "Estoril Praia": "https://crests.football-data.org/582.png",
-  "Liverpool": "https://crests.football-data.org/64.png",
-  "Santa Clara": "https://crests.football-data.org/5530.png",
-  "Alavés": "https://crests.football-data.org/263.png",
-  "SK Brann": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
-  "Ipswich Town": "https://crests.football-data.org/349.png",
-  "Iberia 1999": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
-  "SC Heerenveen": "https://crests.football-data.org/673.png",
-  "Borussia Mönchengladbach": "https://crests.football-data.org/18.png",
-  "NEC": "https://crests.football-data.org/1915.png",
-  "Ararat-Armenia": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
-  "Levski Sofia": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
-  "Napoli": "https://crests.football-data.org/113.png",
-  "Le Havre": "https://crests.football-data.org/533.png",
-  "Gil Vicente": "https://crests.football-data.org/5533.png",
-  "Racing Santander": "https://crests.football-data.org/5335.png",
-  "Benfica": "https://crests.football-data.org/1903.png",
-  "Fiorentina": "https://crests.football-data.org/99.png",
-  "Viktoria Plzen": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
-  "Parma": "https://crests.football-data.org/112.png",
-  "1. FC Köln": "https://crests.football-data.org/1.png",
-  "Ferencvaros": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
-  "Go Ahead Eagles": "https://crests.football-data.org/718.png",
-  "Newcastle United": "https://crests.football-data.org/67.png",
-  "Brest": "https://crests.football-data.org/512.png",
-  "Cagliari": "https://crests.football-data.org/104.png",
-  "Venezia": "https://crests.football-data.org/454.png",
-  "Aston Villa": "https://crests.football-data.org/58.png",
-  "Bologna": "https://crests.football-data.org/103.png",
-  "Anderlecht": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
-  "Sl. Bratislava": "https://crests.football-data.org/7509.png",
-  "Schalke 04": "https://crests.football-data.org/6.png",
-  "RB Leipzig": "https://crests.football-data.org/721.png",
-  "Sassuolo": "https://crests.football-data.org/471.png",
-  "Borussia Dortmund": "https://crests.football-data.org/4.png",
-  "Dinamo Zagreb": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
-  "SC Cambuur": "https://crests.football-data.org/1909.png",
-  "Lorient": "https://crests.football-data.org/525.png",
-  "FC Twente": "https://crests.football-data.org/666.png",
-  "Rio Ave": "https://crests.football-data.org/496.png",
-  "Hamburger SV": "https://crests.football-data.org/7.png",
-  "RB Salzburg": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
-  "Paris Saint-Germain": "https://crests.football-data.org/524.png",
-  "Alverca": "https://crests.football-data.org/7822.png",
-  "Monaco": "https://crests.football-data.org/548.png",
-  "Inter D'Escaldes": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
-  "Juventus": "https://crests.football-data.org/109.png",
-  "Mjällby AIF": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
-  "Mainz": "https://crests.football-data.org/15.png",
-  "Kairat Almaty": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
-  "Sevilla": "https://crests.football-data.org/559.png",
-  "Brentford": "https://crests.football-data.org/402.png",
-  "PAE AEK": "https://crests.football-data.org/1899.png",
-  "Moreirense": "https://crests.football-data.org/583.png",
-  "Marseille": "https://crests.football-data.org/516.png",
-  "Athletic Club": "https://crests.football-data.org/77.png",
-  "Arsenal": "https://crests.football-data.org/57.png",
-  "NK Celje": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
-  "Málaga": "https://crests.football-data.org/84.png",
-  "Lecce": "https://crests.football-data.org/5890.png",
-  "Bayer Leverkusen": "https://crests.football-data.org/3.png",
-  "Excelsior": "https://crests.football-data.org/670.png",
-  "Osasuna": "https://crests.football-data.org/79.png",
-  "Everton": "https://crests.football-data.org/62.png",
-  "F.C. København": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
-  "SC Paderborn": "https://crests.football-data.org/29.png",
-  "Troyes": "https://crests.football-data.org/531.png",
-  "Elversberg": "https://crests.football-data.org/719.png",
-  "Real Madrid": "https://crests.football-data.org/86.png",
-  "FC Nordsjælland": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
-  "Slavia Praha": "https://crests.football-data.org/930.png",
-  "Auxerre": "https://crests.football-data.org/519.png",
-  "SC Freiburg": "https://crests.football-data.org/17.png",
-  "Frosinone": "https://crests.football-data.org/470.png",
-  "Panathinaikos": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
-  "Bodø/Glimt": "https://crests.football-data.org/5721.png",
-  "Olympiacos": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
-  "Eintracht Frankfurt": "https://crests.football-data.org/19.png",
-  "PEC Zwolle": "https://crests.football-data.org/684.png",
-  "Celtic": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-  "Villarreal": "https://crests.football-data.org/94.png",
-  "Shaktar": "https://crests.football-data.org/1887.png",
-  "Sunderland": "https://crests.football-data.org/71.png",
-  "Lille": "https://crests.football-data.org/521.png",
-  "Arouca": "https://crests.football-data.org/712.png",
   "Leeds United": "https://crests.football-data.org/341.png",
-  "Real Sociedad": "https://crests.football-data.org/92.png",
-  "OFI Crete": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
-  "Atlético Madrid": "https://crests.football-data.org/78.png",
-  "Roma": "https://crests.football-data.org/100.png",
-  "Getafe": "https://crests.football-data.org/82.png",
-  "ADO Den Haag": "https://crests.football-data.org/680.png",
-  "Fulham": "https://crests.football-data.org/63.png",
-  "Hajduk Split": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png",
-  "Famalicão": "https://crests.football-data.org/5531.png",
-  "Bayern Munich": "https://crests.football-data.org/5.png",
-  "Como": "https://crests.football-data.org/7397.png",
-  "Viking": "https://crests.football-data.org/5720.png",
-  "Trabzonspor": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-  "Real Betis": "https://crests.football-data.org/90.png",
-  "FC Midtjylland": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
-  "Angers": "https://crests.football-data.org/532.png",
-  "Jagiellonia Bialystok": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
-  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
-  "Rennes": "https://crests.football-data.org/529.png",
-  "Torino": "https://crests.football-data.org/586.png",
-  "Le Mans": "https://crests.football-data.org/535.png",
-  "Vitória SC": "https://crests.football-data.org/5543.png",
-  "Barcelona": "https://crests.football-data.org/81.png",
-  "Sporting CP": "https://crests.football-data.org/498.png",
-  "Torreense": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
-  "Marítimo": "https://crests.football-data.org/5575.png",
-  "Besiktas": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-  "Egnatia": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
-  "Nacional": "https://crests.football-data.org/5529.png",
-  "Werder Bremen": "https://crests.football-data.org/12.png",
+  "RB Leipzig": "https://crests.football-data.org/721.png",
   "LASK": "https://crests.football-data.org/2016.png",
-  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
-  "Braga": "https://crests.football-data.org/5613.png",
-  "AZ": "https://crests.football-data.org/682.png",
-  "Fenerbahçe": "https://crests.football-data.org/613.png",
-  "AGF": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
-  "Lazio": "https://crests.football-data.org/110.png",
-  "Levante": "https://crests.football-data.org/88.png",
-  "Utrecht": "https://crests.football-data.org/676.png",
-  "Borac Banja Luka": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
-  "Manchester City": "https://crests.football-data.org/65.png",
-  "Strasbourg": "https://crests.football-data.org/576.png",
-  "Lyon": "https://crests.football-data.org/523.png",
-  "Deportivo La Coruña": "https://crests.football-data.org/560.png",
-  "Coventry City": "https://crests.football-data.org/1076.png",
-  "Heart of Midlothian": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-  "Willem II": "https://crests.football-data.org/672.png",
-  "Nice": "https://crests.football-data.org/522.png",
-  "KAA Gent": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
-  "Telstar": "https://crests.football-data.org/1912.png",
+  "Casa Pia": "https://crests.football-data.org/6618.png",
+  "Schalke 04": "https://crests.football-data.org/6.png",
   "Universitatea Craiova": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
+  "Shaktar": "https://crests.football-data.org/1887.png",
+  "Estoril Praia": "https://crests.football-data.org/582.png",
+  "Ararat-Armenia": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
+  "Galatasaray": "https://crests.football-data.org/610.png",
   "Ajax": "https://crests.football-data.org/678.png",
-  "Union St.-Gilloise": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
-  "Paris FC": "https://crests.football-data.org/1045.png",
-  "Inter": "https://crests.football-data.org/108.png",
-  "FC Lugano": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
-  "Manchester United": "https://crests.football-data.org/66.png",
-  "Jablonec": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
-  "Feyenoord": "https://crests.football-data.org/675.png",
-  "SK Sturm Graz": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
-  "Toulouse": "https://crests.football-data.org/511.png",
-  "Sparta Prague": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
-  "FC Augsburg": "https://crests.football-data.org/16.png",
-  "FC Groningen": "https://crests.football-data.org/677.png",
-  "Nottingham Forest": "https://crests.football-data.org/351.png",
-  "Hapoel Be'er": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
+  "Hoffenheim": "https://crests.football-data.org/2.png",
+  "F.C. København": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
+  "Monaco": "https://crests.football-data.org/548.png",
+  "Lincoln Red Imps": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
+  "Le Havre": "https://crests.football-data.org/533.png",
   "Porto": "https://crests.football-data.org/503.png",
+  "Torino": "https://crests.football-data.org/586.png",
+  "SC Cambuur": "https://crests.football-data.org/1909.png",
+  "Braga": "https://crests.football-data.org/5613.png",
+  "Paris FC": "https://crests.football-data.org/1045.png",
+  "Crystal Palace": "https://crests.football-data.org/354.png",
+  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
+  "Troyes": "https://crests.football-data.org/531.png",
+  "Viktoria Plzen": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
+  "KAA Gent": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+  "Cagliari": "https://crests.football-data.org/104.png",
+  "Alverca": "https://crests.football-data.org/7822.png",
+  "Levante": "https://crests.football-data.org/88.png",
+  "Inter D'Escaldes": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
+  "Sabah FK": "https://crests.football-data.org/10233.png",
+  "ADO Den Haag": "https://crests.football-data.org/680.png",
+  "Bodø/Glimt": "https://crests.football-data.org/5721.png",
+  "Celta Vigo": "https://crests.football-data.org/558.png",
+  "Le Mans": "https://crests.football-data.org/535.png",
+  "Málaga": "https://crests.football-data.org/84.png",
+  "Willem II": "https://crests.football-data.org/672.png",
+  "Udinese": "https://crests.football-data.org/115.png",
+  "Go Ahead Eagles": "https://crests.football-data.org/718.png",
+  "FC Lugano": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
+  "Bayer Leverkusen": "https://crests.football-data.org/3.png",
+  "OFI Crete": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+  "Ipswich Town": "https://crests.football-data.org/349.png",
+  "Borussia Dortmund": "https://crests.football-data.org/4.png",
+  "Valencia": "https://crests.football-data.org/95.png",
+  "Frosinone": "https://crests.football-data.org/470.png",
+  "Toulouse": "https://crests.football-data.org/511.png",
+  "Rayo Vallecano": "https://crests.football-data.org/87.png",
+  "Hapoel Be'er": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
+  "Brest": "https://crests.football-data.org/512.png",
+  "PAE AEK": "https://crests.football-data.org/1899.png",
+  "FC Twente": "https://crests.football-data.org/666.png",
+  "Kauno Zalgiris": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
+  "Fulham": "https://crests.football-data.org/63.png",
+  "Arouca": "https://crests.football-data.org/712.png",
+  "Fortuna Sittard": "https://crests.football-data.org/1920.png",
+  "Napoli": "https://crests.football-data.org/113.png",
+  "Werder Bremen": "https://crests.football-data.org/12.png",
+  "Deportivo La Coruña": "https://crests.football-data.org/560.png",
+  "Telstar": "https://crests.football-data.org/1912.png",
+  "Venezia": "https://crests.football-data.org/454.png",
+  "SC Freiburg": "https://crests.football-data.org/17.png",
+  "SC Paderborn": "https://crests.football-data.org/29.png",
+  "1. FC Köln": "https://crests.football-data.org/1.png",
+  "Elversberg": "https://crests.football-data.org/719.png",
+  "Auxerre": "https://crests.football-data.org/519.png",
+  "Jablonec": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
+  "Vitória SC": "https://crests.football-data.org/5543.png",
   "KuPS Kuopio": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
+  "NEC": "https://crests.football-data.org/1915.png",
+  "Red Star Belgrade": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
+  "Atlético Madrid": "https://crests.football-data.org/78.png",
+  "SC Heerenveen": "https://crests.football-data.org/673.png",
+  "Santa Clara": "https://crests.football-data.org/5530.png",
+  "Bologna": "https://crests.football-data.org/103.png",
+  "Elche": "https://crests.football-data.org/285.png",
+  "Riga FC": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
+  "Torreense": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
+  "Paris Saint-Germain": "https://crests.football-data.org/524.png",
+  "Sparta Prague": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
+  "FC Thun": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
+  "Union Berlin": "https://crests.football-data.org/28.png",
+  "Marseille": "https://crests.football-data.org/516.png",
+  "Mainz": "https://crests.football-data.org/15.png",
+  "Athletic Club": "https://crests.football-data.org/77.png",
+  "Sint-Truidense": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
+  "Real Madrid": "https://crests.football-data.org/86.png",
+  "Brentford": "https://crests.football-data.org/402.png",
+  "PSV": "https://crests.football-data.org/674.png",
+  "Celtic": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+  "Lille": "https://crests.football-data.org/521.png",
+  "FC Augsburg": "https://crests.football-data.org/16.png",
+  "Como": "https://crests.football-data.org/7397.png",
+  "Alavés": "https://crests.football-data.org/263.png",
+  "Jagiellonia Bialystok": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
+  "AZ": "https://crests.football-data.org/682.png",
+  "Barcelona": "https://crests.football-data.org/81.png",
+  "Heart of Midlothian": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+  "Slavia Praha": "https://crests.football-data.org/930.png",
+  "Feyenoord": "https://crests.football-data.org/675.png",
+  "Sevilla": "https://crests.football-data.org/559.png",
+  "Kairat Almaty": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
+  "Racing Santander": "https://crests.football-data.org/5335.png",
+  "Hamburger SV": "https://crests.football-data.org/7.png",
+  "Marítimo": "https://crests.football-data.org/5575.png",
+  "AGF": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
+  "Sassuolo": "https://crests.football-data.org/471.png",
+  "Roma": "https://crests.football-data.org/100.png",
+  "Juventus": "https://crests.football-data.org/109.png",
+  "Parma": "https://crests.football-data.org/112.png",
+  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
+  "SK Brann": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
+  "Utrecht": "https://crests.football-data.org/676.png",
+  "Fenerbahçe": "https://crests.football-data.org/613.png",
+  "NK Celje": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
+  "Amadora": "https://crests.football-data.org/9136.png",
+  "Sl. Bratislava": "https://crests.football-data.org/7509.png",
+  "Borac Banja Luka": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
+  "Chelsea": "https://crests.football-data.org/61.png",
+  "Mjällby AIF": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
+  "Nacional": "https://crests.football-data.org/5529.png",
+  "Panathinaikos": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
+  "Osasuna": "https://crests.football-data.org/79.png",
+  "Lech Poznan": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
+  "Gil Vicente": "https://crests.football-data.org/5533.png",
+  "VfB Stuttgart": "https://crests.football-data.org/10.png",
+  "Ferencvaros": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
+  "Sunderland": "https://crests.football-data.org/71.png",
+  "Liverpool": "https://crests.football-data.org/64.png",
+  "CSKA Sofia": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
+  "Real Betis": "https://crests.football-data.org/90.png",
+  "PEC Zwolle": "https://crests.football-data.org/684.png",
+  "Lorient": "https://crests.football-data.org/525.png",
+  "Famalicão": "https://crests.football-data.org/5531.png",
+  "Getafe": "https://crests.football-data.org/82.png",
+  "Manchester City": "https://crests.football-data.org/65.png",
+  "Olympiacos": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+  "Pafos": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
+  "Newcastle United": "https://crests.football-data.org/67.png",
+  "Sporting CP": "https://crests.football-data.org/498.png",
+  "Hajduk Split": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png",
+  "Bayern Munich": "https://crests.football-data.org/5.png",
+  "Anderlecht": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
+  "Levski Sofia": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
+  "Nottingham Forest": "https://crests.football-data.org/351.png",
+  "Omonia Nicosia": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
+  "Angers": "https://crests.football-data.org/532.png",
+  "Benfica": "https://crests.football-data.org/1903.png",
+  "Trabzonspor": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+  "Genoa": "https://crests.football-data.org/107.png",
+  "FC Groningen": "https://crests.football-data.org/677.png",
+  "Arsenal": "https://crests.football-data.org/57.png",
   "Lens": "https://crests.football-data.org/546.png",
-  "Omonia Nicosia": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png"
+  "Moreirense": "https://crests.football-data.org/583.png",
+  "Egnatia": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
+  "Fiorentina": "https://crests.football-data.org/99.png",
+  "Iberia 1999": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
+  "Excelsior": "https://crests.football-data.org/670.png",
+  "Strasbourg": "https://crests.football-data.org/576.png",
+  "Aston Villa": "https://crests.football-data.org/58.png",
+  "Villarreal": "https://crests.football-data.org/94.png",
+  "Lecce": "https://crests.football-data.org/5890.png",
+  "Everton": "https://crests.football-data.org/62.png",
+  "Real Sociedad": "https://crests.football-data.org/92.png",
+  "Inter": "https://crests.football-data.org/108.png",
+  "Lazio": "https://crests.football-data.org/110.png",
+  "Dinamo Zagreb": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
+  "Union St.-Gilloise": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+  "Lyon": "https://crests.football-data.org/523.png",
+  "Lillestrom": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
+  "FC Midtjylland": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
+  "Viking": "https://crests.football-data.org/5720.png",
+  "FC Nordsjælland": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
+  "Nice": "https://crests.football-data.org/522.png",
+  "Acad. Viseu": "https://crests.football-data.org/5527.png",
+  "Rennes": "https://crests.football-data.org/529.png",
+  "Atalanta": "https://crests.football-data.org/102.png",
+  "Rio Ave": "https://crests.football-data.org/496.png",
+  "AC Milan": "https://crests.football-data.org/98.png",
+  "RB Salzburg": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
+  "Besiktas": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+  "SK Sturm Graz": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
+  "Coventry City": "https://crests.football-data.org/1076.png",
+  "Manchester United": "https://crests.football-data.org/66.png",
+  "Eintracht Frankfurt": "https://crests.football-data.org/19.png",
+  "Borussia Mönchengladbach": "https://crests.football-data.org/18.png"
  },
  "styles": {
   "1. FC Köln": {
@@ -17139,6 +17285,10 @@
   "Fulham": {
    "style": "possession",
    "confidence": "high"
+  },
+  "Genoa": {
+   "style": "press",
+   "confidence": "medium"
   },
   "Getafe": {
    "style": "direct",
