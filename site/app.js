@@ -151,6 +151,7 @@ function load(key, fallback) {
 }
 function save(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* private mode: keep in memory */ }
+  window.eyeballAccount?.changed(key);  // signed in: also save to the account (account.js)
 }
 
 function el(tag, attrs = {}, ...children) {

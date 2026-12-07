@@ -14,7 +14,9 @@ Competitions:
 Signals (see `config/scoring.json` for every number):
 form, stakes, entertainment, rivalry, closeness, records, revenge games, plus favourite teams and a must-watch override.
 
-**Out of scope for V1:** domestic cups (V2), user accounts, notifications, paid data.
+**Out of scope for V1:** domestic cups (V2), notifications, paid data.
+
+**Accounts (added Dec 2026, optional):** sign in by email to sync My Feed, My Style, favourites and filters across devices. Supabase free tier (project "Eyeball", EU), schema in `supabase/schema.sql`, client in `site/account.js`, details in `supabase/README.md`. The site must keep working fully without an account.
 
 ## Stack
 

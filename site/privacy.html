@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · eyeball</title>
+<meta name="description" content="What eyeball keeps about you, why, and how to delete it.">
+<meta name="theme-color" content="#0F1A14">
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+  .privacy { max-width: 680px; padding-block: 32px 48px; }
+  .privacy h1 { font-family: var(--display); font-weight: 800; letter-spacing: -0.03em; font-size: 2rem; margin: 16px 0 4px; }
+  .privacy h2 { font-size: 1.05rem; margin: 28px 0 6px; }
+  .privacy p, .privacy li { color: var(--ink); }
+  .privacy .sub { margin-bottom: 8px; }
+  .privacy a { color: inherit; }
+  .placeholder { background: #3a2c12; color: var(--rec); padding: 0 4px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main class="wrap privacy">
+  <a href="./" class="brand-link" style="text-decoration:none"><img src="brand/logo.svg" alt="" width="34" height="34"> <span class="wordmark">eyeball</span></a>
+  <h1>Privacy</h1>
+  <p class="sub">Last updated 7 December 2026</p>
+
+  <p>eyeball is a free personal project that ranks football matches. You can use it fully without an account, and we try to know as little about you as possible.</p>
+
+  <h2>Who runs it</h2>
+  <p>Matheo, the owner of eyeball.observer. Contact: <span class="placeholder">[contact email to add]</span>.</p>
+
+  <h2>Without an account</h2>
+  <ul>
+    <li>Your feed, style, favourite teams, filters and country are kept in your browser's storage on your device. They are never sent to us. There are no cookies.</li>
+    <li>The site is hosted by GitHub Pages, which, like any web host, receives your IP address when you load a page.</li>
+    <li>During matches your browser asks ESPN's public scores feed for live scores (site.api.espn.com), and club badges load from football-data.org and ESPN. Those services receive your IP address.</li>
+    <li>There is no analytics and no advertising.</li>
+  </ul>
+
+  <h2>With an account (optional)</h2>
+  <ul>
+    <li><strong>What we keep:</strong> your email address, your saved settings (feed, style, favourite teams, competition filters, country, sort order, spoiler setting, my team) and when they were last changed. The sign-in service also keeps technical sign-in records (time and IP address of sign-ins) to protect accounts against abuse.</li>
+    <li><strong>Why:</strong> so your settings follow you to every device you sign in on. That is the only use. Your email address only ever receives sign-in emails: no newsletters, nothing shared or sold.</li>
+    <li><strong>Where:</strong> with Supabase, our sign-in and database provider, on servers in the European Union (Ireland). Legal basis: providing the service you asked for (GDPR article 6(1)(b)).</li>
+    <li><strong>How long:</strong> until you delete your account.</li>
+  </ul>
+
+  <h2>Your rights</h2>
+  <p>You can delete your account and everything saved with it at any time: open the 👤 panel, then <em>Delete my account</em>. It takes effect immediately. For a copy of your data, a correction or any question, write to the contact above. You can also complain to the CNIL (cnil.fr) or your own data protection authority.</p>
+</main>
+</body>
+</html>
