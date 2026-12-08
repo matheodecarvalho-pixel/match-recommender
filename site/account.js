@@ -116,6 +116,8 @@
     const btn = $("open-account");
     btn.classList.toggle("on", !!user);
     btn.setAttribute("aria-label", user ? "Account: signed in" : "Sign in to save your settings");
+    const lbl = $("landing-account-label");
+    if (lbl) lbl.textContent = user ? "Your account" : "Sign in or sign up";
     $("acct-out").hidden = !!user;
     $("acct-in").hidden = !user;
     if (user) $("acct-email").textContent = user.email || "";
@@ -201,11 +203,14 @@
   function setup() {
     if (!enabled()) return;  // button stays hidden, nothing loads
     $("open-account").hidden = false;
+    $("landing-account").hidden = false;  // the home page offers it too
     const dialog = $("account");
-    $("open-account").addEventListener("click", async () => {
+    const openPanel = async () => {
       dialog.showModal();
       try { await getClient(); } catch { setStatus("Couldn't reach the sign-in service. Check your connection."); }
-    });
+    };
+    $("open-account").addEventListener("click", openPanel);
+    $("landing-account").addEventListener("click", openPanel);
     $("acct-form").addEventListener("submit", sendCode);
     $("acct-code-form").addEventListener("submit", verifyCode);
     $("acct-back").addEventListener("click", () => { showCodeStep(false); setStatus(""); });
