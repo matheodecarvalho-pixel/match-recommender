@@ -23,7 +23,7 @@
   // once with ?accounts in the address (remembered on that device) or are already signed in.
   // Turn on once sign-in emails go through our own sender: Supabase's built-in one sends at most
   // 2 emails an hour for the whole site.
-  const PUBLIC = false;
+  const PUBLIC = true;
   const OPT_IN = "eyeball.accounts";
 
   let client = null, user = null, pushTimer = null, pendingEmail = "";
