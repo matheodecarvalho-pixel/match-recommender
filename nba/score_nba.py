@@ -6,7 +6,7 @@ Same rules as football: each signal 0-1, weighted by the game's profile (regular
 knockout, playoffs; every profile sums to 120), plus a stage bonus, scaled by scale.reference and
 capped at 100. A signal with no data scores 0 and is left out of the story; nothing is invented.
 """
-import json, sys
+import json, re, sys
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -40,6 +40,39 @@ def load_list(name, cfg, now):
     except (OSError, ValueError, KeyError, TypeError):
         return []
     return data.get("entries", []) if 0 <= age <= cfg["weekly_lists"]["max_age_days"] else []
+
+
+def fresh_injuries(injuries, now, cfg):
+    """Drop day-to-day style entries older than injury.max_age_days (usually forgotten). "Out" entries stay however
+    old, since long injuries are listed once. An entry with no usable date is kept."""
+    limit, out = cfg["injury"]["max_age_days"], {}
+    for tid, rows in injuries.items():
+        keep = []
+        for r in rows:
+            try:
+                age = (now - datetime.fromisoformat(str(r["date"]).replace("Z", "+00:00"))).days
+            except (KeyError, ValueError, TypeError):
+                age = 0
+            if age <= limit or str(r.get("status") or "").lower() in ("out", "suspension"):
+                keep.append(r)
+        out[tid] = keep
+    return out
+
+
+def team_in_text(reg, text):
+    """The club a free-text team name points to ("the Boston Celtics", "Celtics"), or None."""
+    low = (text or "").lower()
+    for t in reg["id"].values():
+        if t["name"].lower() in low or re.search(r"\b" + re.escape(t["name"].split()[-1].lower()) + r"\b", low):
+            return t
+    return None
+
+
+def load_trades():
+    try:
+        return json.loads((ROOT / "output" / "nba_trades.json").read_text(encoding="utf-8")).get("trades", [])
+    except (OSError, ValueError):
+        return []
 
 
 def find_team(reg, side):
@@ -152,10 +185,52 @@ def signals(game, st, injuries, teams, rivalry, cfg, prof, lists):
     if total is None and None not in (hs.get("points_for"), hs.get("points_against"), as_.get("points_for"), as_.get("points_against")):
         total = (hs["points_for"] + hs["points_against"] + as_["points_for"] + as_["points_against"]) / 2
     out["style"] = (scale(total, s["total_floor"], s["total_top"]), f"High scoring: total around {total:g}" if total and total >= s["total_top"] - 8 else None) if total else (0.0, None)
-    # no verified source yet
-    out["former_team"] = (0.0, None)
-    out["surprise"] = (0.0, None)
+    out["former_team"] = former_team(game, teams, injuries, cfg, lists)
+    out["surprise"] = surprise(game, st, cfg, lists)
     return out
+
+
+def former_team(game, teams, injuries, cfg, lists):
+    """A player who changed clubs by trade meets the club he left. Only trades that name both clubs count
+    (nba/fetch_trades.py); a player listed Out does not count. Star players (points leader or MVP ladder) score
+    full value, the rest the rotation value."""
+    c = cfg["signals"]["former_team"]
+    if None in teams:
+        return 0.0, None
+    best = (0.0, None)
+    for side, other in ((game["home"], teams[1]), (game["away"], teams[0])):
+        me = teams[0] if side is game["home"] else teams[1]
+        for t in lists.get("trades", []):
+            if t.get("new") != me["name"] or t.get("old") != other["name"]:
+                continue
+            if any(i.get("player") == t["player"] and str(i.get("status") or "").lower() in ("out", "suspension")
+                   for i in injuries.get(side["id"], [])):
+                continue
+            lead = ((side.get("leaders") or {}).get("points") or {}).get("player")
+            star = t["player"] == lead or any(e.get("player") == t["player"] for e in lists.get("ladder", []))
+            v = c["star_value"] if star else c["rotation_value"]
+            if v > best[0]:
+                best = (v, f"{t['player']} faces his former team")
+    return best
+
+
+def surprise(game, st, cfg, lists):
+    """A team far above last season's winning percentage (needs last season's table, min games played)."""
+    c = cfg["signals"]["surprise"]
+    prior, best, parts = lists.get("prior", {}), [], []
+    for side in (game["home"], game["away"]):
+        now, old = st.get(side["id"], {}), prior.get(side["id"])
+        if not old or old.get("win_pct") is None or now.get("win_pct") is None or None in (now.get("wins"), now.get("losses")):
+            continue
+        if now["wins"] + now["losses"] < c["min_games"]:
+            continue
+        delta = now["win_pct"] - old["win_pct"]
+        best.append(scale(delta, c["delta_floor"], c["delta_top"]))
+        if delta >= c["delta_floor"]:
+            parts.append((delta, f"{side['name'].split()[-1]} {int(now['wins'])}-{int(now['losses'])} after {int(old['wins'])}-{int(old['losses'])} last season"))
+    if not best:
+        return 0.0, None
+    return sum(best) / 2, (max(parts)[1] if parts and max(best) >= 0.5 else None)
 
 
 def score_game(game, st, injuries, reg, rivalry, cfg, now, lists):
@@ -195,6 +270,16 @@ def build(raw=None, cfg=None, now=None):
     rv = json.loads((ROOT / "nba" / "data" / "rivalries.json").read_text(encoding="utf-8"))["rivalries"]
     rivalry = {frozenset((r["a"], r["b"])): r for r in rv}
     lists = {"ladder": load_list("mvp_ladder.json", cfg, now), "power": load_list("power_rankings.json", cfg, now)}
+    reg_ = reg
+    trades = []
+    for t in (raw["trades"] if "trades" in raw else load_trades()):
+        new = t.get("new_team") and team_in_text(reg_, t["new_team"]) or (t.get("new_team_text") and team_in_text(reg_, t["new_team_text"]))
+        old = t.get("old_team") and team_in_text(reg_, t["old_team"]) or (t.get("old_team_text") and team_in_text(reg_, t["old_team_text"]))
+        age = (now.date() - datetime.fromisoformat(t["date"]).date()).days
+        if new and old and new is not old and 0 <= age <= cfg["signals"]["former_team"]["max_age_days"]:
+            trades.append({"player": t["player"], "new": new["name"], "old": old["name"]})
+    lists["trades"], lists["prior"] = trades, raw.get("prior_standings", {})
+    injuries = fresh_injuries(raw.get("injuries", {}), now, cfg)
     warnings = list(raw.get("warnings", []))
     for name, key in (("MVP ladder", "ladder"), ("power rankings", "power")):
         if not lists[key]:
@@ -214,7 +299,7 @@ def build(raw=None, cfg=None, now=None):
         for side in ("home", "away"):
             if not find_team(reg, g[side]):
                 warnings.append(f"Team not in nba/data/teams.json: {g[side].get('name')} ({g[side].get('id')})")
-        m = score_game(g, raw.get("standings", {}), raw.get("injuries", {}), reg, rivalry, cfg, now, lists)
+        m = score_game(g, raw.get("standings", {}), injuries, reg, rivalry, cfg, now, lists)
         if bucket is recent:
             m["final"] = {"home": g["home"].get("score"), "away": g["away"].get("score")}
         bucket.append(m)
