@@ -73,11 +73,18 @@ jobs:
           EYEBALL_LINEUPS: "1"
         run: python scripts/build.py
 
+      - name: NBA games (fetch and score; never blocks football)
+        continue-on-error: true
+        run: |
+          python nba/fetch_nba.py
+          python nba/score_nba.py
+
       - name: Assemble site
         run: |
           mkdir -p _site
           cp -r site/* _site/
           cp output/matches_ranked.json output/results.json data/broadcasters.json _site/
+          cp output/nba_matches_ranked.json _site/ 2>/dev/null || true
           python scripts/calendars.py _site/calendars
           python scripts/team_pages.py _site/teams
           sed -i -E "s/(app\.js|account\.js|icons\.js|style\.css)\"/\1?v=$(git rev-parse --short=7 HEAD)\"/g" _site/index.html

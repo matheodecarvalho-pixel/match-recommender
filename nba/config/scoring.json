@@ -1,0 +1,100 @@
+{
+ "window_days": 7,
+ "scale": {
+  "reference": 92,
+  "note": "copied from football; calibrate on real NBA slates after the first run"
+ },
+ "must_watch": {
+  "threshold": 85,
+  "tier1_rivalry": true
+ },
+ "recommended_threshold": 75,
+ "profiles": {
+  "regular": {
+   "stakes": 15,
+   "quality": 20,
+   "stars": 20,
+   "closeness": 15,
+   "form": 10,
+   "rivalry": 10,
+   "style": 10,
+   "former_team": 10,
+   "surprise": 10
+  },
+  "cup_knockout": {
+   "stakes": 30,
+   "quality": 10,
+   "stars": 20,
+   "closeness": 15,
+   "form": 0,
+   "rivalry": 15,
+   "style": 10,
+   "former_team": 10,
+   "surprise": 10
+  },
+  "playoffs": {
+   "stakes": 40,
+   "quality": 5,
+   "stars": 20,
+   "closeness": 10,
+   "form": 5,
+   "rivalry": 15,
+   "style": 10,
+   "former_team": 10,
+   "surprise": 5
+  }
+ },
+ "bonus": {
+  "cup_knockout": 5,
+  "playoffs": 8
+ },
+ "injury": {
+  "out_factor": 0.0,
+  "day_to_day_factor": 0.6
+ },
+ "signals": {
+  "stakes": {
+   "seed_cutoff": 6,
+   "playin_cutoff": 10,
+   "games_behind_scale": 6
+  },
+  "quality": {
+   "top_win_pct": 0.75,
+   "floor_win_pct": 0.35
+  },
+  "stars": {
+   "points_star": 25.0,
+   "points_floor": 15.0
+  },
+  "closeness": {
+   "spread_zero_points": 12.0
+  },
+  "form": {
+   "l10_floor": 3,
+   "l10_top": 9
+  },
+  "style": {
+   "total_floor": 218.0,
+   "total_top": 240.0
+  }
+ },
+ "max_reasons": 3,
+ "favourites": {
+  "teams": [],
+  "boost": 10
+ },
+ "templates": {
+  "stakes": "{text}",
+  "quality": "{text}",
+  "stars": "{text}",
+  "closeness": "{text}",
+  "form": "{text}",
+  "rivalry": "{text}",
+  "style": "{text}"
+ },
+ "zero_by_design": [
+  "former_team",
+  "surprise"
+ ],
+ "zero_note": "No verified free data source yet for return-to-former-team or surprise-team, so these score 0 and are left out of the story."
+}
