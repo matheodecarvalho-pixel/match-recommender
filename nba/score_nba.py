@@ -31,6 +31,17 @@ def load_teams():
             "name": {t["name"].lower(): t for t in rows}}
 
 
+def load_list(name, cfg, now):
+    """A weekly list (MVP ladder, power rankings), or empty when missing, undated or older than max_age_days."""
+    path = ROOT / "nba" / "data" / name
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        age = (now.date() - datetime.fromisoformat(data["published"]).date()).days
+    except (OSError, ValueError, KeyError, TypeError):
+        return []
+    return data.get("entries", []) if 0 <= age <= cfg["weekly_lists"]["max_age_days"] else []
+
+
 def find_team(reg, side):
     return reg["id"].get(side["id"]) or reg["abbr"].get(side.get("abbr")) or reg["name"].get((side.get("name") or "").lower())
 
@@ -52,23 +63,33 @@ def record_wins(rec):
         return None
 
 
-def star_value(side, injuries, cfg):
-    """(value 0-1, reason or None). Uses the team's points leader; injuries discount him."""
-    lead = (side.get("leaders") or {}).get("points") or (side.get("leaders") or {}).get("pointsPerGame") or {}
-    pts, name = lead.get("value"), lead.get("player")
-    if pts is None or not name:
-        return 0.0, None
+def injury_factor(player, injuries, cfg):
+    status = next((i.get("status") for i in injuries if i.get("player") == player), None)
+    if not status:
+        return 1.0, None
+    low = status.lower()
+    return (cfg["injury"]["out_factor"] if low in ("out", "suspension") else cfg["injury"]["day_to_day_factor"]), status
+
+
+def star_value(side, injuries, cfg, ladder):
+    """(value 0-1, (player, text, status) or None): the team's best star, discounted by his injury status.
+    A star is the points leader (scaled by scoring average) or a player on the MVP ladder (top 10)."""
     s = cfg["signals"]["stars"]
-    v = scale(pts, s["points_floor"], s["points_star"])
-    status = next((i.get("status") for i in injuries if i.get("player") == name), None)
-    factor = 1.0
-    if status:
-        low = status.lower()
-        factor = cfg["injury"]["out_factor"] if low in ("out", "suspension") else cfg["injury"]["day_to_day_factor"]
-    return v * factor, (name, pts, status)
+    best = (0.0, None)
+    lead = (side.get("leaders") or {}).get("points") or (side.get("leaders") or {}).get("pointsPerGame") or {}
+    if lead.get("value") is not None and lead.get("player"):
+        f, status = injury_factor(lead["player"], injuries, cfg)
+        best = (scale(lead["value"], s["points_floor"], s["points_star"]) * f, (lead["player"], f"{lead['value']:.0f} ppg", status))
+    for e in ladder:
+        if e.get("team") == side.get("name"):
+            f, status = injury_factor(e["player"], injuries, cfg)
+            v = max(0.0, s["ladder_top_value"] - (e["rank"] - 1) * s["ladder_step"]) * f
+            if v > best[0]:
+                best = (v, (e["player"], f"#{e['rank']} on the MVP ladder", status))
+    return best
 
 
-def signals(game, st, injuries, teams, rivalry, cfg, prof):
+def signals(game, st, injuries, teams, rivalry, cfg, prof, lists):
     """{signal: (value 0-1, reason or None)} for one game."""
     sg = cfg["signals"]
     h, a = game["home"], game["away"]
@@ -87,16 +108,23 @@ def signals(game, st, injuries, teams, rivalry, cfg, prof):
             out["stakes"] = (v, f"Top-{sg['stakes']['seed_cutoff']} seeds meet: #{int(hs['seed'])} v #{int(as_['seed'])}")
     else:
         out["stakes"] = (0.0, None)
-    # quality: combined win percentage
+    # quality: combined win percentage, blended with the weekly power rankings when we have them
     q = sg["quality"]
+    ranks = {e["team"]: e["rank"] for e in lists["power"]}
+    pr = [ranks.get(h.get("name")), ranks.get(a.get("name"))]
     if hs.get("win_pct") is not None and as_.get("win_pct") is not None:
-        out["quality"] = (scale((hs["win_pct"] + as_["win_pct"]) / 2, q["floor_win_pct"], q["top_win_pct"]),
-                          f"Records {h['record'] or '?'} v {a['record'] or '?'}" if h.get("record") and a.get("record") else None)
+        v = scale((hs["win_pct"] + as_["win_pct"]) / 2, q["floor_win_pct"], q["top_win_pct"])
+        reason = f"Records {h['record'] or '?'} v {a['record'] or '?'}" if h.get("record") and a.get("record") else None
+        if None not in pr:
+            pv = ((30 - pr[0]) + (30 - pr[1])) / 58
+            v = (1 - q["power_rank_share"]) * v + q["power_rank_share"] * clamp(pv)
+            reason = f"Power rankings #{pr[0]} v #{pr[1]}"
+        out["quality"] = (v, reason)
     else:
         out["quality"] = (0.0, None)
     # stars
-    sv = [star_value(side, injuries.get(side["id"], []), cfg) for side in (h, a)]
-    names = [f"{x[1][0]} ({x[1][1]:.0f} ppg)" for x in sv if x[1] and x[0] > 0.5]
+    sv = [star_value(side, injuries.get(side["id"], []), cfg, lists["ladder"]) for side in (h, a)]
+    names = [f"{x[1][0]} ({x[1][1]}{', ' + x[1][2] if x[1][2] else ''})" for x in sv if x[1] and x[0] > 0.5]
     out["stars"] = (sum(x[0] for x in sv) / 2, "Stars: " + " and ".join(names) if names else None)
     # closeness: spread if listed, else records
     if game.get("spread") is not None:
@@ -130,10 +158,10 @@ def signals(game, st, injuries, teams, rivalry, cfg, prof):
     return out
 
 
-def score_game(game, st, injuries, reg, rivalry, cfg, now):
+def score_game(game, st, injuries, reg, rivalry, cfg, now, lists):
     prof = profile_for(game)
     teams = [find_team(reg, game["home"]), find_team(reg, game["away"])]
-    sig = signals(game, st, injuries, teams, rivalry, cfg, prof)
+    sig = signals(game, st, injuries, teams, rivalry, cfg, prof, lists)
     weights = cfg["profiles"][prof]
     base = sum(weights[k] * sig[k][0] for k in weights)
     bonus = cfg["bonus"].get(prof, 0)
@@ -166,22 +194,39 @@ def build(raw=None, cfg=None, now=None):
     reg = load_teams()
     rv = json.loads((ROOT / "nba" / "data" / "rivalries.json").read_text(encoding="utf-8"))["rivalries"]
     rivalry = {frozenset((r["a"], r["b"])): r for r in rv}
+    lists = {"ladder": load_list("mvp_ladder.json", cfg, now), "power": load_list("power_rankings.json", cfg, now)}
     warnings = list(raw.get("warnings", []))
-    out = []
+    for name, key in (("MVP ladder", "ladder"), ("power rankings", "power")):
+        if not lists[key]:
+            warnings.append(f"{name}: no fresh weekly list, signal uses the other data only")
+    upcoming, recent = [], []
     for g in raw["games"]:
-        if g.get("status") not in NOTSTARTED or not g.get("kickoff_utc"):
+        if not g.get("kickoff_utc"):
             continue
         kick = datetime.fromisoformat(g["kickoff_utc"].replace("Z", "+00:00"))
-        if not 0 <= (kick - now).total_seconds() <= cfg["window_days"] * 86400:
+        ahead = (kick - now).total_seconds()
+        if g.get("status") in NOTSTARTED and 0 <= ahead <= cfg["window_days"] * 86400:
+            bucket = upcoming
+        elif g.get("status") == "STATUS_FINAL" and -cfg["recent_hours"] * 3600 <= ahead <= 0:
+            bucket = recent
+        else:
             continue
         for side in ("home", "away"):
             if not find_team(reg, g[side]):
                 warnings.append(f"Team not in nba/data/teams.json: {g[side].get('name')} ({g[side].get('id')})")
-        out.append(score_game(g, raw.get("standings", {}), raw.get("injuries", {}), reg, rivalry, cfg, now))
-    out.sort(key=lambda m: (not m["must_watch"], -m["score"], m["kickoff_paris"]))
+        m = score_game(g, raw.get("standings", {}), raw.get("injuries", {}), reg, rivalry, cfg, now, lists)
+        if bucket is recent:
+            m["final"] = {"home": g["home"].get("score"), "away": g["away"].get("score")}
+        bucket.append(m)
+    upcoming.sort(key=lambda m: (not m["must_watch"], -m["score"], m["kickoff_paris"]))
+    recent.sort(key=lambda m: -m["score"])
     return {"generated_at": now.astimezone(PARIS).isoformat(), "window_days": cfg["window_days"],
             "must_watch_threshold": cfg["must_watch"]["threshold"], "recommended_threshold": cfg["recommended_threshold"],
-            "scale_reference": cfg["scale"]["reference"], "weights": cfg["profiles"], "matches": out, "warnings": warnings}
+            "favourite_boost": cfg["favourites"]["boost"], "scale_reference": cfg["scale"]["reference"],
+            "weights": cfg["profiles"], "teams": [t["name"] for t in reg["id"].values()],
+            "matches": upcoming, "recent": recent,
+            "recent_note": "Finished games, scored with today's standings and lists, not the ones of the night.",
+            "lists": {"mvp_ladder": bool(lists["ladder"]), "power_rankings": bool(lists["power"])}, "warnings": warnings}
 
 
 if __name__ == "__main__":

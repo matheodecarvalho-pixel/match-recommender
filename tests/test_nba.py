@@ -27,7 +27,10 @@ STANDINGS = {"13": {"seed": 2, "win_pct": 0.78, "l10": "8-2", "points_for": 118,
              "2": {"seed": 3, "win_pct": 0.74, "l10": "7-3", "points_for": 117, "points_against": 110}}
 
 
-def run(g, injuries=None, cfg=CFG):
+NO_LISTS = {**CFG, "weekly_lists": {"max_age_days": -1}}  # ignore the seeded weekly lists in these tests
+
+
+def run(g, injuries=None, cfg=NO_LISTS):
     raw = {"games": [g], "standings": STANDINGS, "injuries": injuries or {}}
     return score_nba.build(raw, cfg, NOW)["matches"]
 
@@ -93,3 +96,45 @@ def test_parsers_survive_empty_and_odd_payloads():
 def test_teams_file_has_30_unique_teams():
     reg = score_nba.load_teams()
     assert len(reg["id"]) == len(reg["abbr"]) == 30
+
+
+def test_standings_parser_handles_nested_divisions_and_l10_summary():
+    entry = {"team": {"id": "15", "abbreviation": "MIL", "displayName": "Milwaukee Bucks"},
+             "stats": [{"name": "wins", "type": "wins", "value": 14}, {"name": "winPercent", "value": 0.6},
+                       {"name": "playoffSeed", "value": 3}, {"name": "Last Ten Games", "type": "lasttengames", "summary": "4-6"}]}
+    flat = {"children": [{"name": "Eastern Conference", "standings": {"entries": [entry]}}]}
+    nested = {"children": [{"name": "Eastern Conference", "children": [{"name": "Central", "standings": {"entries": [entry]}}]}]}
+    for payload in (flat, nested):
+        row = fetch_nba.parse_standings(payload)["15"]
+        assert row["conference"] == "East" and row["seed"] == 3 and row["l10"] == "4-6" and row["win_pct"] == 0.6
+
+
+def test_mvp_ladder_makes_a_star_and_injury_discounts_him(tmp_path, monkeypatch):
+    g = game()
+    g["home"]["leaders"], g["away"]["leaders"] = {}, {}
+    ladder = [{"rank": 1, "player": "Star A", "team": "Los Angeles Lakers"}]
+    base = score_nba.star_value(g["home"], [], CFG, ladder)[0]
+    out = score_nba.star_value(g["home"], [{"player": "Star A", "status": "Out"}], CFG, ladder)[0]
+    assert base == 1.0 and out == 0.0
+    assert score_nba.star_value(g["away"], [], CFG, ladder)[0] == 0.0
+
+
+def test_stale_or_missing_weekly_list_is_ignored():
+    assert score_nba.load_list("does_not_exist.json", CFG, NOW) == []
+    old = datetime(2027, 3, 1, tzinfo=timezone.utc)  # far past max_age_days after the seeded ladder
+    assert score_nba.load_list("mvp_ladder.json", CFG, old) == []
+    assert len(score_nba.load_list("mvp_ladder.json", CFG, NOW)) == 10
+
+
+def test_power_rankings_blend_into_quality():
+    lists = {"ladder": [], "power": [{"rank": 1, "team": "Los Angeles Lakers"}, {"rank": 2, "team": "Boston Celtics"}]}
+    g = game()
+    sig = score_nba.signals(g, STANDINGS, {}, [None, None], {}, CFG, "regular", lists)
+    assert "Power rankings #1 v #2" in sig["quality"][1]
+
+
+def test_finished_games_go_to_recent_with_final_score():
+    g = game(status="STATUS_FINAL", kickoff_utc="2026-12-09T01:00:00Z")
+    g["home"]["score"], g["away"]["score"] = 110, 104
+    res = score_nba.build({"games": [g], "standings": STANDINGS, "injuries": {}}, CFG, NOW)
+    assert res["matches"] == [] and res["recent"][0]["final"] == {"home": 110, "away": 104}
