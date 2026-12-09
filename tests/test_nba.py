@@ -93,3 +93,14 @@ def test_parsers_survive_empty_and_odd_payloads():
 def test_teams_file_has_30_unique_teams():
     reg = score_nba.load_teams()
     assert len(reg["id"]) == len(reg["abbr"]) == 30
+
+
+def test_standings_parser_handles_nested_divisions_and_l10_summary():
+    entry = {"team": {"id": "15", "abbreviation": "MIL", "displayName": "Milwaukee Bucks"},
+             "stats": [{"name": "wins", "type": "wins", "value": 14}, {"name": "winPercent", "value": 0.6},
+                       {"name": "playoffSeed", "value": 3}, {"name": "Last Ten Games", "type": "lasttengames", "summary": "4-6"}]}
+    flat = {"children": [{"name": "Eastern Conference", "standings": {"entries": [entry]}}]}
+    nested = {"children": [{"name": "Eastern Conference", "children": [{"name": "Central", "standings": {"entries": [entry]}}]}]}
+    for payload in (flat, nested):
+        row = fetch_nba.parse_standings(payload)["15"]
+        assert row["conference"] == "East" and row["seed"] == 3 and row["l10"] == "4-6" and row["win_pct"] == 0.6

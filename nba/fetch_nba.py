@@ -40,30 +40,58 @@ def stat_map(entry):
     return out
 
 
+def conference_of(name):
+    low = (name or "").lower()
+    return "East" if "east" in low else "West" if "west" in low else None
+
+
+def walk_entries(node, conf=None):
+    """Every standings entry under `node`, however deep (ESPN nests divisions inside conferences)."""
+    conf = conference_of(node.get("name")) or conf
+    for e in (node.get("standings") or {}).get("entries") or []:
+        yield conf, e
+    for child in node.get("children") or []:
+        yield from walk_entries(child, conf)
+
+
 def parse_standings(payload):
     """-> {espn_team_id: {abbr, conference, wins, losses, win_pct, games_behind, streak, l10,
-    points_for, points_against, seed}}. Missing values stay None."""
+    points_for, points_against, seed}}. Missing values stay None.
+    Checked on 8 Dec 2026 against ESPN's live shape: children[].standings.entries[], stats named
+    wins, losses, winPercent, gamesBehind, streak, avgPointsFor, avgPointsAgainst, playoffSeed, and
+    "Last Ten Games" (its text is in `summary`, e.g. "4-6")."""
     rows = {}
-    groups = payload.get("children") or []
-    for g in groups:
-        conf = "East" if "east" in (g.get("name") or "").lower() else "West" if "west" in (g.get("name") or "").lower() else None
-        for e in (g.get("standings") or {}).get("entries") or []:
-            team = e.get("team") or {}
-            s = stat_map(e)
-            tid = str(team.get("id") or "")
-            if not tid:
-                continue
-            l10 = None
-            for s2 in e.get("stats") or []:
-                if (s2.get("name") or "").lower() in ("lasttengames", "last ten games") or s2.get("type") == "lasttengames":
-                    l10 = s2.get("displayValue")
-            rows[tid] = {"abbr": team.get("abbreviation"), "name": team.get("displayName"), "conference": conf,
-                         "wins": num(s.get("wins")), "losses": num(s.get("losses")),
-                         "win_pct": num(s.get("winPercent")), "games_behind": num(s.get("gamesBehind")),
-                         "streak": s.get("streak"), "l10": l10,
-                         "points_for": num(s.get("avgPointsFor")), "points_against": num(s.get("avgPointsAgainst")),
-                         "seed": num(s.get("playoffSeed"))}
+    for conf, e in walk_entries(payload):
+        team = e.get("team") or {}
+        tid = str(team.get("id") or "")
+        if not tid:
+            continue
+        s = stat_map(e)
+        l10 = None
+        for st in e.get("stats") or []:
+            if (st.get("type") or "").lower() == "lasttengames" or (st.get("name") or "").lower() == "last ten games":
+                l10 = st.get("summary") or st.get("displayValue")
+        rows[tid] = {"abbr": team.get("abbreviation"), "name": team.get("displayName"), "conference": conf,
+                     "wins": num(s.get("wins")), "losses": num(s.get("losses")),
+                     "win_pct": num(s.get("winPercent")), "games_behind": num(s.get("gamesBehind")),
+                     "streak": s.get("streak"), "l10": l10,
+                     "points_for": num(s.get("avgPointsFor")), "points_against": num(s.get("avgPointsAgainst")),
+                     "seed": num(s.get("playoffSeed"))}
     return rows
+
+
+def sketch(node, depth=0):
+    """One-line-per-level outline of a payload, printed when parsing finds nothing."""
+    if isinstance(node, dict):
+        out = ["  " * depth + "keys: " + ", ".join(list(node)[:12])]
+        for k in ("children", "standings", "entries"):
+            v = node.get(k)
+            if isinstance(v, list) and v:
+                out += [f"{'  ' * depth}{k}[0]:"] + sketch(v[0], depth + 1)
+            elif isinstance(v, dict):
+                out += [f"{'  ' * depth}{k}:"] + sketch(v, depth + 1)
+        return out
+    return ["  " * depth + type(node).__name__]
 
 
 def parse_scoreboard(payload):
@@ -154,7 +182,10 @@ def main():
         except Exception as e:
             warnings.append(f"scoreboard {day}: {e}")
     try:
-        standings = parse_standings(f.get(STANDINGS, "standings", level=3))
+        raw = f.get(STANDINGS, "standings")
+        standings = parse_standings(raw)
+        if not standings:
+            warnings.append("standings outline: " + " / ".join(sketch(raw)))
     except Exception as e:
         warnings.append(f"standings: {e}")
     try:
