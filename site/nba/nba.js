@@ -9,7 +9,10 @@ let data = null, sortBy = "score";
 const FAV_KEY = "eyeball.nba.favs";
 let favs = [];
 try { favs = JSON.parse(localStorage.getItem(FAV_KEY) || "[]"); } catch (e) { favs = []; }
-function saveFavs() { try { localStorage.setItem(FAV_KEY, JSON.stringify(favs)); } catch (e) { /* private mode: keep in memory */ } }
+function saveFavs() {
+  try { localStorage.setItem(FAV_KEY, JSON.stringify(favs)); } catch (e) { /* private mode: keep in memory */ }
+  if (window.eyeballAccount) window.eyeballAccount.changed(FAV_KEY);  // signed in on this device: also save to the account
+}
 const isFav = m => favs.includes(m.home) || favs.includes(m.away);
 // Same rule as the server: favourite boost on top of the score, capped at 100.
 const shown = m => Math.min(100, m.score + (isFav(m) ? (data.favourite_boost || 0) : 0));

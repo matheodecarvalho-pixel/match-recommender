@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "nba"))
-import fetch_nba, score_nba
+import fetch_nba, score_nba, fetch_trades
 
 NOW = datetime(2026, 12, 9, 12, 0, tzinfo=timezone.utc)
 CFG = json.loads((ROOT / "nba" / "config" / "scoring.json").read_text(encoding="utf-8"))
@@ -30,8 +30,9 @@ STANDINGS = {"13": {"seed": 2, "win_pct": 0.78, "l10": "8-2", "points_for": 118,
 NO_LISTS = {**CFG, "weekly_lists": {"max_age_days": -1}}  # ignore the seeded weekly lists in these tests
 
 
-def run(g, injuries=None, cfg=NO_LISTS):
-    raw = {"games": [g], "standings": STANDINGS, "injuries": injuries or {}}
+def run(g, injuries=None, cfg=NO_LISTS, trades=None, prior=None, standings=None):
+    raw = {"games": [g], "standings": standings or STANDINGS, "injuries": injuries or {}, "trades": trades or [],
+           "prior_standings": prior or {}}
     return score_nba.build(raw, cfg, NOW)["matches"]
 
 
@@ -138,3 +139,59 @@ def test_finished_games_go_to_recent_with_final_score():
     g["home"]["score"], g["away"]["score"] = 110, 104
     res = score_nba.build({"games": [g], "standings": STANDINGS, "injuries": {}}, CFG, NOW)
     assert res["matches"] == [] and res["recent"][0]["final"] == {"home": 110, "away": 104}
+
+
+# --- injury age, surprise, former team, trade parsing -------------------------------------------------
+
+def test_stale_day_to_day_is_dropped_but_old_out_stays():
+    inj = {"13": [{"player": "Star A", "status": "Day-To-Day", "date": "2026-09-01T00:00Z"}]}
+    assert score_nba.fresh_injuries(inj, NOW, CFG)["13"] == []
+    inj = {"13": [{"player": "Star A", "status": "Out", "date": "2026-09-01T00:00Z"}]}
+    assert len(score_nba.fresh_injuries(inj, NOW, CFG)["13"]) == 1
+    inj = {"13": [{"player": "Star A", "status": "Day-To-Day", "date": "2026-12-07T00:00Z"}]}
+    assert len(score_nba.fresh_injuries(inj, NOW, CFG)["13"]) == 1
+
+
+def test_surprise_needs_last_season_and_games_played():
+    st = {"13": {**STANDINGS["13"], "wins": 18, "losses": 5, "win_pct": 0.78},
+          "2": {**STANDINGS["2"], "wins": 17, "losses": 6, "win_pct": 0.74}}
+    assert run(game(), standings=st)[0]["breakdown"]["surprise"]["value"] == 0.0  # no prior table
+    prior = {"13": {"wins": 30, "losses": 52, "win_pct": 0.366}, "2": {"wins": 60, "losses": 22, "win_pct": 0.73}}
+    b = run(game(), standings=st, prior=prior)[0]["breakdown"]["surprise"]
+    assert b["value"] > 0.3 and "Lakers 18-5 after 30-52 last season" in b["reason"]
+    few = {k: {**v, "wins": 4, "losses": 4} for k, v in st.items()}
+    assert run(game(), standings=few, prior=prior)[0]["breakdown"]["surprise"]["value"] == 0.0
+
+
+def test_former_team_only_for_a_trade_between_these_two_clubs():
+    t = [{"player": "Star A", "new_team": "Los Angeles Lakers", "old_team_text": "the Boston Celtics", "date": "2026-07-20"}]
+    b = run(game(), trades=t)[0]["breakdown"]["former_team"]
+    assert b["value"] == 1.0 and b["reason"] == "Star A faces his former team"  # points leader
+    other = [{"player": "Star A", "new_team": "Los Angeles Lakers", "old_team_text": "the Miami Heat", "date": "2026-07-20"}]
+    assert run(game(), trades=other)[0]["breakdown"]["former_team"]["value"] == 0.0
+    old = [{**t[0], "date": "2025-01-01"}]
+    assert run(game(), trades=old)[0]["breakdown"]["former_team"]["value"] == 0.0
+
+
+def test_former_team_skips_injured_out_player_and_rotation_player_scores_less():
+    t = [{"player": "Role Guy", "new_team": "Los Angeles Lakers", "old_team_text": "Celtics", "date": "2026-10-01"}]
+    assert run(game(), trades=t)[0]["breakdown"]["former_team"]["value"] == 0.4
+    out = {"13": [{"player": "Role Guy", "status": "Out", "date": "2026-12-08T00:00Z"}]}
+    assert run(game(), trades=t, injuries=out)[0]["breakdown"]["former_team"]["value"] == 0.0
+
+
+def test_parse_trade_lines():
+    import fetch_trades as ft
+    a = ft.parse_trade("Acquired G Jane Doe from the Boston Celtics in exchange for a 2029 second-round pick", "Los Angeles Lakers")
+    assert a == {"player": "Jane Doe", "new_team": "Los Angeles Lakers", "old_team_text": "Boston Celtics"}
+    b = ft.parse_trade("Traded F John Roe to the Miami Heat for cash", "Boston Celtics")
+    assert b == {"player": "John Roe", "new_team_text": "Miami Heat", "old_team": "Boston Celtics"}
+    assert ft.parse_trade("Signed G Cam Thomas to a rest-of-season deal and waived C Tony Bradley", "Utah Jazz") is None
+    assert ft.parse_trade("Assigned C Moussa Cisse to the G-League", "Dallas Mavericks") is None
+
+
+def test_full_season_check():
+    ok = {str(i): {"wins": 40, "losses": 42} for i in range(30)}
+    assert fetch_nba.full_season(ok)
+    assert not fetch_nba.full_season({str(i): {"wins": 10, "losses": 12} for i in range(30)})
+    assert not fetch_nba.full_season({})

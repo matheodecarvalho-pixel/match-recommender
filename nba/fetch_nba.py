@@ -138,11 +138,34 @@ def parse_injuries(payload):
         rows = []
         for i in t.get("injuries") or []:
             ath = i.get("athlete") or {}
-            rows.append({"player": ath.get("displayName"), "status": i.get("status"),
+            rows.append({"player": ath.get("displayName"), "status": i.get("status"), "date": i.get("date"),
                          "detail": (i.get("details") or {}).get("type") or i.get("shortComment")})
         if tid:
             out[tid] = rows
     return out
+
+
+def full_season(table):
+    """True when every team in a standings table has played a complete 82-game season."""
+    rows = [(v.get("wins"), v.get("losses")) for v in table.values()]
+    return len(rows) >= 28 and all(w is not None and l is not None and 80 <= w + l <= 82 for w, l in rows)
+
+
+def prior_standings(f, today, warnings):
+    """Last season's final table, for the surprise signal. ESPN names a season by the year it ends (docs, not
+    a live run), so last season = this season's start year. The answer is accepted only when all teams have a
+    complete 82-game record. If ESPN labels seasons differently the table is partial, the check fails and the
+    signal stays off: a wrong year is never tried, because two seasons back would look just as complete."""
+    year = today.year if today.month >= 9 else today.year - 1
+    try:
+        table = parse_standings(f.get(STANDINGS, f"standings-{year}", season=year))
+    except Exception as e:
+        warnings.append(f"prior standings {year}: {e}")
+        return {}
+    if not full_season(table):
+        warnings.append(f"prior standings {year}: not a complete 82-game table, surprise signal off")
+        return {}
+    return {k: {"wins": v["wins"], "losses": v["losses"], "win_pct": v.get("win_pct")} for k, v in table.items()}
 
 
 class Fetcher:
@@ -172,7 +195,7 @@ def main():
     ap.add_argument("--days", type=int, default=7)
     args = ap.parse_args()
     f, warnings = Fetcher(args.debug), []
-    games, standings, injuries = [], {}, {}
+    games, standings, injuries, prior = [], {}, {}, {}
     today = datetime.now(timezone.utc).date()
     # NBA games tip off late evening US time = night in Paris; ESPN groups by US date, so start one day back.
     for d in range(-1, args.days + 1):
@@ -192,6 +215,7 @@ def main():
         injuries = parse_injuries(f.get(f"{SITE}/injuries", "injuries"))
     except Exception as e:
         warnings.append(f"injuries: {e}")
+    prior = prior_standings(f, today, warnings)
     seen, uniq = set(), []
     for g in games:
         if g["id"] not in seen:
@@ -203,9 +227,9 @@ def main():
         warnings.append("0 standings rows parsed")
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"fetched_at": datetime.now(timezone.utc).isoformat(), "games": uniq,
-                               "standings": standings, "injuries": injuries, "warnings": warnings},
+                               "standings": standings, "prior_standings": prior, "injuries": injuries, "warnings": warnings},
                               ensure_ascii=False), encoding="utf-8")
-    print(f"{len(uniq)} games, {len(standings)} standings rows, {len(injuries)} teams with injury lists")
+    print(f"{len(uniq)} games, {len(standings)} standings rows, {len(prior)} prior-season rows, {len(injuries)} teams with injury lists")
     for w in warnings:
         print("WARNING:", w, file=sys.stderr)
 

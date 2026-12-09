@@ -16,7 +16,7 @@
   // What follows you between devices. Not synced: whether you've seen the landing page and
   // which tab is open, which belong to the device.
   const SYNC_KEYS = ["mr.feed", "mr.style", "mr.favourites", "mr.competitions", "mr.country",
-    "mr.sort", "mr.hideScores", "mr.myTeam"];
+    "mr.sort", "mr.hideScores", "mr.myTeam", "eyeball.nba.favs"];
   const RELOADED = "eyeball.synced";  // sessionStorage: reload at most once after pulling settings
 
   // Launch switch. While false, the account button only appears for people who opened the site
@@ -78,11 +78,14 @@
     if (error) return setStatus("Couldn't reach your account. Your settings are still saved on this device.");
     if (!data) return push();
     const cloud = data.settings || {};
-    let changed = false;
+    let changed = false, addBack = false;
     for (const k of SYNC_KEYS) {
+      // Accounts made before NBA favourites existed have no such key: keep this device's and save them up.
+      if (k === "eyeball.nba.favs" && !(k in cloud)) { addBack = store.get(k) != null; continue; }
       const v = k in cloud ? cloud[k] : null;
       if (store.get(k) !== v) { store.set(k, v); changed = true; }
     }
+    if (addBack) push();
     if (changed && !sessionStorage.getItem(RELOADED)) {
       try { sessionStorage.setItem(RELOADED, "1"); } catch { /* ignore */ }
       location.replace(location.pathname);  // also drops any sign-in token from the address bar
@@ -114,6 +117,7 @@
 
   function paint() {
     const btn = $("open-account");
+    if (!btn) return;  // the NBA page has no account panel: it only syncs
     btn.classList.toggle("on", !!user);
     btn.setAttribute("aria-label", user ? "Account: signed in" : "Sign in to save your settings");
     const lbl = $("landing-account-label");
@@ -202,6 +206,10 @@
 
   function setup() {
     if (!enabled()) return;  // button stays hidden, nothing loads
+    if (!$("open-account")) {  // NBA page: no panel, but a signed-in device still syncs its favourites
+      if (store.get(SESSION_KEY)) getClient().catch(() => {});
+      return;
+    }
     $("open-account").hidden = false;
     $("landing-account").hidden = false;  // the home page offers it too
     const dialog = $("account");

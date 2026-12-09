@@ -72,6 +72,10 @@ jobs:
       - name: Score matches
         run: python scripts/build.py
 
+      - name: NBA trades (feeds the former-team signal; never blocks football)
+        continue-on-error: true
+        run: python nba/fetch_trades.py
+
       - name: Commit fresh data
         run: |
           git config user.name "github-actions[bot]"

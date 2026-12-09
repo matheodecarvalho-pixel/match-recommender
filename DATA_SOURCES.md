@@ -56,5 +56,7 @@ To decide, read in a browser: transfermarkt.com/intern/anb (terms; look for clau
 | Games, records, odds, broadcasts, injuries, standings | ESPN public JSON feed (unofficial, no key), `nba/fetch_nba.py` | Every 30 minutes |
 | MVP ladder top 10 | NBA.com Kia MVP Ladder, read by a scheduled task | Fridays |
 | Power rankings | ESPN NBA Power Rankings, read by a scheduled task | Wednesdays |
+| Trades (former-team signal) | ESPN transactions feed (`site.api.espn.com/.../nba/transactions`), trade lines naming both clubs only, cached in `output/nba_trades.json` | Daily |
+| Last season's table (surprise signal) | ESPN standings with `season=` set to last season's end year, accepted only if complete | Every run |
 | Rivalries | `nba/data/rivalries.json`, hand-picked, to review | Static |
 Details and limits: `nba/README.md`.

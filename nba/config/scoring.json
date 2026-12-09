@@ -50,7 +50,8 @@
  },
  "injury": {
   "out_factor": 0.0,
-  "day_to_day_factor": 0.6
+  "day_to_day_factor": 0.6,
+  "max_age_days": 45
  },
  "signals": {
   "stakes": {
@@ -79,6 +80,16 @@
   "style": {
    "total_floor": 218.0,
    "total_top": 240.0
+  },
+  "former_team": {
+   "max_age_days": 300,
+   "star_value": 1.0,
+   "rotation_value": 0.4
+  },
+  "surprise": {
+   "min_games": 10,
+   "delta_floor": 0.05,
+   "delta_top": 0.25
   }
  },
  "max_reasons": 3,
@@ -95,10 +106,6 @@
   "rivalry": "{text}",
   "style": "{text}"
  },
- "zero_by_design": [
-  "former_team",
-  "surprise"
- ],
  "zero_note": "No verified free data source yet for return-to-former-team or surprise-team, so these score 0 and are left out of the story.",
  "weekly_lists": {
   "max_age_days": 21,
