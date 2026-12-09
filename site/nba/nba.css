@@ -1,0 +1,18 @@
+/* NBA theme: leather-brown night, orange accent, gold highlights (white text on orange, 4.6:1). */
+body.nba {
+  --night: #14100D; --bg: #14100D; --card: #1F1914; --raised: #2A2119; --line: #3A2E25; --bar: #3A2E25;
+  --ink: #F2EFE6; --muted: #B8AB9C;
+  --accent: #C2531A; --accent-soft: #3A2012; --must: #C2531A; --must-soft: #3A2012;
+  --gold: #D9A53F; --fav: #D9A53F; --rec: #D9A53F;
+}
+.nba .must .score, .nba .badge { background: var(--must); color: #fff; }
+.nba .badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
+.nba .card.rec .score { background: #3a2c12; color: var(--rec); }
+.nba .track .pts.on-fill { color: #fff; }
+.brand-link { text-decoration: none; color: inherit; }
+.controls-area .sort { justify-self: start; }
+.vs-row { display: flex; align-items: center; gap: 10px; }
+.vs-row img { width: 28px; height: 28px; object-fit: contain; }
+.vs-row .rec { color: var(--muted); font-size: 0.78rem; font-weight: 400; margin-left: auto; padding-left: 8px; }
+.card .teams-col { grid-column: 1; display: grid; gap: 6px; font-weight: 650; }
+.foot { max-width: 760px; }

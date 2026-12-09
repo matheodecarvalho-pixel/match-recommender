@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>eyeball NBA: which game is worth watching?</title>
+<meta name="description" content="Every NBA game in the next week scored 0-100, with the reasons in one line.">
+<meta name="theme-color" content="#14100D">
+<link rel="canonical" href="https://www.eyeball.observer/nba/">
+<link rel="icon" href="../brand/logo-nba.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/bricolage-grotesque-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="nba.css">
+</head>
+<body class="nba">
+<header class="appbar">
+  <div class="wrap appbar-inner">
+    <a class="brand-link" href="./" aria-label="eyeball NBA home">
+      <img src="../brand/logo-nba.svg" alt="" width="34" height="34">
+      <span class="wordmark">eyeball</span>
+    </a>
+    <nav class="switcher" aria-label="Sport">
+      <a href="../" aria-label="Football"><img src="../brand/logo-no-flags.svg" alt="" width="30" height="30"></a>
+      <a href="./" aria-label="NBA" aria-current="page"><img src="../brand/logo-nba.svg" alt="" width="30" height="30"></a>
+    </nav>
+  </div>
+</header>
+<div class="wrap controls-area">
+  <p class="sub" id="updated">Loading…</p>
+  <div class="sort" role="group" aria-label="Order of games in each day">
+    <button type="button" data-sort="score" aria-pressed="true">Best first</button>
+    <button type="button" data-sort="time" aria-pressed="false">By tip-off</button>
+  </div>
+</div>
+<main class="wrap" id="days"></main>
+<p class="wrap foot">Times are Paris time. Games tip off overnight, so each day below starts the night before in the US. Scores come from ESPN data (records, odds, injuries) and a public scoring recipe: tap a game to see every signal.</p>
+<script src="nba.js"></script>
+</body>
+</html>
