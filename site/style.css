@@ -455,3 +455,10 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .i-yellow-card { color: var(--gold); }
 .fav-btn, .acct-btn, .country-pick { display: inline-flex; align-items: center; gap: 4px; }
 .feed-btn > span:first-child { display: inline-flex; align-items: center; gap: 6px; }
+
+/* Sport switcher (football | NBA): two eyeball icons. */
+.switcher { display: flex; gap: 6px; }
+.switcher a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; border: 1px solid var(--line); opacity: 0.65; }
+.switcher a[aria-current="page"] { opacity: 1; border-color: var(--accent); background: var(--accent-soft); }
+.switcher a:focus-visible, .brand-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+@media (max-width: 460px) { body:not(.nba) .appbar .brand-link .wordmark { display: none; } }
