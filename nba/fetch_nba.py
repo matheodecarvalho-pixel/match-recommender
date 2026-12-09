@@ -110,7 +110,7 @@ def parse_scoreboard(payload):
                 ath = top.get("athlete") or {}
                 leaders[l.get("name")] = {"player": ath.get("displayName"), "value": num(top.get("value")),
                                           "display": top.get("displayValue")}
-            sides[c.get("homeAway")] = {"id": str(team.get("id") or ""), "abbr": team.get("abbreviation"),
+            sides[c.get("homeAway")] = {"score": num(c.get("score")), "id": str(team.get("id") or ""), "abbr": team.get("abbreviation"),
                                         "name": team.get("displayName"), "logo": team.get("logo"),
                                         "record": rec, "leaders": leaders}
         if "home" not in sides or "away" not in sides:

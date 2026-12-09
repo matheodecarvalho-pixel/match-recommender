@@ -24,6 +24,7 @@
       <a href="../" aria-label="Football"><img src="../brand/logo-no-flags.svg" alt="" width="30" height="30"></a>
       <a href="./" aria-label="NBA" aria-current="page"><img src="../brand/logo-nba.svg" alt="" width="30" height="30"></a>
     </nav>
+    <button class="tool fav-btn" id="open-favs" type="button" aria-label="Favourite teams"><span class="icon i-star" aria-hidden="true"></span> <span id="fav-count"></span></button>
   </div>
 </header>
 <div class="wrap controls-area">
@@ -34,7 +35,20 @@
   </div>
 </div>
 <main class="wrap" id="days"></main>
+<main class="wrap" id="recent" hidden>
+  <h2 class="recent-title">Worth a replay: last night</h2>
+  <label class="spoiler"><input type="checkbox" id="show-final"> Show final scores</label>
+  <div id="recent-list"></div>
+</main>
 <p class="wrap foot">Times are Paris time. Games tip off overnight, so each day below starts the night before in the US. Scores come from ESPN data (records, odds, injuries) and a public scoring recipe: tap a game to see every signal.</p>
+<dialog id="favs">
+  <form method="dialog" class="fav-panel">
+    <div class="fav-head"><h2>Favourite teams</h2><button class="close" value="close" aria-label="Close">×</button></div>
+    <p class="hint">Their games get a boost and a gold border. Saved on this device only.</p>
+    <div class="fav-list" id="fav-list"></div>
+  </form>
+</dialog>
+<script src="../icons.js"></script>
 <script src="nba.js"></script>
 </body>
 </html>

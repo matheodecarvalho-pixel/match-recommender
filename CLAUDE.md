@@ -39,6 +39,7 @@ scripts/scrape_europe.py  daily Europa + Conference League fixtures/results
 scripts/build_teams.py  regenerates teams.csv from the data files
 scripts/scrape_transfermarkt.py  squads + managers with previous club (twice a season)
 scripts/revenge.py      revenge flags from the newest Transfermarkt snapshot
+nba/                    NBA section: fetch_nba.py, score_nba.py, config, data (see nba/README.md)
 brand/                  logo files (SVG/PNG) and BRAND.md: colours, fonts, usage
 output/                 generated JSON (pipeline writes here)
 site/                   the website

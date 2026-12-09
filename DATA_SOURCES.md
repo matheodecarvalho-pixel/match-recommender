@@ -49,3 +49,12 @@ Clean sheets, minutes without conceding, fewest goals conceded, career totals an
 - Nothing was changed in the scraper and no new scraping was added.
 
 To decide, read in a browser: transfermarkt.com/intern/anb (terms; look for clauses on automated access, crawlers or data extraction, and on reproducing content) and transfermarkt.com/robots.txt. Options if the terms forbid it: (a) keep the revenge signal but stop committing the raw snapshot (gitignore `output/transfermarkt/`, keep only the derived flags), (b) switch revenge moves to a free source with clear terms (Wikidata has player clubs with dates, CC0), or (c) turn the revenge signal off (it then scores 0, per the rules).
+
+## NBA (added Dec 2026)
+| Data | Source | Cadence |
+|---|---|---|
+| Games, records, odds, broadcasts, injuries, standings | ESPN public JSON feed (unofficial, no key), `nba/fetch_nba.py` | Every 30 minutes |
+| MVP ladder top 10 | NBA.com Kia MVP Ladder, read by a scheduled task | Fridays |
+| Power rankings | ESPN NBA Power Rankings, read by a scheduled task | Wednesdays |
+| Rivalries | `nba/data/rivalries.json`, hand-picked, to review | Static |
+Details and limits: `nba/README.md`.

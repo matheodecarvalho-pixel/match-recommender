@@ -60,11 +60,14 @@
   },
   "quality": {
    "top_win_pct": 0.75,
-   "floor_win_pct": 0.35
+   "floor_win_pct": 0.35,
+   "power_rank_share": 0.5
   },
   "stars": {
    "points_star": 25.0,
-   "points_floor": 15.0
+   "points_floor": 15.0,
+   "ladder_top_value": 1.0,
+   "ladder_step": 0.05
   },
   "closeness": {
    "spread_zero_points": 12.0
@@ -96,5 +99,10 @@
   "former_team",
   "surprise"
  ],
- "zero_note": "No verified free data source yet for return-to-former-team or surprise-team, so these score 0 and are left out of the story."
+ "zero_note": "No verified free data source yet for return-to-former-team or surprise-team, so these score 0 and are left out of the story.",
+ "weekly_lists": {
+  "max_age_days": 21,
+  "note": "A list older than this is ignored, so a missed weekly check never feeds stale data into scores."
+ },
+ "recent_hours": 36
 }
