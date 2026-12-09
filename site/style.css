@@ -89,6 +89,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 .facts span { color: var(--muted); font-size: 0.8rem; }
 .landing-cta { display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 340px; margin-top: 6px; }
 .secondary { font: inherit; font-weight: 600; cursor: pointer; width: 100%; padding: 12px; border-radius: 10px; background: transparent; color: var(--ink); border: 1px solid var(--line); }
+.landing-link { font: inherit; font-weight: 600; cursor: pointer; align-self: center; display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; background: none; border: none; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 520px) { .facts { grid-template-columns: 1fr; } .facts li { grid-template-columns: auto 1fr; gap: 10px; text-align: left; align-items: baseline; } }
 
 /* App bar */
