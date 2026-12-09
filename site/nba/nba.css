@@ -1,14 +1,13 @@
-/* NBA theme: leather-brown night, orange accent, gold highlights (white text on orange, 4.6:1). */
+/* NBA theme, option C "Cognac": brown night, orange accent, gold highlights. Dark text on orange (5.1:1);
+   white on this orange would only reach 3.4:1. */
 body.nba {
-  --night: #14100D; --bg: #14100D; --card: #1F1914; --raised: #2A2119; --line: #3A2E25; --bar: #3A2E25;
+  --night: #24150A; --bg: #24150A; --card: #34200F; --raised: #432A15; --line: #4A2F1B; --bar: #55361F;
   --ink: #F2EFE6; --muted: #B8AB9C;
-  --accent: #C2531A; --accent-soft: #3A2012; --must: #C2531A; --must-soft: #3A2012;
-  --gold: #D9A53F; --fav: #D9A53F; --rec: #D9A53F;
+  --accent: #DB6A27; --accent-soft: #3F2412; --must: #DB6A27; --must-soft: #3F2412;
+  --gold: #EDBC4F; --fav: #EDBC4F; --rec: #EDBC4F;
 }
-.nba .must .score, .nba .badge { background: var(--must); color: #fff; }
 .nba .badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
-.nba .card.rec .score { background: #3a2c12; color: var(--rec); }
-.nba .track .pts.on-fill { color: #fff; }
+.nba .card.rec .score { background: #4A3512; color: var(--rec); }
 .brand-link { text-decoration: none; color: inherit; }
 .controls-area .sort { justify-self: start; }
 .vs-row { display: flex; align-items: center; gap: 10px; }

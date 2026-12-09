@@ -3,8 +3,8 @@
 <clipPath id="ball-nba"><circle cx="0" cy="0" r="200"></circle></clipPath>
 <clipPath id="eye-nba"><path d="M -82 0 Q 0 -90 82 0 Q 0 90 -82 0 Z"></path></clipPath>
 </defs>
-<circle cx="0" cy="0" r="200" fill="#C2531A"></circle>
-<g clip-path="url(#ball-nba)" fill="none" stroke="#14100D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="0" cy="0" r="200" fill="#DB6A27"></circle>
+<g clip-path="url(#ball-nba)" fill="none" stroke="#24150A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
 <line x1="0" y1="-200" x2="0" y2="200"></line>
 <line x1="-200" y1="0" x2="200" y2="0"></line>
 <path d="M -140 -143 Q -20 0 -140 143"></path>
@@ -14,11 +14,11 @@
 <g clip-path="url(#eye-nba)">
 <circle cx="0" cy="0" r="40" fill="#7A4522"></circle>
 <circle cx="0" cy="0" r="27" fill="none" stroke="#9A6334" stroke-width="3"></circle>
-<circle cx="0" cy="0" r="40" fill="none" stroke="#14100D" stroke-width="3.5"></circle>
-<circle cx="0" cy="0" r="16" fill="#14100D"></circle>
+<circle cx="0" cy="0" r="40" fill="none" stroke="#24150A" stroke-width="3.5"></circle>
+<circle cx="0" cy="0" r="16" fill="#24150A"></circle>
 <circle cx="8.5" cy="-8.5" r="5.5" fill="#F2EFE6"></circle>
 </g>
-<path d="M -82 0 Q 0 -90 82 0 Q 0 90 -82 0 Z" fill="none" stroke="#14100D" stroke-width="7" stroke-linejoin="round"></path>
-<circle cx="0" cy="0" r="200" fill="none" stroke="#14100D" stroke-width="10"></circle>
-<circle cx="0" cy="0" r="208" fill="none" stroke="#D9A53F" stroke-width="5"></circle>
+<path d="M -82 0 Q 0 -90 82 0 Q 0 90 -82 0 Z" fill="none" stroke="#24150A" stroke-width="7" stroke-linejoin="round"></path>
+<circle cx="0" cy="0" r="200" fill="none" stroke="#24150A" stroke-width="10"></circle>
+<circle cx="0" cy="0" r="208" fill="none" stroke="#EDBC4F" stroke-width="5"></circle>
 </svg>
