@@ -1,0 +1,183 @@
+"""Fetch NBA games, standings and injuries from ESPN's public JSON feed (no key, unofficial).
+
+  python nba/fetch_nba.py            # next 7 days + standings + injuries -> output/nba_raw.json
+  python nba/fetch_nba.py --debug    # also dumps every raw response to output/nba_debug/
+
+Field names below come from reading ESPN's feed through summaries, never from a live run in the
+sandbox (its network cannot reach ESPN). The parsers are therefore defensive: a missing field gives
+None, never a guess, and anything unparsable is listed in "warnings". First real run = the real test.
+Requests are 4 seconds apart. Exits 0 even on failure so the football job is never blocked.
+"""
+import argparse, json, sys, time
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "output" / "nba_raw.json"
+DEBUG = ROOT / "output" / "nba_debug"
+SITE = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
+STANDINGS = "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+HEADERS = {"User-Agent": "personal-match-recommender/0.1 (personal use)"}
+DELAY = 4
+
+
+def num(v):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def stat_map(entry):
+    """ESPN standings entry -> {stat name: value}. Values may be numbers or strings."""
+    out = {}
+    for s in (entry.get("stats") or []):
+        name = s.get("name") or s.get("type")
+        if name:
+            out[name] = s.get("value") if s.get("value") is not None else s.get("displayValue")
+    return out
+
+
+def parse_standings(payload):
+    """-> {espn_team_id: {abbr, conference, wins, losses, win_pct, games_behind, streak, l10,
+    points_for, points_against, seed}}. Missing values stay None."""
+    rows = {}
+    groups = payload.get("children") or []
+    for g in groups:
+        conf = "East" if "east" in (g.get("name") or "").lower() else "West" if "west" in (g.get("name") or "").lower() else None
+        for e in (g.get("standings") or {}).get("entries") or []:
+            team = e.get("team") or {}
+            s = stat_map(e)
+            tid = str(team.get("id") or "")
+            if not tid:
+                continue
+            l10 = None
+            for s2 in e.get("stats") or []:
+                if (s2.get("name") or "").lower() in ("lasttengames", "last ten games") or s2.get("type") == "lasttengames":
+                    l10 = s2.get("displayValue")
+            rows[tid] = {"abbr": team.get("abbreviation"), "name": team.get("displayName"), "conference": conf,
+                         "wins": num(s.get("wins")), "losses": num(s.get("losses")),
+                         "win_pct": num(s.get("winPercent")), "games_behind": num(s.get("gamesBehind")),
+                         "streak": s.get("streak"), "l10": l10,
+                         "points_for": num(s.get("avgPointsFor")), "points_against": num(s.get("avgPointsAgainst")),
+                         "seed": num(s.get("playoffSeed"))}
+    return rows
+
+
+def parse_scoreboard(payload):
+    """-> list of games: id, kickoff_utc (ISO), status, season_type, note, teams (home/away dicts),
+    spread, over_under, broadcasts, leaders."""
+    games = []
+    for ev in payload.get("events") or []:
+        comp = (ev.get("competitions") or [{}])[0]
+        sides = {}
+        for c in comp.get("competitors") or []:
+            team = c.get("team") or {}
+            rec = next((r.get("summary") for r in (c.get("records") or []) if r.get("type") in ("total", None)), None)
+            leaders = {}
+            for l in c.get("leaders") or []:
+                top = (l.get("leaders") or [{}])[0]
+                ath = top.get("athlete") or {}
+                leaders[l.get("name")] = {"player": ath.get("displayName"), "value": num(top.get("value")),
+                                          "display": top.get("displayValue")}
+            sides[c.get("homeAway")] = {"id": str(team.get("id") or ""), "abbr": team.get("abbreviation"),
+                                        "name": team.get("displayName"), "logo": team.get("logo"),
+                                        "record": rec, "leaders": leaders}
+        if "home" not in sides or "away" not in sides:
+            continue
+        odds = (comp.get("odds") or [{}])[0]
+        notes = [n.get("headline") for n in (comp.get("notes") or ev.get("notes") or []) if n.get("headline")]
+        bcast = []
+        for b in comp.get("broadcasts") or []:
+            bcast += b.get("names") or []
+        games.append({"id": str(ev.get("id")), "kickoff_utc": ev.get("date"),
+                      "status": ((ev.get("status") or {}).get("type") or {}).get("name"),
+                      "season_type": (ev.get("season") or {}).get("type"),
+                      "note": " | ".join(notes) or None,
+                      "home": sides["home"], "away": sides["away"],
+                      "spread": num(odds.get("spread")), "over_under": num(odds.get("overUnder")),
+                      "broadcasts": bcast})
+    return games
+
+
+def parse_injuries(payload):
+    """-> {espn_team_id: [{player, status, detail}]}. Status as ESPN writes it (Out, Day-To-Day...)."""
+    out = {}
+    for t in payload.get("injuries") or []:
+        tid = str(t.get("id") or "")
+        rows = []
+        for i in t.get("injuries") or []:
+            ath = i.get("athlete") or {}
+            rows.append({"player": ath.get("displayName"), "status": i.get("status"),
+                         "detail": (i.get("details") or {}).get("type") or i.get("shortComment")})
+        if tid:
+            out[tid] = rows
+    return out
+
+
+class Fetcher:
+    def __init__(self, debug):
+        self.s = requests.Session()
+        self.s.headers.update(HEADERS)
+        self.last = 0.0
+        self.debug = debug
+
+    def get(self, url, tag, **params):
+        wait = DELAY - (time.monotonic() - self.last)
+        if wait > 0:
+            time.sleep(wait)
+        self.last = time.monotonic()
+        r = self.s.get(url, params=params or None, timeout=30)
+        r.raise_for_status()
+        data = r.json()
+        if self.debug:
+            DEBUG.mkdir(parents=True, exist_ok=True)
+            (DEBUG / f"{tag}.json").write_text(json.dumps(data, indent=1), encoding="utf-8")
+        return data
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--debug", action="store_true")
+    ap.add_argument("--days", type=int, default=7)
+    args = ap.parse_args()
+    f, warnings = Fetcher(args.debug), []
+    games, standings, injuries = [], {}, {}
+    today = datetime.now(timezone.utc).date()
+    # NBA games tip off late evening US time = night in Paris; ESPN groups by US date, so start one day back.
+    for d in range(-1, args.days + 1):
+        day = (today + timedelta(days=d)).strftime("%Y%m%d")
+        try:
+            games += parse_scoreboard(f.get(f"{SITE}/scoreboard", f"scoreboard-{day}", dates=day))
+        except Exception as e:
+            warnings.append(f"scoreboard {day}: {e}")
+    try:
+        standings = parse_standings(f.get(STANDINGS, "standings", level=3))
+    except Exception as e:
+        warnings.append(f"standings: {e}")
+    try:
+        injuries = parse_injuries(f.get(f"{SITE}/injuries", "injuries"))
+    except Exception as e:
+        warnings.append(f"injuries: {e}")
+    seen, uniq = set(), []
+    for g in games:
+        if g["id"] not in seen:
+            seen.add(g["id"])
+            uniq.append(g)
+    if not uniq:
+        warnings.append("0 games parsed: run with --debug and check output/nba_debug/")
+    if not standings:
+        warnings.append("0 standings rows parsed")
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(json.dumps({"fetched_at": datetime.now(timezone.utc).isoformat(), "games": uniq,
+                               "standings": standings, "injuries": injuries, "warnings": warnings},
+                              ensure_ascii=False), encoding="utf-8")
+    print(f"{len(uniq)} games, {len(standings)} standings rows, {len(injuries)} teams with injury lists")
+    for w in warnings:
+        print("WARNING:", w, file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

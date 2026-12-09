@@ -80,11 +80,18 @@ jobs:
           git diff --cached --quiet || git commit -m "Daily update $(date -u +%Y-%m-%d)"
           git push
 
+      - name: NBA games (fetch and score; never blocks football)
+        continue-on-error: true
+        run: |
+          python nba/fetch_nba.py
+          python nba/score_nba.py
+
       - name: Assemble site
         run: |
           mkdir -p _site
           cp -r site/* _site/
           cp output/matches_ranked.json output/results.json data/broadcasters.json _site/
+          cp output/nba_matches_ranked.json _site/ 2>/dev/null || true
           # One subscribable season calendar per team (calendars/<team>.ics).
           python scripts/calendars.py _site/calendars
           # One page of data per team for the My team tab (teams/<team>.json).

@@ -1,0 +1,215 @@
+{
+ "_note": "ESPN team ids written from memory, NOT yet checked against the live feed. Matching uses the ESPN id first, then abbreviation, then name; the first real run logs any team it cannot match.",
+ "teams": [
+  {
+   "abbr": "ATL",
+   "espn_id": "1",
+   "name": "Atlanta Hawks",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
+  },
+  {
+   "abbr": "BOS",
+   "espn_id": "2",
+   "name": "Boston Celtics",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
+  },
+  {
+   "abbr": "BKN",
+   "espn_id": "17",
+   "name": "Brooklyn Nets",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
+  },
+  {
+   "abbr": "CHA",
+   "espn_id": "30",
+   "name": "Charlotte Hornets",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
+  },
+  {
+   "abbr": "CHI",
+   "espn_id": "4",
+   "name": "Chicago Bulls",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
+  },
+  {
+   "abbr": "CLE",
+   "espn_id": "5",
+   "name": "Cleveland Cavaliers",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
+  },
+  {
+   "abbr": "DAL",
+   "espn_id": "6",
+   "name": "Dallas Mavericks",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
+  },
+  {
+   "abbr": "DEN",
+   "espn_id": "7",
+   "name": "Denver Nuggets",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png"
+  },
+  {
+   "abbr": "DET",
+   "espn_id": "8",
+   "name": "Detroit Pistons",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
+  },
+  {
+   "abbr": "GS",
+   "espn_id": "9",
+   "name": "Golden State Warriors",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png"
+  },
+  {
+   "abbr": "HOU",
+   "espn_id": "10",
+   "name": "Houston Rockets",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png"
+  },
+  {
+   "abbr": "IND",
+   "espn_id": "11",
+   "name": "Indiana Pacers",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+  },
+  {
+   "abbr": "LAC",
+   "espn_id": "12",
+   "name": "LA Clippers",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
+  },
+  {
+   "abbr": "LAL",
+   "espn_id": "13",
+   "name": "Los Angeles Lakers",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
+  },
+  {
+   "abbr": "MEM",
+   "espn_id": "29",
+   "name": "Memphis Grizzlies",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+  },
+  {
+   "abbr": "MIA",
+   "espn_id": "14",
+   "name": "Miami Heat",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
+  },
+  {
+   "abbr": "MIL",
+   "espn_id": "15",
+   "name": "Milwaukee Bucks",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
+  },
+  {
+   "abbr": "MIN",
+   "espn_id": "16",
+   "name": "Minnesota Timberwolves",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
+  },
+  {
+   "abbr": "NO",
+   "espn_id": "3",
+   "name": "New Orleans Pelicans",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
+  },
+  {
+   "abbr": "NY",
+   "espn_id": "18",
+   "name": "New York Knicks",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
+  },
+  {
+   "abbr": "OKC",
+   "espn_id": "25",
+   "name": "Oklahoma City Thunder",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
+  },
+  {
+   "abbr": "ORL",
+   "espn_id": "19",
+   "name": "Orlando Magic",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
+  },
+  {
+   "abbr": "PHI",
+   "espn_id": "20",
+   "name": "Philadelphia 76ers",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
+  },
+  {
+   "abbr": "PHX",
+   "espn_id": "21",
+   "name": "Phoenix Suns",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png"
+  },
+  {
+   "abbr": "POR",
+   "espn_id": "22",
+   "name": "Portland Trail Blazers",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
+  },
+  {
+   "abbr": "SAC",
+   "espn_id": "23",
+   "name": "Sacramento Kings",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png"
+  },
+  {
+   "abbr": "SA",
+   "espn_id": "24",
+   "name": "San Antonio Spurs",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
+  },
+  {
+   "abbr": "TOR",
+   "espn_id": "28",
+   "name": "Toronto Raptors",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png"
+  },
+  {
+   "abbr": "UTAH",
+   "espn_id": "26",
+   "name": "Utah Jazz",
+   "conference": "West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png"
+  },
+  {
+   "abbr": "WSH",
+   "espn_id": "27",
+   "name": "Washington Wizards",
+   "conference": "East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
+  }
+ ]
+}
