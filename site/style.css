@@ -461,4 +461,9 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .switcher a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; border: 1px solid var(--line); opacity: 0.65; }
 .switcher a[aria-current="page"] { opacity: 1; border-color: var(--accent); background: var(--accent-soft); }
 .switcher a:focus-visible, .brand-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-@media (max-width: 460px) { body:not(.nba) .appbar .brand-link .wordmark { display: none; } }
+@media (max-width: 400px) {
+  .brand-link .wordmark { font-size: 1.15rem; }
+  .brand-link img { width: 28px; height: 28px; }
+  .switcher { gap: 4px; }
+  .switcher a { width: 32px; height: 32px; }
+}
