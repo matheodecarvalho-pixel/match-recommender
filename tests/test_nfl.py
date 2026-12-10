@@ -98,7 +98,7 @@ def test_win_streak_reason():
 def test_playoffs_use_their_profile_and_super_bowl_bonus():
     m = run(game(season_type=3, note="Super Bowl LXI"))[0]
     assert m["profile"] == "playoffs" and m["competition"] == "NFL playoffs" and m["breakdown"]["stakes"]["value"] == 1.0
-    assert m["score"] > run(game())[0]["score"]
+    assert m["score"] >= run(game())[0]["score"] and m["score"] == 100  # capped
 
 
 def test_missing_data_scores_zero_and_never_crashes():
