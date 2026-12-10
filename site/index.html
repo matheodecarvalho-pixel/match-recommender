@@ -65,10 +65,6 @@
       <a href="nfl/" aria-label="NFL"><img src="brand/logo-nfl.svg" alt="" width="26" height="26"></a>
     </nav>
     <div class="appbar-tools">
-      <label class="tool country-pick" title="Where to watch: uses your device's time zone, nothing is sent anywhere">
-        <span class="icon i-tv" aria-hidden="true"></span>
-        <select id="country" aria-label="Country for where to watch"></select>
-      </label>
       <button class="tool fav-btn" id="open-favs" type="button" aria-label="Favourite teams"><span class="icon i-star" aria-hidden="true"></span> <span id="fav-count"></span></button>
       <button class="tool acct-btn" id="open-account" type="button" aria-label="Sign in to save your settings" hidden><span class="icon i-account" aria-hidden="true"></span></button>
     </div>
@@ -180,6 +176,11 @@
       <h2>Your account</h2>
       <form method="dialog"><button class="close" value="close" aria-label="Close">×</button></form>
     </div>
+    <div class="watch-where">
+      <label for="country" class="acct-label"><span class="icon i-tv" aria-hidden="true"></span> Where to watch</label>
+      <select id="country" class="country-sel" aria-label="Country for where to watch"></select>
+      <p class="hint">Picks the TV channels shown on each match. Uses your device's time zone by default; nothing is sent anywhere.</p>
+    </div>
     <div id="acct-out">
       <p class="hint">Optional. Sign in or sign up with just your email: if you are new, your account is created in the same step. My Feed, My Style, favourite teams and filters then follow you to every device. No password: we email you a sign-in link.</p>
       <form id="acct-form" class="acct-form">
@@ -218,6 +219,7 @@
     <a href="https://www.instagram.com/eyeball.observer/" target="_blank" rel="noopener"><span class="icon i-instagram" aria-hidden="true"></span> Instagram</a>
     <a href="https://www.tiktok.com/@eyeball.observer" target="_blank" rel="noopener"><span class="icon i-tiktok" aria-hidden="true"></span> TikTok</a>
   </p>
+  <p class="foot-watch"><label for="country-foot"><span class="icon i-tv" aria-hidden="true"></span> Where to watch:</label> <select id="country-foot" class="country-sel" aria-label="Country for where to watch"></select></p>
 </footer>
 </div>
 

@@ -462,3 +462,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .switcher a[aria-current="page"] { opacity: 1; border-color: var(--accent); background: var(--accent-soft); }
 .switcher a:focus-visible, .brand-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 @media (max-width: 460px) { body:not(.nba) .appbar .brand-link .wordmark { display: none; } }
+.watch-where { display: grid; gap: 6px; margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.watch-where select { font: inherit; color: var(--ink); background: var(--raised); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; max-width: 100%; }
+.foot-watch { margin: 10px 0 0; }
+.foot-watch select { font: inherit; color: var(--ink); background: var(--raised); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; }

@@ -223,19 +223,23 @@ function watchSource(m) {
 }
 
 function setupCountry() {
-  const select = document.getElementById("country");
+  // Two pickers (account panel and page footer) stay in sync.
+  const selects = [...document.querySelectorAll("select.country-sel")];
   const auto = deviceCountry();
   country = load(COUNTRY_KEY, null) || auto;
   const names = Object.entries(tv?.countries || {}).sort((a, b) => a[1].localeCompare(b[1]));
-  select.replaceChildren(
-    el("option", { value: "" }, auto ? `Auto (${tv.countries[auto] || auto})` : "Pick a country"),
-    ...names.map(([code, name]) => el("option", { value: code }, name)));
-  select.value = load(COUNTRY_KEY, null) || "";
-  select.addEventListener("change", () => {
-    country = select.value || auto;
-    save(COUNTRY_KEY, select.value || null);
-    render();
-  });
+  for (const select of selects) {
+    select.replaceChildren(
+      el("option", { value: "" }, auto ? `Auto (${tv.countries[auto] || auto})` : "Pick a country"),
+      ...names.map(([code, name]) => el("option", { value: code }, name)));
+    select.value = load(COUNTRY_KEY, null) || "";
+    select.addEventListener("change", () => {
+      country = select.value || auto;
+      save(COUNTRY_KEY, select.value || null);
+      for (const other of selects) other.value = select.value;
+      render();
+    });
+  }
 }
 
 async function fetchData() {
