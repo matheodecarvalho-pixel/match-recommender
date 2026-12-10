@@ -1,0 +1,22 @@
+/* NFL theme "Gridiron": navy night, chalk text, red for must-watch, light blue for favourites. White text on the red reaches 4.9:1. */
+body.nfl {
+  --night: #0A1626; --bg: #0A1626; --card: #11233A; --raised: #1A3252; --line: #22406A; --bar: #2A4C7C;
+  --ink: #F4F1EA; --muted: #9FB0C6;
+  --accent: #D62839; --accent-soft: #3A1620; --must: #D62839; --must-soft: #3A1620;
+  --gold: #6C9BEA; --fav: #6C9BEA; --rec: #6C9BEA;
+}
+  --gold: #EDBC4F; --fav: #EDBC4F; --rec: #EDBC4F;
+}
+.nfl .badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
+.nfl .card.rec .score { background: #1B3558; color: var(--rec); }
+.brand-link { text-decoration: none; color: inherit; }
+.controls-area .sort { justify-self: start; }
+.vs-row { display: flex; align-items: center; gap: 10px; }
+.vs-row img { width: 28px; height: 28px; object-fit: contain; }
+.vs-row .rec { color: var(--muted); font-size: 0.78rem; font-weight: 400; margin-left: auto; padding-left: 8px; }
+.card .teams-col { grid-column: 1; display: grid; gap: 6px; font-weight: 650; }
+.foot { max-width: 760px; }
+.appbar-inner .fav-btn { margin-left: auto; }
+.recent-title { font-family: var(--display); font-size: 1.1rem; margin: 28px 0 6px; }
+.spoiler { display: flex; gap: 8px; align-items: center; color: var(--muted); font-size: 0.85rem; margin-bottom: 10px; }
+.final { font-variant-numeric: tabular-nums; font-weight: 650; color: var(--ink); }

@@ -1,0 +1,89 @@
+{
+ "window_days": 7,
+ "scale": {
+  "reference": 92,
+  "note": "copied from the NBA; calibrate on real NFL weeks after the first run"
+ },
+ "must_watch": {
+  "threshold": 85,
+  "tier1_rivalry": false
+ },
+ "recommended_threshold": 75,
+ "profiles": {
+  "regular": {
+   "stakes": 30,
+   "quality": 20,
+   "stars": 20,
+   "closeness": 15,
+   "form": 10,
+   "rivalry": 15,
+   "style": 10
+  },
+  "playoffs": {
+   "stakes": 40,
+   "quality": 10,
+   "stars": 25,
+   "closeness": 15,
+   "form": 5,
+   "rivalry": 15,
+   "style": 10
+  }
+ },
+ "bonus": {
+  "playoffs": 5,
+  "super_bowl": 10
+ },
+ "injury": {
+  "out_factor": 0.0,
+  "doubtful_factor": 0.3,
+  "questionable_factor": 0.8,
+  "max_age_days": 45
+ },
+ "signals": {
+  "stakes": {
+   "bubble_center_rank": 5,
+   "spread_ranks": 8,
+   "min_games_full": 10,
+   "division_gap_games": 1.0,
+   "division_value": 0.9
+  },
+  "quality": {
+   "floor_win_pct": 0.3,
+   "top_win_pct": 0.8
+  },
+  "stars": {
+   "qb_floor_ypg": 180,
+   "qb_top_ypg": 280,
+   "rush_floor_ypg": 40,
+   "rush_top_ypg": 100,
+   "rec_floor_ypg": 50,
+   "rec_top_ypg": 100,
+   "skill_weight": 0.8
+  },
+  "closeness": {
+   "spread_zero_points": 10.0
+  },
+  "form": {
+   "streak_top": 5,
+   "reason_from": 3
+  },
+  "style": {
+   "total_floor": 38.0,
+   "total_top": 52.0
+  },
+  "rivalry": {
+   "tier_values": {
+    "1": 1.0,
+    "2": 0.8,
+    "3": 0.6
+   },
+   "divisional_value": 0.5
+  }
+ },
+ "max_reasons": 3,
+ "recent_hours": 36,
+ "favourites": {
+  "teams": [],
+  "boost": 10
+ }
+}

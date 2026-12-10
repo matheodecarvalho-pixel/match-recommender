@@ -125,6 +125,7 @@ def parse_scoreboard(payload):
                       "season_type": (ev.get("season") or {}).get("type"),
                       "note": " | ".join(notes) or None,
                       "home": sides["home"], "away": sides["away"],
+                      "week": (ev.get("week") or {}).get("number"),
                       "spread": num(odds.get("spread")), "over_under": num(odds.get("overUnder")),
                       "broadcasts": bcast})
     return games

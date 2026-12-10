@@ -1,0 +1,261 @@
+{
+ "_note": "ESPN ids read from the live teams feed (9 Dec 2026), divisions from the NFL's alignment. Matching uses id first, then abbreviation, then name.",
+ "teams": [
+  {
+   "abbr": "ARI",
+   "espn_id": "22",
+   "name": "Arizona Cardinals",
+   "conference": "NFC",
+   "division": "NFC West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png"
+  },
+  {
+   "abbr": "ATL",
+   "espn_id": "1",
+   "name": "Atlanta Falcons",
+   "conference": "NFC",
+   "division": "NFC South",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png"
+  },
+  {
+   "abbr": "BAL",
+   "espn_id": "33",
+   "name": "Baltimore Ravens",
+   "conference": "AFC",
+   "division": "AFC North",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png"
+  },
+  {
+   "abbr": "BUF",
+   "espn_id": "2",
+   "name": "Buffalo Bills",
+   "conference": "AFC",
+   "division": "AFC East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png"
+  },
+  {
+   "abbr": "CAR",
+   "espn_id": "29",
+   "name": "Carolina Panthers",
+   "conference": "NFC",
+   "division": "NFC South",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png"
+  },
+  {
+   "abbr": "CHI",
+   "espn_id": "3",
+   "name": "Chicago Bears",
+   "conference": "NFC",
+   "division": "NFC North",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png"
+  },
+  {
+   "abbr": "CIN",
+   "espn_id": "4",
+   "name": "Cincinnati Bengals",
+   "conference": "AFC",
+   "division": "AFC North",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png"
+  },
+  {
+   "abbr": "CLE",
+   "espn_id": "5",
+   "name": "Cleveland Browns",
+   "conference": "AFC",
+   "division": "AFC North",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
+  },
+  {
+   "abbr": "DAL",
+   "espn_id": "6",
+   "name": "Dallas Cowboys",
+   "conference": "NFC",
+   "division": "NFC East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png"
+  },
+  {
+   "abbr": "DEN",
+   "espn_id": "7",
+   "name": "Denver Broncos",
+   "conference": "AFC",
+   "division": "AFC West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png"
+  },
+  {
+   "abbr": "DET",
+   "espn_id": "8",
+   "name": "Detroit Lions",
+   "conference": "NFC",
+   "division": "NFC North",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png"
+  },
+  {
+   "abbr": "GB",
+   "espn_id": "9",
+   "name": "Green Bay Packers",
+   "conference": "NFC",
+   "division": "NFC North",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png"
+  },
+  {
+   "abbr": "HOU",
+   "espn_id": "34",
+   "name": "Houston Texans",
+   "conference": "AFC",
+   "division": "AFC South",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png"
+  },
+  {
+   "abbr": "IND",
+   "espn_id": "11",
+   "name": "Indianapolis Colts",
+   "conference": "AFC",
+   "division": "AFC South",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
+  },
+  {
+   "abbr": "JAX",
+   "espn_id": "30",
+   "name": "Jacksonville Jaguars",
+   "conference": "AFC",
+   "division": "AFC South",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png"
+  },
+  {
+   "abbr": "KC",
+   "espn_id": "12",
+   "name": "Kansas City Chiefs",
+   "conference": "AFC",
+   "division": "AFC West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png"
+  },
+  {
+   "abbr": "LV",
+   "espn_id": "13",
+   "name": "Las Vegas Raiders",
+   "conference": "AFC",
+   "division": "AFC West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png"
+  },
+  {
+   "abbr": "LAC",
+   "espn_id": "24",
+   "name": "Los Angeles Chargers",
+   "conference": "AFC",
+   "division": "AFC West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png"
+  },
+  {
+   "abbr": "LAR",
+   "espn_id": "14",
+   "name": "Los Angeles Rams",
+   "conference": "NFC",
+   "division": "NFC West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png"
+  },
+  {
+   "abbr": "MIA",
+   "espn_id": "15",
+   "name": "Miami Dolphins",
+   "conference": "AFC",
+   "division": "AFC East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png"
+  },
+  {
+   "abbr": "MIN",
+   "espn_id": "16",
+   "name": "Minnesota Vikings",
+   "conference": "NFC",
+   "division": "NFC North",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png"
+  },
+  {
+   "abbr": "NE",
+   "espn_id": "17",
+   "name": "New England Patriots",
+   "conference": "AFC",
+   "division": "AFC East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png"
+  },
+  {
+   "abbr": "NO",
+   "espn_id": "18",
+   "name": "New Orleans Saints",
+   "conference": "NFC",
+   "division": "NFC South",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png"
+  },
+  {
+   "abbr": "NYG",
+   "espn_id": "19",
+   "name": "New York Giants",
+   "conference": "NFC",
+   "division": "NFC East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png"
+  },
+  {
+   "abbr": "NYJ",
+   "espn_id": "20",
+   "name": "New York Jets",
+   "conference": "AFC",
+   "division": "AFC East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png"
+  },
+  {
+   "abbr": "PHI",
+   "espn_id": "21",
+   "name": "Philadelphia Eagles",
+   "conference": "NFC",
+   "division": "NFC East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png"
+  },
+  {
+   "abbr": "PIT",
+   "espn_id": "23",
+   "name": "Pittsburgh Steelers",
+   "conference": "AFC",
+   "division": "AFC North",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png"
+  },
+  {
+   "abbr": "SF",
+   "espn_id": "25",
+   "name": "San Francisco 49ers",
+   "conference": "NFC",
+   "division": "NFC West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png"
+  },
+  {
+   "abbr": "SEA",
+   "espn_id": "26",
+   "name": "Seattle Seahawks",
+   "conference": "NFC",
+   "division": "NFC West",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png"
+  },
+  {
+   "abbr": "TB",
+   "espn_id": "27",
+   "name": "Tampa Bay Buccaneers",
+   "conference": "NFC",
+   "division": "NFC South",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png"
+  },
+  {
+   "abbr": "TEN",
+   "espn_id": "10",
+   "name": "Tennessee Titans",
+   "conference": "AFC",
+   "division": "AFC South",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png"
+  },
+  {
+   "abbr": "WSH",
+   "espn_id": "28",
+   "name": "Washington Commanders",
+   "conference": "NFC",
+   "division": "NFC East",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png"
+  }
+ ]
+}

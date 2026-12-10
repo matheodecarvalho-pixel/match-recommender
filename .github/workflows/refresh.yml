@@ -79,12 +79,19 @@ jobs:
           python nba/fetch_nba.py
           python nba/score_nba.py
 
+      - name: NFL games (fetch and score; never blocks football)
+        continue-on-error: true
+        run: |
+          python nfl/fetch_nfl.py
+          python nfl/score_nfl.py
+
       - name: Assemble site
         run: |
           mkdir -p _site
           cp -r site/* _site/
           cp output/matches_ranked.json output/results.json data/broadcasters.json _site/
           cp output/nba_matches_ranked.json _site/ 2>/dev/null || true
+          cp output/nfl_matches_ranked.json _site/ 2>/dev/null || true
           python scripts/calendars.py _site/calendars
           python scripts/team_pages.py _site/teams
           sed -i -E "s/(app\.js|account\.js|icons\.js|style\.css)\"/\1?v=$(git rev-parse --short=7 HEAD)\"/g" _site/index.html
