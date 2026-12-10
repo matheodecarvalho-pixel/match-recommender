@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T20:34:45.547730+01:00",
+ "fetched_at": "2026-12-10T19:34:27.599322+01:00",
  "source": "ESPN public JSON feed",
  "matches": [
   {
@@ -2769,12 +2769,15 @@
    "home_espn_id": "2528",
    "away": "Universitatea Craiova",
    "away_espn_id": "8089",
-   "status": "scheduled",
+   "status": "finished",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
     "Paramount+"
-   ]
+   ],
+   "home_goals": 0,
+   "away_goals": 3,
+   "winner": "away"
   },
   {
    "id": "401915800",
@@ -2785,7 +2788,7 @@
    "home_espn_id": "909",
    "away": "FC Lugano",
    "away_espn_id": "7672",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2801,7 +2804,7 @@
    "home_espn_id": "2922",
    "away": "Inter D'Escaldes",
    "away_espn_id": "20703",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2817,7 +2820,7 @@
    "home_espn_id": "20025",
    "away": "Red Star Belgrade",
    "away_espn_id": "2290",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2833,7 +2836,7 @@
    "home_espn_id": "8169",
    "away": "CSKA Sofia",
    "away_espn_id": "10834",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2849,7 +2852,7 @@
    "home_espn_id": "17856",
    "away": "FC Midtjylland",
    "away_espn_id": "572",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2865,7 +2868,7 @@
    "home_espn_id": "19246",
    "away": "Atalanta",
    "away_espn_id": "105",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2881,7 +2884,7 @@
    "home_espn_id": "126",
    "away": "Panathinaikos",
    "away_espn_id": "443",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2897,7 +2900,7 @@
    "home_espn_id": "620",
    "away": "Braga",
    "away_espn_id": "2994",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2913,7 +2916,7 @@
    "home_espn_id": "997",
    "away": "Jablonec",
    "away_espn_id": "7922",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2929,7 +2932,7 @@
    "home_espn_id": "140",
    "away": "SK Sturm Graz",
    "away_espn_id": "3746",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2945,7 +2948,7 @@
    "home_espn_id": "441",
    "away": "TSG Hoffenheim",
    "away_espn_id": "7911",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2961,7 +2964,7 @@
    "home_espn_id": "20024",
    "away": "NEC Nijmegen",
    "away_espn_id": "147",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2977,7 +2980,7 @@
    "home_espn_id": "13083",
    "away": "Juventus",
    "away_espn_id": "111",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -2993,7 +2996,7 @@
    "home_espn_id": "11505",
    "away": "Crystal Palace",
    "away_espn_id": "384",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -3009,7 +3012,7 @@
    "home_espn_id": "176",
    "away": "Celta Vigo",
    "away_espn_id": "85",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -3026,7 +3029,7 @@
    "home_espn_id": "3362",
    "away": "Olympiacos",
    "away_espn_id": "435",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -3042,7 +3045,7 @@
    "home_espn_id": "617",
    "away": "Celtic",
    "away_espn_id": "256",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -3058,7 +3061,7 @@
    "home_espn_id": "169",
    "away": "Dinamo Zagreb",
    "away_espn_id": "597",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -3983,9 +3986,18 @@
     "goals_against": 1
    },
    {
+    "team": "Universitatea Craiova",
+    "espn_id": "8089",
+    "position": 4,
+    "played": 5,
+    "points": 10,
+    "goals_for": 9,
+    "goals_against": 6
+   },
+   {
     "team": "Ajax Amsterdam",
     "espn_id": "139",
-    "position": 4,
+    "position": 5,
     "played": 4,
     "points": 9,
     "goals_for": 13,
@@ -3994,7 +4006,7 @@
    {
     "team": "Panathinaikos",
     "espn_id": "443",
-    "position": 5,
+    "position": 6,
     "played": 4,
     "points": 9,
     "goals_for": 11,
@@ -4003,7 +4015,7 @@
    {
     "team": "FC Lugano",
     "espn_id": "7672",
-    "position": 6,
+    "position": 7,
     "played": 4,
     "points": 9,
     "goals_for": 11,
@@ -4012,7 +4024,7 @@
    {
     "team": "FC Twente",
     "espn_id": "152",
-    "position": 7,
+    "position": 8,
     "played": 4,
     "points": 9,
     "goals_for": 9,
@@ -4021,7 +4033,7 @@
    {
     "team": "Trabzonspor",
     "espn_id": "997",
-    "position": 8,
+    "position": 9,
     "played": 4,
     "points": 9,
     "goals_for": 8,
@@ -4030,7 +4042,7 @@
    {
     "team": "SC Freiburg",
     "espn_id": "126",
-    "position": 9,
+    "position": 10,
     "played": 4,
     "points": 9,
     "goals_for": 6,
@@ -4039,7 +4051,7 @@
    {
     "team": "Braga",
     "espn_id": "2994",
-    "position": 10,
+    "position": 11,
     "played": 4,
     "points": 7,
     "goals_for": 6,
@@ -4048,7 +4060,7 @@
    {
     "team": "Mjällby AIF",
     "espn_id": "20301",
-    "position": 11,
+    "position": 12,
     "played": 4,
     "points": 7,
     "goals_for": 5,
@@ -4057,7 +4069,7 @@
    {
     "team": "F.C. København",
     "espn_id": "909",
-    "position": 12,
+    "position": 13,
     "played": 4,
     "points": 7,
     "goals_for": 7,
@@ -4066,7 +4078,7 @@
    {
     "team": "SK Brann",
     "espn_id": "620",
-    "position": 13,
+    "position": 14,
     "played": 4,
     "points": 7,
     "goals_for": 8,
@@ -4075,19 +4087,10 @@
    {
     "team": "Atalanta",
     "espn_id": "105",
-    "position": 14,
-    "played": 4,
-    "points": 7,
-    "goals_for": 7,
-    "goals_against": 6
-   },
-   {
-    "team": "Universitatea Craiova",
-    "espn_id": "8089",
     "position": 15,
     "played": 4,
     "points": 7,
-    "goals_for": 6,
+    "goals_for": 7,
     "goals_against": 6
    },
    {
@@ -4157,10 +4160,10 @@
     "team": "Kairat Almaty",
     "espn_id": "2528",
     "position": 23,
-    "played": 4,
+    "played": 5,
     "points": 5,
     "goals_for": 4,
-    "goals_against": 7
+    "goals_against": 10
    },
    {
     "team": "Iberia 1999",
@@ -4284,22 +4287,6 @@
  "warnings": [],
  "fixtures_ahead": [
   {
-   "id": "401915737",
-   "competition": "Conference League",
-   "kickoff_utc": "2026-12-10T15:30:00+00:00",
-   "kickoff_paris": "2026-12-10T16:30:00+01:00",
-   "home": "Kairat Almaty",
-   "home_espn_id": "2528",
-   "away": "Universitatea Craiova",
-   "away_espn_id": "8089",
-   "status": "scheduled",
-   "stage": "league-phase",
-   "season": 2026,
-   "us_tv": [
-    "Paramount+"
-   ]
-  },
-  {
    "id": "401915511",
    "competition": "Europa League",
    "kickoff_utc": "2026-12-10T17:45:00+00:00",
@@ -4308,7 +4295,7 @@
    "home_espn_id": "441",
    "away": "TSG Hoffenheim",
    "away_espn_id": "7911",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4324,7 +4311,7 @@
    "home_espn_id": "20024",
    "away": "NEC Nijmegen",
    "away_espn_id": "147",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4340,7 +4327,7 @@
    "home_espn_id": "140",
    "away": "SK Sturm Graz",
    "away_espn_id": "3746",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4356,7 +4343,7 @@
    "home_espn_id": "13083",
    "away": "Juventus",
    "away_espn_id": "111",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4372,7 +4359,7 @@
    "home_espn_id": "11505",
    "away": "Crystal Palace",
    "away_espn_id": "384",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4388,7 +4375,7 @@
    "home_espn_id": "176",
    "away": "Celta Vigo",
    "away_espn_id": "85",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4405,7 +4392,7 @@
    "home_espn_id": "3362",
    "away": "Olympiacos",
    "away_espn_id": "435",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4421,7 +4408,7 @@
    "home_espn_id": "617",
    "away": "Celtic",
    "away_espn_id": "256",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4437,7 +4424,7 @@
    "home_espn_id": "169",
    "away": "Dinamo Zagreb",
    "away_espn_id": "597",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4453,7 +4440,7 @@
    "home_espn_id": "909",
    "away": "FC Lugano",
    "away_espn_id": "7672",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4469,7 +4456,7 @@
    "home_espn_id": "2922",
    "away": "Inter D'Escaldes",
    "away_espn_id": "20703",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4485,7 +4472,7 @@
    "home_espn_id": "20025",
    "away": "Red Star Belgrade",
    "away_espn_id": "2290",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4501,7 +4488,7 @@
    "home_espn_id": "8169",
    "away": "CSKA Sofia",
    "away_espn_id": "10834",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4517,7 +4504,7 @@
    "home_espn_id": "17856",
    "away": "FC Midtjylland",
    "away_espn_id": "572",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4533,7 +4520,7 @@
    "home_espn_id": "19246",
    "away": "Atalanta",
    "away_espn_id": "105",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4549,7 +4536,7 @@
    "home_espn_id": "126",
    "away": "Panathinaikos",
    "away_espn_id": "443",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4565,7 +4552,7 @@
    "home_espn_id": "620",
    "away": "Braga",
    "away_espn_id": "2994",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
@@ -4581,7 +4568,7 @@
    "home_espn_id": "997",
    "away": "Jablonec",
    "away_espn_id": "7922",
-   "status": "scheduled",
+   "status": "live",
    "stage": "league-phase",
    "season": 2026,
    "us_tv": [
