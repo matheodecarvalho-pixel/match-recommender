@@ -1,7 +1,7 @@
 # Eyeball: brand sheet
 
 **Name:** Eyeball (lowercase in the wordmark: "eyeball")
-**Tagline:** Keep your eye on the right match.
+**Tagline:** Keep your eye on the ball.
 
 ## Logo
 A classic football. The centre patch is an eye with an emerald iris; the five other patches are the flags of France (top), Spain (right), Italy (bottom right), Germany (bottom left) and England (left).
