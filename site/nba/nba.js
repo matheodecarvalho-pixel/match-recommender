@@ -33,9 +33,18 @@ function dayLabel(day) {
   return day === today ? `Today · ${text}` : day === tomorrow ? `Tomorrow · ${text}` : text;
 }
 
-function teamRow(name, logo, record) {
-  return el("div", { class: "vs-row" }, logo ? el("img", { src: logo, alt: "", loading: "lazy" }) : null, el("span", {}, name),
-            record ? el("span", { class: "rec" }, record) : null);
+// Same layout as the football cards: away on the left, home on the right, logo over the name, a line between.
+function side(name, logo, record) {
+  return el("div", { class: "vs-side" },
+    el("div", { class: "vs-team" },
+      logo ? el("img", { class: "crest", src: logo, alt: "", width: "40", height: "40", loading: "lazy" }) : el("span", { class: "crest-gap" }),
+      el("span", { class: "vs-name" + (favs.includes(name) ? " fav" : "") }, name)),
+    record ? el("ul", { class: "vs-facts" }, el("li", {}, record)) : null);
+}
+function versus(m) {
+  return el("div", { class: "versus" }, side(m.away, m.away_logo, m.away_record),
+    el("div", { class: "vs-line" }, el("span", { class: "vs-mid", "aria-hidden": "true" }, "@")),
+    side(m.home, m.home_logo, m.home_record));
 }
 
 function breakdown(m) {
@@ -67,8 +76,8 @@ function card(m) {
       m.must_watch ? el("span", { class: "badge" }, "Must watch") : m.recommended ? el("span", { class: "badge rec" }, "Recommended") : null,
       m.broadcasts && m.broadcasts.length ? el("span", {}, m.broadcasts.join(", ")) : null),
     el("div", { class: "score", "aria-label": `Score ${shown(m)} out of 100` }, String(shown(m))),
-    el("div", { class: "teams-col" }, teamRow(m.away, m.away_logo, m.away_record), teamRow(m.home, m.home_logo, m.home_record)),
-    m.story ? el("div", { class: "story" }, m.story) : null);
+    versus(m),
+    m.story ? el("div", { class: "story both" }, m.story) : null);
   btn.addEventListener("click", () => { bd.hidden = !bd.hidden; btn.setAttribute("aria-expanded", String(!bd.hidden)); });
   return el("section", { class: cls }, btn, bd);
 }
