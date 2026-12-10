@@ -53,7 +53,7 @@ def fresh_injuries(injuries, now, cfg):
                 age = (now - datetime.fromisoformat(str(r["date"]).replace("Z", "+00:00"))).days
             except (KeyError, ValueError, TypeError):
                 age = 0
-            if age <= limit or str(r.get("status") or "").lower() in ("out", "suspension"):
+            if age <= limit or str(r.get("status") or "").lower() in ("out", "suspension", "injured reserve"):
                 keep.append(r)
         out[tid] = keep
     return out
@@ -162,7 +162,7 @@ def signals(game, st, injuries, teams, rivalry, cfg, prof, lists):
     # closeness: spread if listed, else records
     if game.get("spread") is not None:
         out["closeness"] = (clamp(1 - abs(game["spread"]) / sg["closeness"]["spread_zero_points"]),
-                            f"Spread only {abs(game['spread']):g}" if abs(game["spread"]) <= 4 else None)
+                            "Expected to be tight" if abs(game["spread"]) <= 4 else None)
     elif hs.get("win_pct") is not None and as_.get("win_pct") is not None:
         gap = abs(hs["win_pct"] - as_["win_pct"])
         out["closeness"] = (clamp(1 - gap / 0.4), "Evenly matched" if gap < 0.1 else None)
@@ -184,7 +184,7 @@ def signals(game, st, injuries, teams, rivalry, cfg, prof, lists):
     total = game.get("over_under")
     if total is None and None not in (hs.get("points_for"), hs.get("points_against"), as_.get("points_for"), as_.get("points_against")):
         total = (hs["points_for"] + hs["points_against"] + as_["points_for"] + as_["points_against"]) / 2
-    out["style"] = (scale(total, s["total_floor"], s["total_top"]), f"High scoring: total around {total:g}" if total and total >= s["total_top"] - 8 else None) if total else (0.0, None)
+    out["style"] = (scale(total, s["total_floor"], s["total_top"]), "High scoring expected" if total and total >= s["total_top"] - 8 else None) if total else (0.0, None)
     out["former_team"] = former_team(game, teams, injuries, cfg, lists)
     out["surprise"] = surprise(game, st, cfg, lists)
     return out

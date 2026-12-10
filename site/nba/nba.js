@@ -3,7 +3,7 @@ const DATA = "../nba_matches_ranked.json";
 const dayFmt = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Paris" });
 const timeFmt = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" });
 const ymd = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" });
-const LABELS = { stakes: "Stakes", quality: "Quality", stars: "Stars", closeness: "Closeness", form: "Form",
+const LABELS = { stakes: "On the line", quality: "Quality", stars: "Stars", closeness: "Closeness", form: "Form",
   rivalry: "Rivalry", style: "Style and pace", former_team: "Return to former team", surprise: "Surprise team" };
 let data = null, sortBy = "score";
 const FAV_KEY = "eyeball.nba.favs";
