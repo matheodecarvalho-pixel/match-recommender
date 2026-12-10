@@ -16,7 +16,7 @@
   // What follows you between devices. Not synced: whether you've seen the landing page and
   // which tab is open, which belong to the device.
   const SYNC_KEYS = ["mr.feed", "mr.style", "mr.favourites", "mr.competitions", "mr.country",
-    "mr.sort", "mr.hideScores", "mr.myTeam", "eyeball.nba.favs"];
+    "mr.sort", "mr.hideScores", "mr.myTeam", "eyeball.nba.favs", "eyeball.nfl.favs"];
   const RELOADED = "eyeball.synced";  // sessionStorage: reload at most once after pulling settings
 
   // Launch switch. While false, the account button only appears for people who opened the site

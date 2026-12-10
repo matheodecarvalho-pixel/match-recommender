@@ -40,6 +40,7 @@ scripts/build_teams.py  regenerates teams.csv from the data files
 scripts/scrape_transfermarkt.py  squads + managers with previous club (twice a season)
 scripts/revenge.py      revenge flags from the newest Transfermarkt snapshot
 nba/                    NBA section: fetch_nba.py, score_nba.py, config, data (see nba/README.md)
+nfl/                    NFL section: fetch_nfl.py, score_nfl.py, config, data (see nfl/README.md)
 brand/                  logo files (SVG/PNG) and BRAND.md: colours, fonts, usage
 output/                 generated JSON (pipeline writes here)
 site/                   the website

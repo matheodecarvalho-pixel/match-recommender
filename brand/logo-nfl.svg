@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-212 -212 424 424" role="img" aria-label="Eyeball NFL logo: an American football whose centre is an eye with a blue iris">
+<defs>
+<clipPath id="ball-nfl"><ellipse cx="0" cy="0" rx="200" ry="122"></ellipse></clipPath>
+<clipPath id="eye-nfl"><path d="M -82 0 Q 0 -90 82 0 Q 0 90 -82 0 Z"></path></clipPath>
+</defs>
+<g transform="rotate(-24)">
+<ellipse cx="0" cy="0" rx="200" ry="122" fill="#8A4A24"></ellipse>
+<g clip-path="url(#ball-nfl)" fill="none" stroke="#F4F1EA" stroke-width="12">
+<path d="M -142 -86 Q -112 0 -142 86"></path>
+<path d="M -166 -66 Q -140 0 -166 66"></path>
+<path d="M 142 -86 Q 112 0 142 86"></path>
+<path d="M 166 -66 Q 140 0 166 66"></path>
+</g>
+<g stroke="#F4F1EA" stroke-width="7" stroke-linecap="round">
+<line x1="-48" y1="-76" x2="48" y2="-76"></line>
+<line x1="-34" y1="-90" x2="-34" y2="-62"></line>
+<line x1="-17" y1="-90" x2="-17" y2="-62"></line>
+<line x1="0" y1="-90" x2="0" y2="-62"></line>
+<line x1="17" y1="-90" x2="17" y2="-62"></line>
+<line x1="34" y1="-90" x2="34" y2="-62"></line>
+</g>
+<path d="M -82 8 Q 0 -78 82 8 Q 0 94 -82 8 Z" transform="translate(0 4)" fill="#F4F1EA"></path>
+<g clip-path="url(#eye-nfl)" transform="translate(0 12)">
+<circle cx="0" cy="0" r="38" fill="#2F6FD6"></circle>
+<circle cx="0" cy="0" r="26" fill="none" stroke="#6C9BEA" stroke-width="3"></circle>
+<circle cx="0" cy="0" r="38" fill="none" stroke="#0A1626" stroke-width="3.5"></circle>
+<circle cx="0" cy="0" r="15" fill="#0A1626"></circle>
+<circle cx="8" cy="-8" r="5.5" fill="#F4F1EA"></circle>
+</g>
+<path d="M -82 8 Q 0 -78 82 8 Q 0 94 -82 8 Z" transform="translate(0 4)" fill="none" stroke="#0A1626" stroke-width="7" stroke-linejoin="round"></path>
+<ellipse cx="0" cy="0" rx="200" ry="122" fill="none" stroke="#0A1626" stroke-width="10"></ellipse>
+<ellipse cx="0" cy="0" rx="208" ry="130" fill="none" stroke="#D62839" stroke-width="5"></ellipse>
+</g>
+</svg>

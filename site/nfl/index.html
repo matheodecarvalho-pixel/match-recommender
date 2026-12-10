@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>eyeball NFL: which game is worth watching?</title>
+<meta name="description" content="Every NFL game in the next week scored 0-100, with the reasons in one line.">
+<meta name="theme-color" content="#0A1626">
+<link rel="canonical" href="https://www.eyeball.observer/nfl/">
+<link rel="icon" href="../brand/logo-nfl.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/bricolage-grotesque-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="nfl.css">
+</head>
+<body class="nfl">
+<header class="appbar">
+  <div class="wrap appbar-inner">
+    <a class="brand-link" href="./" aria-label="eyeball NFL home">
+      <img src="../brand/logo-nfl.svg" alt="" width="34" height="34">
+      <span class="wordmark">eyeball</span>
+    </a>
+    <nav class="switcher" aria-label="Sport">
+      <a href="../" aria-label="Football"><img src="../brand/logo-no-flags.svg" alt="" width="30" height="30"></a>
+      <a href="../nba/" aria-label="NBA"><img src="../brand/logo-nba.svg" alt="" width="30" height="30"></a>
+      <a href="./" aria-label="NFL" aria-current="page"><img src="../brand/logo-nfl.svg" alt="" width="30" height="30"></a>
+    </nav>
+    <button class="tool fav-btn" id="open-favs" type="button" aria-label="Favourite teams"><span class="icon i-star" aria-hidden="true"></span> <span id="fav-count"></span></button>
+  </div>
+</header>
+<div class="wrap controls-area">
+  <p class="sub" id="updated">Loading…</p>
+  <div class="sort" role="group" aria-label="Order of games in each day">
+    <button type="button" data-sort="score" aria-pressed="true">Best first</button>
+    <button type="button" data-sort="time" aria-pressed="false">By kickoff</button>
+  </div>
+</div>
+<main class="wrap" id="days"></main>
+<main class="wrap" id="recent" hidden>
+  <h2 class="recent-title">Worth a replay: last night</h2>
+  <label class="spoiler"><input type="checkbox" id="show-final"> Show final scores</label>
+  <div id="recent-list"></div>
+</main>
+<p class="wrap foot">Times are Paris time. Sunday evening games in the US kick off late at night in Paris, so some days start in the evening and run past midnight. Scores come from ESPN data (records, standings, injuries, leaders) and a public scoring recipe: tap a game to see every signal.</p>
+<dialog id="favs">
+  <form method="dialog" class="fav-panel">
+    <div class="fav-head"><h2>Favourite teams</h2><button class="close" value="close" aria-label="Close">×</button></div>
+    <p class="hint">Their games get a boost and a gold border. Saved on this device. Signed in on the football page? They follow your account to your other devices.</p>
+    <div class="fav-list" id="fav-list"></div>
+  </form>
+</dialog>
+<script src="../icons.js"></script>
+<script src="nfl.js"></script>
+<script src="../account.js"></script>
+</body>
+</html>

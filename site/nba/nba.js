@@ -118,36 +118,7 @@ document.getElementById("open-favs").addEventListener("click", () => data && doc
 
 document.querySelectorAll(".sort button").forEach(b => b.addEventListener("click", () => {
   sortBy = b.dataset.sort;
-  function renderRecent() {
-  const box = document.getElementById("recent"), list = document.getElementById("recent-list");
-  list.replaceChildren();
-  const rows = (data.recent || []).slice(0, 6);
-  box.hidden = !rows.length;
-  const show = document.getElementById("show-final").checked;
-  for (const m of rows) {
-    const c = card(m);
-    if (show && m.final) c.querySelector(".meta").append(el("span", { class: "final" }, `Final: ${m.away.split(" ").pop()} ${m.final.away}, ${m.home.split(" ").pop()} ${m.final.home}`));
-    list.append(c);
-  }
-  if (rows.length) list.append(el("p", { class: "zero" }, data.recent_note || ""));
-}
-document.getElementById("show-final").addEventListener("change", () => data && renderRecent());
-
-function renderFavs() {
-  const n = favs.length;
-  document.getElementById("fav-count").textContent = n ? String(n) : "";
-  const list = document.getElementById("fav-list");
-  list.replaceChildren();
-  for (const t of (data.teams || []).slice().sort()) {
-    const cb = el("input", { type: "checkbox" });
-    cb.checked = favs.includes(t);
-    cb.addEventListener("change", () => { favs = cb.checked ? [...favs, t] : favs.filter(x => x !== t); saveFavs(); renderFavs(); render(); renderRecent(); });
-    list.append(el("label", {}, cb, t));
-  }
-}
-document.getElementById("open-favs").addEventListener("click", () => data && document.getElementById("favs").showModal());
-
-document.querySelectorAll(".sort button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  document.querySelectorAll(".sort button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
   if (data) render();
 }));
 
