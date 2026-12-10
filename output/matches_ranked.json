@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:40:04.913181+01:00",
+ "generated_at": "2026-12-10T22:33:04.121741+01:00",
  "window_days": 7,
  "favourites": [],
  "favourite_boost": 0,
@@ -17,146 +17,6 @@
   "closeness": 5
  },
  "matches": [
-  {
-   "id": "espn-401915492",
-   "competition": "Europa League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T21:00:00+01:00",
-   "day": "2026-12-10",
-   "home": "Bayer Leverkusen",
-   "away": "Besiktas",
-   "score": 89,
-   "base": 76.7,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": true,
-   "recommended": true,
-   "story": "Both teams in form · Fight for a top-8 spot · 3.8 goals per game lately",
-   "story_sides": {
-    "home": [
-     "3.2 goals per game lately"
-    ],
-    "away": [
-     "4.4 goals per game lately"
-    ],
-    "both": [
-     "Fight for a top-8 spot",
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 1.0,
-     "points": 25.0,
-     "kind": "both_in_form",
-     "reason": "Both teams in form"
-    },
-    "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-8 spot"
-    },
-    "entertainment": {
-     "value": 0.95,
-     "points": 14.3,
-     "kind": "entertainment",
-     "reason": "3.8 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.895,
-     "points": 4.5,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.643,
-     "points": 12.9
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Bayer Leverkusen": 4,
-    "Besiktas": 7
-   },
-   "forms": {
-    "Bayer Leverkusen": [
-     [
-      "W",
-      "2-1",
-      "1. FC Köln"
-     ],
-     [
-      "W",
-      "4-0",
-      "SC Paderborn"
-     ],
-     [
-      "W",
-      "2-0",
-      "Dinamo Zagreb"
-     ],
-     [
-      "W",
-      "2-1",
-      "Borussia Dortmund"
-     ],
-     [
-      "W",
-      "3-1",
-      "Borussia Mönchengladbach"
-     ]
-    ],
-    "Besiktas": [
-     [
-      "W",
-      "3-0",
-      "Genclerbirligi"
-     ],
-     [
-      "W",
-      "4-2",
-      "Konyaspor"
-     ],
-     [
-      "W",
-      "2-1",
-      "Hapoel Be'er"
-     ],
-     [
-      "D",
-      "1-1",
-      "Galatasaray"
-     ],
-     [
-      "W",
-      "6-2",
-      "Samsunspor"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa",
-    "id": "401915492",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
   {
    "id": "fd-558498",
    "competition": "Serie A",
@@ -306,6 +166,146 @@
    }
   },
   {
+   "id": "espn-401915492",
+   "competition": "Europa League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-10T21:00:00+01:00",
+   "day": "2026-12-10",
+   "home": "Bayer Leverkusen",
+   "away": "Besiktas",
+   "score": 85,
+   "base": 72.8,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": true,
+   "recommended": true,
+   "story": "Both teams in form · Fight for a top-8 spot · 3.8 goals per game lately",
+   "story_sides": {
+    "home": [
+     "3.2 goals per game lately"
+    ],
+    "away": [
+     "4.4 goals per game lately"
+    ],
+    "both": [
+     "Fight for a top-8 spot",
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 1.0,
+     "points": 25.0,
+     "kind": "both_in_form",
+     "reason": "Both teams in form"
+    },
+    "stakes": {
+     "value": 1.0,
+     "points": 20.0,
+     "kind": "stakes_cutoff",
+     "reason": "Fight for a top-8 spot"
+    },
+    "entertainment": {
+     "value": 0.95,
+     "points": 14.3,
+     "kind": "entertainment",
+     "reason": "3.8 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.844,
+     "points": 4.2,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.467,
+     "points": 9.3
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Bayer Leverkusen": 5,
+    "Besiktas": 11
+   },
+   "forms": {
+    "Bayer Leverkusen": [
+     [
+      "W",
+      "2-1",
+      "1. FC Köln"
+     ],
+     [
+      "W",
+      "4-0",
+      "SC Paderborn"
+     ],
+     [
+      "W",
+      "2-0",
+      "Dinamo Zagreb"
+     ],
+     [
+      "W",
+      "2-1",
+      "Borussia Dortmund"
+     ],
+     [
+      "W",
+      "3-1",
+      "Borussia Mönchengladbach"
+     ]
+    ],
+    "Besiktas": [
+     [
+      "W",
+      "3-0",
+      "Genclerbirligi"
+     ],
+     [
+      "W",
+      "4-2",
+      "Konyaspor"
+     ],
+     [
+      "W",
+      "2-1",
+      "Hapoel Be'er"
+     ],
+     [
+      "D",
+      "1-1",
+      "Galatasaray"
+     ],
+     [
+      "W",
+      "6-2",
+      "Samsunspor"
+     ]
+    ]
+   },
+   "espn": {
+    "league": "uefa.europa",
+    "id": "401915492",
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
    "id": "espn-401915732",
    "competition": "Conference League",
    "stage": "league-phase",
@@ -313,15 +313,15 @@
    "day": "2026-12-10",
    "home": "Brighton & Hove Albion",
    "away": "Monaco",
-   "score": 81,
-   "base": 69.1,
+   "score": 78,
+   "base": 67.2,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": true,
-   "story": "Fight for a top-8 spot · Top of the table: 2nd v 1st · Wins in last 5: 1 v 3",
+   "story": "Fight for a top-8 spot · Top of the table: 4th v 1st · Wins in last 5: 1 v 3",
    "story_sides": {
     "home": [
      "1.4 goals per game lately"
@@ -331,7 +331,7 @@
     ],
     "both": [
      "Fight for a top-8 spot",
-     "Top of the table: 2nd v 1st"
+     "Top of the table: 4th v 1st"
     ]
    },
    "breakdown": {
@@ -358,8 +358,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.823,
-     "points": 4.1,
+     "value": 0.789,
+     "points": 3.9,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -368,10 +368,10 @@
      "points": 0.0
     },
     "big_match": {
-     "value": 0.957,
-     "points": 19.1,
+     "value": 0.87,
+     "points": 17.4,
      "kind": "big_match_table",
-     "reason": "Top of the table: 2nd v 1st"
+     "reason": "Top of the table: 4th v 1st"
     },
     "par": {
      "value": 0.4,
@@ -382,7 +382,7 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Brighton & Hove Albion": 2,
+    "Brighton & Hove Albion": 4,
     "Monaco": 1
    },
    "forms": {
@@ -450,6 +450,146 @@
    }
   },
   {
+   "id": "espn-401915625",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "FC Lugano",
+   "away": "Sint-Truidense",
+   "score": 78,
+   "base": 66.4,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": true,
+   "story": "Fight for a top-8 spot · Wins in last 5: 3 v 2 · 3.8 goals per game lately",
+   "story_sides": {
+    "home": [
+     "3.8 goals per game lately"
+    ],
+    "away": [
+     "3.8 goals per game lately"
+    ],
+    "both": [
+     "Fight for a top-8 spot",
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.633,
+     "points": 15.8,
+     "kind": "form",
+     "reason": "Wins in last 5: 3 v 2"
+    },
+    "stakes": {
+     "value": 1.0,
+     "points": 20.0,
+     "kind": "stakes_cutoff",
+     "reason": "Fight for a top-8 spot"
+    },
+    "entertainment": {
+     "value": 0.95,
+     "points": 14.2,
+     "kind": "entertainment",
+     "reason": "3.8 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.956,
+     "points": 4.8,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.578,
+     "points": 11.6
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "FC Lugano": 6,
+    "Sint-Truidense": 7
+   },
+   "forms": {
+    "FC Lugano": [
+     [
+      "W",
+      "3-2",
+      "Red Star Belgrade"
+     ],
+     [
+      "W",
+      "5-2",
+      "Getafe"
+     ],
+     [
+      "W",
+      "3-0",
+      "Kauno Zalgiris"
+     ],
+     [
+      "L",
+      "0-2",
+      "Jablonec"
+     ],
+     [
+      "D",
+      "1-1",
+      "F.C. København"
+     ]
+    ],
+    "Sint-Truidense": [
+     [
+      "D",
+      "1-1",
+      "SK Brann"
+     ],
+     [
+      "W",
+      "4-1",
+      "Zulte-Waregem"
+     ],
+     [
+      "D",
+      "2-2",
+      "Royal Charleroi SC"
+     ],
+     [
+      "W",
+      "2-0",
+      "Hajduk Split"
+     ],
+     [
+      "D",
+      "3-3",
+      "Racing Genk"
+     ]
+    ]
+   },
+   "espn": {
+    "league": "uefa.europa.conf",
+    "id": "401915625",
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
    "id": "espn-401915630",
    "competition": "Conference League",
    "stage": "league-phase",
@@ -457,15 +597,15 @@
    "day": "2026-12-10",
    "home": "Sint-Truidense",
    "away": "Ajax",
-   "score": 81,
-   "base": 69.9,
+   "score": 75,
+   "base": 63.7,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": true,
-   "story": "Fight for a top-8 spot · Wins in last 5: 2 v 3 · Top of the table: 3rd v 5th",
+   "story": "Fight for a top-8 spot · Wins in last 5: 2 v 3 · 3.6 goals per game lately",
    "story_sides": {
     "home": [
      "3.8 goals per game lately"
@@ -475,7 +615,7 @@
     ],
     "both": [
      "Fight for a top-8 spot",
-     "Top of the table: 3rd v 5th"
+     "Evenly matched"
     ]
    },
    "breakdown": {
@@ -502,8 +642,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.912,
-     "points": 4.6,
+     "value": 0.895,
+     "points": 4.5,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -512,10 +652,8 @@
      "points": 0.0
     },
     "big_match": {
-     "value": 0.754,
-     "points": 15.1,
-     "kind": "big_match_table",
-     "reason": "Top of the table: 3rd v 5th"
+     "value": 0.45,
+     "points": 9.0
     },
     "par": {
      "value": 0.0,
@@ -524,8 +662,8 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Sint-Truidense": 3,
-    "Ajax": 5
+    "Sint-Truidense": 7,
+    "Ajax": 10
    },
    "forms": {
     "Sint-Truidense": [
@@ -586,147 +724,6 @@
    "espn": {
     "league": "uefa.europa.conf",
     "id": "401915630",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
-   "id": "espn-401915733",
-   "competition": "Conference League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "SC Freiburg",
-   "away": "Panathinaikos",
-   "score": 80,
-   "base": 68.4,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": true,
-   "story": "Both teams in form · Fight for a top-8 spot · 2.8 goals per game lately",
-   "story_sides": {
-    "home": [
-     "2.4 goals per game lately"
-    ],
-    "away": [
-     "3.2 goals per game lately"
-    ],
-    "both": [
-     "Fight for a top-8 spot",
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.917,
-     "points": 22.9,
-     "kind": "both_in_form",
-     "reason": "Both teams in form"
-    },
-    "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-8 spot"
-    },
-    "entertainment": {
-     "value": 0.7,
-     "points": 10.5,
-     "kind": "entertainment",
-     "reason": "2.8 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.905,
-     "points": 4.5,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.476,
-     "points": 9.5
-    },
-    "par": {
-     "value": 0.1,
-     "points": 1.0,
-     "kind": "par_over"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "SC Freiburg": 10,
-    "Panathinaikos": 6
-   },
-   "forms": {
-    "SC Freiburg": [
-     [
-      "W",
-      "2-0",
-      "Union Berlin"
-     ],
-     [
-      "W",
-      "1-0",
-      "Elversberg"
-     ],
-     [
-      "W",
-      "2-1",
-      "FC Twente"
-     ],
-     [
-      "D",
-      "2-2",
-      "RB Leipzig"
-     ],
-     [
-      "D",
-      "1-1",
-      "Hoffenheim"
-     ]
-    ],
-    "Panathinaikos": [
-     [
-      "W",
-      "2-1",
-      "Iraklis"
-     ],
-     [
-      "W",
-      "2-0",
-      "OFI Crete"
-     ],
-     [
-      "L",
-      "2-3",
-      "FC Nordsjælland"
-     ],
-     [
-      "W",
-      "4-0",
-      "Atromitos"
-     ],
-     [
-      "W",
-      "2-0",
-      "Aris"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa.conf",
-    "id": "401915733",
     "us_tv": [
      "Paramount+"
     ]
@@ -877,40 +874,40 @@
    }
   },
   {
-   "id": "espn-401915797",
+   "id": "espn-401915626",
    "competition": "Conference League",
    "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "SK Brann",
-   "away": "Braga",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Atalanta",
+   "away": "Mjällby AIF",
    "score": 71,
-   "base": 60.3,
+   "base": 60.5,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Fight for a top-8 spot · Wins in last 5: 2 v 3 · 3.5 goals per game lately",
+   "story": "Fight for a top-8 spot · Wins in last 5: 3 v 1 · 3.5 goals per game lately",
    "story_sides": {
     "home": [
-     "4.6 goals per game lately"
+     "5.4 goals per game lately",
+     "Usually finish 5th: under par"
     ],
     "away": [
-     "2.4 goals per game lately"
+     "1.6 goals per game lately"
     ],
     "both": [
-     "Fight for a top-8 spot",
-     "Evenly matched"
+     "Fight for a top-8 spot"
     ]
    },
    "breakdown": {
     "form": {
-     "value": 0.6,
-     "points": 15.0,
+     "value": 0.533,
+     "points": 13.3,
      "kind": "form",
-     "reason": "Wins in last 5: 2 v 3"
+     "reason": "Wins in last 5: 3 v 1"
     },
     "stakes": {
      "value": 1.0,
@@ -929,288 +926,7 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.842,
-     "points": 4.2,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.302,
-     "points": 6.0
-    },
-    "par": {
-     "value": 0.2,
-     "points": 2.0,
-     "kind": "par_under"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "SK Brann": 14,
-    "Braga": 11
-   },
-   "forms": {
-    "SK Brann": [
-     [
-      "D",
-      "2-2",
-      "Fredrikstad"
-     ],
-     [
-      "W",
-      "4-3",
-      "KFUM Oslo"
-     ],
-     [
-      "L",
-      "1-4",
-      "AGF"
-     ],
-     [
-      "W",
-      "2-0",
-      "Kristiansund BK"
-     ],
-     [
-      "L",
-      "2-3",
-      "Sarpsborg FK"
-     ]
-    ],
-    "Braga": [
-     [
-      "D",
-      "0-0",
-      "AGF"
-     ],
-     [
-      "W",
-      "1-0",
-      "Rio Ave"
-     ],
-     [
-      "W",
-      "4-0",
-      "KuPS Kuopio"
-     ],
-     [
-      "D",
-      "1-1",
-      "Casa Pia"
-     ],
-     [
-      "W",
-      "3-2",
-      "Arouca"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa.conf",
-    "id": "401915797",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
-   "id": "espn-401915498",
-   "competition": "Europa League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Omonia Nicosia",
-   "away": "Celtic",
-   "score": 71,
-   "base": 60.1,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Fight for a top-24 spot · Wins in last 5: 2 v 4 · 4.0 goals per game lately",
-   "story_sides": {
-    "home": [
-     "3.6 goals per game lately"
-    ],
-    "away": [
-     "4.4 goals per game lately"
-    ],
-    "both": [
-     "Fight for a top-24 spot",
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.6,
-     "points": 15.0,
-     "kind": "form",
-     "reason": "Wins in last 5: 2 v 4"
-    },
-    "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-24 spot"
-    },
-    "entertainment": {
-     "value": 1.0,
-     "points": 15.0,
-     "kind": "entertainment",
-     "reason": "4.0 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.823,
-     "points": 4.1,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.299,
-     "points": 6.0
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Omonia Nicosia": 26,
-    "Celtic": 25
-   },
-   "forms": {
-    "Omonia Nicosia": [
-     [
-      "W",
-      "1-0",
-      "Celta Vigo"
-     ],
-     [
-      "W",
-      "3-0",
-      "NK Celje"
-     ],
-     [
-      "L",
-      "1-4",
-      "Benfica"
-     ],
-     [
-      "L",
-      "1-3",
-      "NEC"
-     ],
-     [
-      "L",
-      "1-4",
-      "Juventus"
-     ]
-    ],
-    "Celtic": [
-     [
-      "W",
-      "4-1",
-      "St Mirren"
-     ],
-     [
-      "W",
-      "2-1",
-      "Torreense"
-     ],
-     [
-      "L",
-      "1-3",
-      "Heart of Midlothian"
-     ],
-     [
-      "W",
-      "3-1",
-      "Dundee"
-     ],
-     [
-      "W",
-      "5-1",
-      "St Johnstone"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa",
-    "id": "401915498",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
-   "id": "espn-401915734",
-   "competition": "Conference League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Riga FC",
-   "away": "Atalanta",
-   "score": 70,
-   "base": 59.5,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Fight for a top-24 spot · Wins in last 5: 1 v 3 · 3.2 goals per game lately",
-   "story_sides": {
-    "home": [
-     "2.2 goals per game lately"
-    ],
-    "away": [
-     "4.2 goals per game lately",
-     "Usually finish 5th: under par"
-    ],
-    "both": [
-     "Fight for a top-24 spot"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.567,
-     "points": 14.2,
-     "kind": "form",
-     "reason": "Wins in last 5: 1 v 3"
-    },
-    "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-24 spot"
-    },
-    "entertainment": {
-     "value": 0.8,
-     "points": 12.0,
-     "kind": "entertainment",
-     "reason": "3.2 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.661,
+     "value": 0.669,
      "points": 3.3
     },
     "revenge": {
@@ -1218,8 +934,8 @@
      "points": 0.0
     },
     "big_match": {
-     "value": 0.283,
-     "points": 5.7
+     "value": 0.323,
+     "points": 6.5
     },
     "par": {
      "value": 0.433,
@@ -1230,43 +946,11 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Riga FC": 27,
-    "Atalanta": 15
+    "Atalanta": 5,
+    "Mjällby AIF": 15
    },
    "forms": {
-    "Riga FC": [
-     [
-      "W",
-      "2-1",
-      "Aris Limassol"
-     ],
-     [
-      "D",
-      "1-1",
-      "Kairat Almaty"
-     ],
-     [
-      "D",
-      "1-1",
-      "Pafos"
-     ],
-     [
-      "D",
-      "1-1",
-      "Jablonec"
-     ],
-     [
-      "L",
-      "0-2",
-      "Kauno Zalgiris"
-     ]
-    ],
     "Atalanta": [
-     [
-      "W",
-      "1-0",
-      "Monza"
-     ],
      [
       "D",
       "4-4",
@@ -1286,41 +970,72 @@
       "D",
       "2-2",
       "Lazio"
+     ],
+     [
+      "W",
+      "6-1",
+      "Riga FC"
+     ]
+    ],
+    "Mjällby AIF": [
+     [
+      "W",
+      "2-0",
+      "Borac Banja Luka"
+     ],
+     [
+      "D",
+      "0-0",
+      "IF Brommapojkarna"
+     ],
+     [
+      "D",
+      "1-1",
+      "Malmö FF"
+     ],
+     [
+      "L",
+      "0-1",
+      "Kairat Almaty"
+     ],
+     [
+      "L",
+      "1-2",
+      "Halmstads BK"
      ]
     ]
    },
    "espn": {
     "league": "uefa.europa.conf",
-    "id": "401915734",
+    "id": "401915626",
     "us_tv": [
      "Paramount+"
     ]
    }
   },
   {
-   "id": "espn-401915511",
-   "competition": "Europa League",
+   "id": "espn-401915622",
+   "competition": "Conference League",
    "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Anderlecht",
-   "away": "Hoffenheim",
-   "score": 70,
-   "base": 59.7,
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Red Star Belgrade",
+   "away": "Trabzonspor",
+   "score": 71,
+   "base": 59.9,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Fight for a top-8 spot · Wins in last 5: 4 v 2 · 2.4 goals per game lately",
+   "story": "Fight for a top-8 spot · Wins in last 5: 2 v 5 · 2.5 goals per game lately",
    "story_sides": {
     "home": [
-     "2.0 goals per game lately"
+     "3.0 goals per game lately"
     ],
     "away": [
-     "2.8 goals per game lately",
-     "Usually finish 10th: under par"
+     "2.0 goals per game lately"
     ],
     "both": [
      "Fight for a top-8 spot"
@@ -1328,10 +1043,10 @@
    },
    "breakdown": {
     "form": {
-     "value": 0.667,
-     "points": 16.7,
+     "value": 0.767,
+     "points": 19.2,
      "kind": "form",
-     "reason": "Wins in last 5: 4 v 2"
+     "reason": "Wins in last 5: 2 v 5"
     },
     "stakes": {
      "value": 1.0,
@@ -1340,100 +1055,96 @@
      "reason": "Fight for a top-8 spot"
     },
     "entertainment": {
-     "value": 0.6,
-     "points": 9.0,
+     "value": 0.625,
+     "points": 9.4,
      "kind": "entertainment",
-     "reason": "2.4 goals per game lately"
+     "reason": "2.5 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.771,
-     "points": 3.9,
-     "kind": "closeness",
-     "reason": "Evenly matched"
+     "value": 0.608,
+     "points": 3.0
     },
     "revenge": {
      "value": 0.0,
      "points": 0.0
     },
     "big_match": {
-     "value": 0.221,
-     "points": 4.4
+     "value": 0.416,
+     "points": 8.3
     },
     "par": {
-     "value": 0.567,
-     "points": 5.7,
-     "kind": "par_under",
-     "reason": "Hoffenheim usually finish 10th: under par"
+     "value": 0.0,
+     "points": 0.0
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Anderlecht": 11,
-    "Hoffenheim": 15
+    "Red Star Belgrade": 14,
+    "Trabzonspor": 2
    },
    "forms": {
-    "Anderlecht": [
+    "Red Star Belgrade": [
      [
-      "W",
-      "2-0",
-      "RB Salzburg"
+      "L",
+      "2-3",
+      "FC Lugano"
      ],
      [
       "D",
-      "1-1",
-      "Club Brugge"
+      "2-2",
+      "F.C. København"
      ],
-     [
-      "W",
-      "1-0",
-      "Oud-Heverlee Leuven"
-     ],
-     [
-      "W",
-      "3-1",
-      "OFI Crete"
-     ],
-     [
-      "W",
-      "1-0",
-      "Antwerp"
-     ]
-    ],
-    "Hoffenheim": [
      [
       "W",
       "2-1",
-      "Schalke 04"
-     ],
-     [
-      "L",
-      "0-1",
-      "Eintracht Frankfurt"
-     ],
-     [
-      "W",
-      "3-1",
-      "SK Sturm Graz"
-     ],
-     [
-      "L",
-      "0-4",
-      "FC Augsburg"
+      "Inter D'Escaldes"
      ],
      [
       "D",
       "1-1",
-      "SC Freiburg"
+      "KAA Gent"
+     ],
+     [
+      "W",
+      "1-0",
+      "Iberia 1999"
+     ]
+    ],
+    "Trabzonspor": [
+     [
+      "W",
+      "1-0",
+      "Eyupspor"
+     ],
+     [
+      "W",
+      "2-1",
+      "CSKA Sofia"
+     ],
+     [
+      "W",
+      "1-0",
+      "Goztepe"
+     ],
+     [
+      "W",
+      "3-0",
+      "Çorum FK"
+     ],
+     [
+      "W",
+      "2-0",
+      "Jablonec"
      ]
     ]
    },
    "espn": {
-    "league": "uefa.europa",
-    "id": "401915511",
+    "league": "uefa.europa.conf",
+    "id": "401915622",
     "us_tv": [
      "Paramount+"
     ]
@@ -1448,7 +1159,7 @@
    "home": "Lyon",
    "away": "Union St.-Gilloise",
    "score": 70,
-   "base": 59.8,
+   "base": 59.7,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -1464,8 +1175,7 @@
      "2.6 goals per game lately"
     ],
     "both": [
-     "Fight for a top-8 spot",
-     "Evenly matched"
+     "Fight for a top-8 spot"
     ]
    },
    "breakdown": {
@@ -1492,10 +1202,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.703,
-     "points": 3.5,
-     "kind": "closeness",
-     "reason": "Evenly matched"
+     "value": 0.686,
+     "points": 3.4
     },
     "revenge": {
      "value": 0.0,
@@ -1513,8 +1221,8 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Lyon": 14,
-    "Union St.-Gilloise": 6
+    "Lyon": 17,
+    "Union St.-Gilloise": 8
    },
    "forms": {
     "Lyon": [
@@ -1582,138 +1290,140 @@
    }
   },
   {
-   "id": "espn-401915496",
-   "competition": "Europa League",
+   "id": "espn-401915616",
+   "competition": "Conference League",
    "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Jagiellonia Bialystok",
-   "away": "Crystal Palace",
-   "score": 69,
-   "base": 58.6,
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Panathinaikos",
+   "away": "Brighton & Hove Albion",
+   "score": 68,
+   "base": 57.2,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Fight for a top-24 spot · 3.5 goals per game lately · Crystal Palace usually finish 12th: under par",
+   "story": "Fight for a top-8 spot · 2.3 goals per game lately · Brighton & Hove Albion usually finish 8th: punching above their weight",
    "story_sides": {
     "home": [
-     "2.6 goals per game lately"
+     "3.2 goals per game lately"
     ],
     "away": [
-     "4.4 goals per game lately",
-     "Usually finish 12th: under par"
+     "1.4 goals per game lately",
+     "Usually finish 8th: punching above their weight"
     ],
     "both": [
-     "Fight for a top-24 spot"
+     "Fight for a top-8 spot"
     ]
    },
    "breakdown": {
     "form": {
-     "value": 0.267,
-     "points": 6.7
+     "value": 0.467,
+     "points": 11.7
     },
     "stakes": {
      "value": 1.0,
      "points": 20.0,
      "kind": "stakes_cutoff",
-     "reason": "Fight for a top-24 spot"
+     "reason": "Fight for a top-8 spot"
     },
     "entertainment": {
-     "value": 0.875,
-     "points": 13.1,
+     "value": 0.575,
+     "points": 8.6,
      "kind": "entertainment",
-     "reason": "3.5 goals per game lately"
+     "reason": "2.3 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.691,
-     "points": 3.5
+     "value": 0.756,
+     "points": 3.8,
+     "kind": "closeness",
+     "reason": "Evenly matched"
     },
     "revenge": {
      "value": 0.0,
      "points": 0.0
     },
     "big_match": {
-     "value": 0.264,
-     "points": 5.3
+     "value": 0.454,
+     "points": 9.1
     },
     "par": {
-     "value": 1.0,
-     "points": 10.0,
-     "kind": "par_under",
-     "reason": "Crystal Palace usually finish 12th: under par"
+     "value": 0.4,
+     "points": 4.0,
+     "kind": "par_over",
+     "reason": "Brighton & Hove Albion usually finish 8th: punching above their weight"
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Jagiellonia Bialystok": 30,
-    "Crystal Palace": 12
+    "Panathinaikos": 12,
+    "Brighton & Hove Albion": 4
    },
    "forms": {
-    "Jagiellonia Bialystok": [
+    "Panathinaikos": [
+     [
+      "W",
+      "2-0",
+      "OFI Crete"
+     ],
      [
       "L",
-      "1-2",
-      "Polonia Warsaw"
+      "2-3",
+      "FC Nordsjælland"
      ],
      [
       "W",
-      "3-1",
-      "Ararat-Armenia"
+      "4-0",
+      "Atromitos"
+     ],
+     [
+      "W",
+      "2-0",
+      "Aris"
      ],
      [
       "L",
-      "0-3",
-      "Anderlecht"
+      "1-2",
+      "SC Freiburg"
+     ]
+    ],
+    "Brighton & Hove Albion": [
+     [
+      "L",
+      "0-2",
+      "Hull City"
+     ],
+     [
+      "W",
+      "4-0",
+      "Universitatea Craiova"
      ],
      [
       "L",
       "0-1",
-      "Levski Sofia"
+      "Newcastle United"
      ],
      [
       "D",
-      "1-1",
-      "Sunderland"
-     ]
-    ],
-    "Crystal Palace": [
-     [
-      "L",
-      "2-3",
-      "Coventry City"
-     ],
-     [
-      "W",
-      "2-1",
-      "Real Sociedad"
-     ],
-     [
-      "L",
-      "2-3",
-      "Hull City"
-     ],
-     [
-      "L",
-      "1-2",
-      "Chelsea"
+      "0-0",
+      "AFC Bournemouth"
      ],
      [
       "D",
-      "3-3",
-      "Aston Villa"
+      "0-0",
+      "Nottingham Forest"
      ]
     ]
    },
    "espn": {
-    "league": "uefa.europa",
-    "id": "401915496",
+    "league": "uefa.europa.conf",
+    "id": "401915616",
     "us_tv": [
      "Paramount+"
     ]
@@ -1769,7 +1479,7 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.651,
+     "value": 0.669,
      "points": 3.3
     },
     "revenge": {
@@ -1787,8 +1497,8 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "RB Salzburg": 18,
-    "Sparta Prague": 29
+    "RB Salzburg": 20,
+    "Sparta Prague": 30
    },
    "forms": {
     "RB Salzburg": [
@@ -1863,20 +1573,20 @@
    "home": "Benfica",
    "away": "Braga",
    "score": 67,
-   "base": 61.7,
+   "base": 61.2,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Both teams in form · 3.3 goals per game lately · Evenly matched",
+   "story": "Both teams in form · 3.4 goals per game lately · Evenly matched",
    "story_sides": {
     "home": [
      "4.2 goals per game lately"
     ],
     "away": [
-     "2.4 goals per game lately"
+     "2.6 goals per game lately"
     ],
     "both": [
      "Evenly matched"
@@ -1884,8 +1594,8 @@
    },
    "breakdown": {
     "form": {
-     "value": 0.917,
-     "points": 22.9,
+     "value": 0.883,
+     "points": 22.1,
      "kind": "both_in_form",
      "reason": "Both teams in form"
     },
@@ -1895,18 +1605,18 @@
      "kind": "stakes_title"
     },
     "entertainment": {
-     "value": 0.825,
-     "points": 12.4,
+     "value": 0.85,
+     "points": 12.8,
      "kind": "entertainment",
-     "reason": "3.3 goals per game lately"
+     "reason": "3.4 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.797,
-     "points": 4.0,
+     "value": 0.77,
+     "points": 3.9,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -1959,11 +1669,6 @@
     ],
     "Braga": [
      [
-      "D",
-      "0-0",
-      "AGF"
-     ],
-     [
       "W",
       "1-0",
       "Rio Ave"
@@ -1982,6 +1687,11 @@
       "W",
       "3-2",
       "Arouca"
+     ],
+     [
+      "L",
+      "0-1",
+      "SK Brann"
      ]
     ]
    },
@@ -1993,280 +1703,6 @@
      "2994"
     ],
     "us_tv": []
-   }
-  },
-  {
-   "id": "espn-401915494",
-   "competition": "Europa League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "AZ",
-   "away": "SK Sturm Graz",
-   "score": 66,
-   "base": 56.0,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Fight for a top-24 spot · 4.0 goals per game lately",
-   "story_sides": {
-    "home": [
-     "4.8 goals per game lately"
-    ],
-    "away": [
-     "3.2 goals per game lately"
-    ],
-    "both": [
-     "Fight for a top-24 spot"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.433,
-     "points": 10.8
-    },
-    "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-24 spot"
-    },
-    "entertainment": {
-     "value": 1.0,
-     "points": 15.0,
-     "kind": "entertainment",
-     "reason": "4.0 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.453,
-     "points": 2.3
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.396,
-     "points": 7.9
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "AZ": 10,
-    "SK Sturm Graz": 31
-   },
-   "forms": {
-    "AZ": [
-     [
-      "W",
-      "4-3",
-      "FC Groningen"
-     ],
-     [
-      "W",
-      "5-1",
-      "Sparta Rotterdam"
-     ],
-     [
-      "W",
-      "4-2",
-      "Sparta Prague"
-     ],
-     [
-      "D",
-      "1-1",
-      "PEC Zwolle"
-     ],
-     [
-      "L",
-      "1-2",
-      "PSV"
-     ]
-    ],
-    "SK Sturm Graz": [
-     [
-      "L",
-      "3-4",
-      "RB Salzburg"
-     ],
-     [
-      "L",
-      "0-1",
-      "SC Rheindorf Altach"
-     ],
-     [
-      "L",
-      "1-3",
-      "Hoffenheim"
-     ],
-     [
-      "L",
-      "1-2",
-      "WSG Swarovski Tirol"
-     ],
-     [
-      "W",
-      "1-0",
-      "Austria Vienna"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa",
-    "id": "401915494",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
-   "id": "espn-401915495",
-   "competition": "Europa League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Marseille",
-   "away": "Celta Vigo",
-   "score": 66,
-   "base": 55.5,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Fight for a top-24 spot · 2.6 goals per game lately · Celta Vigo usually finish 10th: under par",
-   "story_sides": {
-    "home": [
-     "2.4 goals per game lately"
-    ],
-    "away": [
-     "2.8 goals per game lately",
-     "Usually finish 10th: under par"
-    ],
-    "both": [
-     "Fight for a top-24 spot"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.433,
-     "points": 10.8
-    },
-    "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-24 spot"
-    },
-    "entertainment": {
-     "value": 0.65,
-     "points": 9.7,
-     "kind": "entertainment",
-     "reason": "2.6 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.57,
-     "points": 2.8
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.277,
-     "points": 5.5
-    },
-    "par": {
-     "value": 0.667,
-     "points": 6.7,
-     "kind": "par_under",
-     "reason": "Celta Vigo usually finish 10th: under par"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Marseille": 24,
-    "Celta Vigo": 32
-   },
-   "forms": {
-    "Marseille": [
-     [
-      "W",
-      "2-1",
-      "Lens"
-     ],
-     [
-      "L",
-      "2-3",
-      "Le Mans"
-     ],
-     [
-      "W",
-      "1-0",
-      "Levski Sofia"
-     ],
-     [
-      "W",
-      "2-0",
-      "Auxerre"
-     ],
-     [
-      "W",
-      "1-0",
-      "Nice"
-     ]
-    ],
-    "Celta Vigo": [
-     [
-      "D",
-      "0-0",
-      "Levante"
-     ],
-     [
-      "L",
-      "1-2",
-      "Real Madrid"
-     ],
-     [
-      "L",
-      "1-2",
-      "AFC Bournemouth"
-     ],
-     [
-      "L",
-      "1-2",
-      "Villarreal"
-     ],
-     [
-      "L",
-      "1-4",
-      "Barcelona"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa",
-    "id": "401915495",
-    "us_tv": [
-     "CBSSN",
-     "Paramount+"
-    ]
    }
   },
   {
@@ -2424,17 +1860,17 @@
    "home": "Crystal Palace",
    "away": "Manchester United",
    "score": 66,
-   "base": 60.3,
+   "base": 60.8,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Relegation battle · 3.9 goals per game lately · Crystal Palace usually finish 12th: under par",
+   "story": "Relegation battle · 3.8 goals per game lately · Crystal Palace usually finish 12th: under par",
    "story_sides": {
     "home": [
-     "4.4 goals per game lately",
+     "4.2 goals per game lately",
      "Usually finish 12th: under par"
     ],
     "away": [
@@ -2446,8 +1882,8 @@
    },
    "breakdown": {
     "form": {
-     "value": 0.3,
-     "points": 7.5
+     "value": 0.333,
+     "points": 8.3
     },
     "stakes": {
      "value": 0.737,
@@ -2456,18 +1892,18 @@
      "reason": "Relegation battle"
     },
     "entertainment": {
-     "value": 0.975,
-     "points": 14.6,
+     "value": 0.95,
+     "points": 14.2,
      "kind": "entertainment",
-     "reason": "3.9 goals per game lately"
+     "reason": "3.8 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.942,
-     "points": 4.7,
+     "value": 0.968,
+     "points": 4.8,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -2494,11 +1930,6 @@
    "forms": {
     "Crystal Palace": [
      [
-      "L",
-      "2-3",
-      "Coventry City"
-     ],
-     [
       "W",
       "2-1",
       "Real Sociedad"
@@ -2517,6 +1948,11 @@
       "D",
       "3-3",
       "Aston Villa"
+     ],
+     [
+      "D",
+      "2-2",
+      "Jagiellonia Bialystok"
      ]
     ],
     "Manchester United": [
@@ -2556,144 +1992,6 @@
     ],
     "us_tv": [
      "USA Net"
-    ]
-   }
-  },
-  {
-   "id": "espn-401915800",
-   "competition": "Conference League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "F.C. København",
-   "away": "FC Lugano",
-   "score": 65,
-   "base": 55.2,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Fight for a top-8 spot · 3.3 goals per game lately · Evenly matched",
-   "story_sides": {
-    "home": [
-     "2.4 goals per game lately"
-    ],
-    "away": [
-     "4.2 goals per game lately"
-    ],
-    "both": [
-     "Fight for a top-8 spot",
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.467,
-     "points": 11.7
-    },
-    "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-8 spot"
-    },
-    "entertainment": {
-     "value": 0.825,
-     "points": 12.4,
-     "kind": "entertainment",
-     "reason": "3.3 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.79,
-     "points": 4.0,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.355,
-     "points": 7.1
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "F.C. København": 13,
-    "FC Lugano": 7
-   },
-   "forms": {
-    "F.C. København": [
-     [
-      "W",
-      "1-0",
-      "Brøndby IF"
-     ],
-     [
-      "L",
-      "0-5",
-      "FC Nordsjælland"
-     ],
-     [
-      "L",
-      "0-2",
-      "Inter D'Escaldes"
-     ],
-     [
-      "D",
-      "0-0",
-      "FC Midtjylland"
-     ],
-     [
-      "D",
-      "2-2",
-      "AC Horsens"
-     ]
-    ],
-    "FC Lugano": [
-     [
-      "L",
-      "1-3",
-      "Hellas Verona"
-     ],
-     [
-      "W",
-      "3-2",
-      "Red Star Belgrade"
-     ],
-     [
-      "W",
-      "5-2",
-      "Getafe"
-     ],
-     [
-      "W",
-      "3-0",
-      "Kauno Zalgiris"
-     ],
-     [
-      "L",
-      "0-2",
-      "Jablonec"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa.conf",
-    "id": "401915800",
-    "us_tv": [
-     "Paramount+"
     ]
    }
   },
@@ -2844,283 +2142,6 @@
    }
   },
   {
-   "id": "espn-401915793",
-   "competition": "Conference League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T21:00:00+01:00",
-   "day": "2026-12-10",
-   "home": "Heart of Midlothian",
-   "away": "Borac Banja Luka",
-   "score": 64,
-   "base": 54.2,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Fight for a top-24 spot · 4.1 goals per game lately · Wins in last 5: 4 v 1",
-   "story_sides": {
-    "home": [
-     "5.4 goals per game lately"
-    ],
-    "away": [
-     "2.8 goals per game lately"
-    ],
-    "both": [
-     "Fight for a top-24 spot"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.533,
-     "points": 13.3,
-     "kind": "form",
-     "reason": "Wins in last 5: 4 v 1"
-    },
-    "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-24 spot"
-    },
-    "entertainment": {
-     "value": 1.0,
-     "points": 15.0,
-     "kind": "entertainment",
-     "reason": "4.1 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.667,
-     "points": 3.3
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.131,
-     "points": 2.6
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Heart of Midlothian": 33,
-    "Borac Banja Luka": 26
-   },
-   "forms": {
-    "Heart of Midlothian": [
-     [
-      "W",
-      "8-0",
-      "Dundee"
-     ],
-     [
-      "L",
-      "2-3",
-      "Monaco"
-     ],
-     [
-      "W",
-      "3-1",
-      "Celtic"
-     ],
-     [
-      "W",
-      "4-1",
-      "Aberdeen"
-     ],
-     [
-      "W",
-      "5-0",
-      "St Mirren"
-     ]
-    ],
-    "Borac Banja Luka": [
-     [
-      "D",
-      "1-1",
-      "Vojvodina"
-     ],
-     [
-      "L",
-      "1-2",
-      "Panathinaikos"
-     ],
-     [
-      "W",
-      "2-0",
-      "KuPS Kuopio"
-     ],
-     [
-      "L",
-      "0-2",
-      "Mjällby AIF"
-     ],
-     [
-      "L",
-      "2-3",
-      "Atalanta"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa.conf",
-    "id": "401915793",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
-   "id": "espn-401915798",
-   "competition": "Conference League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Lincoln Red Imps",
-   "away": "FC Midtjylland",
-   "score": 63,
-   "base": 53.1,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Fight for a top-24 spot · Wins in last 5: 2 v 3 · 2.7 goals per game lately",
-   "story_sides": {
-    "home": [
-     "3.0 goals per game lately"
-    ],
-    "away": [
-     "2.4 goals per game lately"
-    ],
-    "both": [
-     "Fight for a top-24 spot",
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.567,
-     "points": 14.2,
-     "kind": "form",
-     "reason": "Wins in last 5: 2 v 3"
-    },
-    "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-24 spot"
-    },
-    "entertainment": {
-     "value": 0.675,
-     "points": 10.1,
-     "kind": "entertainment",
-     "reason": "2.7 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.798,
-     "points": 4.0,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.24,
-     "points": 4.8
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Lincoln Red Imps": 29,
-    "FC Midtjylland": 25
-   },
-   "forms": {
-    "Lincoln Red Imps": [
-     [
-      "W",
-      "3-0",
-      "Larne"
-     ],
-     [
-      "L",
-      "1-2",
-      "SK Brann"
-     ],
-     [
-      "L",
-      "1-4",
-      "FC Twente"
-     ],
-     [
-      "W",
-      "1-0",
-      "Hajduk Split"
-     ],
-     [
-      "L",
-      "1-2",
-      "Egnatia"
-     ]
-    ],
-    "FC Midtjylland": [
-     [
-      "D",
-      "2-2",
-      "Sønderjyske Fodbold"
-     ],
-     [
-      "W",
-      "2-0",
-      "Brøndby IF"
-     ],
-     [
-      "W",
-      "2-0",
-      "Pafos"
-     ],
-     [
-      "D",
-      "0-0",
-      "F.C. København"
-     ],
-     [
-      "W",
-      "3-1",
-      "Silkeborg IF"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa.conf",
-    "id": "401915798",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
    "id": "espn-401915493",
    "competition": "Europa League",
    "stage": "league-phase",
@@ -3190,8 +2211,8 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "AC Milan": 20,
-    "Sunderland": 13
+    "AC Milan": 23,
+    "Sunderland": 16
    },
    "forms": {
     "AC Milan": [
@@ -3404,28 +2425,28 @@
    }
   },
   {
-   "id": "espn-401915497",
-   "competition": "Europa League",
+   "id": "espn-401915730",
+   "competition": "Conference League",
    "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Rennes",
-   "away": "Dinamo Zagreb",
-   "score": 62,
-   "base": 52.0,
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "FC Midtjylland",
+   "away": "Hajduk Split",
+   "score": 63,
+   "base": 53.4,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Fight for a top-24 spot · 3.2 goals per game lately · Evenly matched",
+   "story": "Fight for a top-24 spot · Wins in last 5: 4 v 2 · 2.1 goals per game lately",
    "story_sides": {
     "home": [
-     "4.2 goals per game lately"
+     "2.4 goals per game lately"
     ],
     "away": [
-     "2.2 goals per game lately"
+     "1.8 goals per game lately"
     ],
     "both": [
      "Fight for a top-24 spot",
@@ -3434,8 +2455,10 @@
    },
    "breakdown": {
     "form": {
-     "value": 0.367,
-     "points": 9.2
+     "value": 0.667,
+     "points": 16.7,
+     "kind": "form",
+     "reason": "Wins in last 5: 4 v 2"
     },
     "stakes": {
      "value": 1.0,
@@ -3444,18 +2467,18 @@
      "reason": "Fight for a top-24 spot"
     },
     "entertainment": {
-     "value": 0.8,
-     "points": 12.0,
+     "value": 0.525,
+     "points": 7.9,
      "kind": "entertainment",
-     "reason": "3.2 goals per game lately"
+     "reason": "2.1 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.834,
-     "points": 4.2,
+     "value": 0.823,
+     "points": 4.1,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -3464,8 +2487,8 @@
      "points": 0.0
     },
     "big_match": {
-     "value": 0.332,
-     "points": 6.6
+     "value": 0.235,
+     "points": 4.7
     },
     "par": {
      "value": 0.0,
@@ -3474,68 +2497,68 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Rennes": 22,
-    "Dinamo Zagreb": 17
+    "FC Midtjylland": 17,
+    "Hajduk Split": 18
    },
    "forms": {
-    "Rennes": [
-     [
-      "L",
-      "1-2",
-      "Lille"
-     ],
-     [
-      "D",
-      "1-1",
-      "Lorient"
-     ],
-     [
-      "L",
-      "1-3",
-      "NEC"
-     ],
-     [
-      "L",
-      "2-3",
-      "Toulouse"
-     ],
+    "FC Midtjylland": [
      [
       "W",
-      "4-3",
-      "Brest"
-     ]
-    ],
-    "Dinamo Zagreb": [
-     [
-      "D",
-      "0-0",
-      "Hapoel Be'er"
-     ],
-     [
-      "W",
-      "1-0",
-      "Anderlecht"
-     ],
-     [
-      "L",
-      "2-4",
-      "NEC"
+      "2-0",
+      "Brøndby IF"
      ],
      [
       "W",
       "2-0",
-      "Sunderland"
+      "Pafos"
+     ],
+     [
+      "D",
+      "0-0",
+      "F.C. København"
+     ],
+     [
+      "W",
+      "3-1",
+      "Silkeborg IF"
+     ],
+     [
+      "W",
+      "4-0",
+      "Lincoln Red Imps"
+     ]
+    ],
+    "Hajduk Split": [
+     [
+      "W",
+      "2-1",
+      "Ajax"
+     ],
+     [
+      "W",
+      "1-0",
+      "FC Thun"
+     ],
+     [
+      "L",
+      "0-1",
+      "Lincoln Red Imps"
+     ],
+     [
+      "D",
+      "1-1",
+      "Hamburg SV"
      ],
      [
       "L",
       "0-2",
-      "Bayer Leverkusen"
+      "Sint-Truidense"
      ]
     ]
    },
    "espn": {
-    "league": "uefa.europa",
-    "id": "401915497",
+    "league": "uefa.europa.conf",
+    "id": "401915730",
     "us_tv": [
      "Paramount+"
     ]
@@ -3550,7 +2573,7 @@
    "home": "Hajduk Split",
    "away": "FC Nordsjælland",
    "score": 62,
-   "base": 51.7,
+   "base": 51.8,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -3594,8 +2617,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.851,
-     "points": 4.3,
+     "value": 0.886,
+     "points": 4.4,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -3614,7 +2637,7 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Hajduk Split": 16,
+    "Hajduk Split": 18,
     "FC Nordsjælland": 20
    },
    "forms": {
@@ -3682,45 +2705,185 @@
    }
   },
   {
-   "id": "fd-564784",
-   "competition": "La Liga",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-12T16:15:00+01:00",
-   "day": "2026-12-12",
-   "home": "Villarreal",
-   "away": "Rayo Vallecano",
-   "score": 60,
-   "base": 54.8,
-   "competition_bonus": 0,
+   "id": "espn-401915614",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Braga",
+   "away": "Egnatia",
+   "score": 62,
+   "base": 51.9,
+   "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Wins in last 5: 4 v 3 · 2.8 goals per game lately · Iñigo Pérez faces his former club",
+   "story": "Fight for a top-24 spot · Wins in last 5: 3 v 1 · 2.5 goals per game lately",
    "story_sides": {
     "home": [
-     "3.8 goals per game lately",
-     "Iñigo Pérez faces his former club"
+     "2.6 goals per game lately"
     ],
     "away": [
-     "1.8 goals per game lately"
+     "2.4 goals per game lately"
     ],
     "both": [
+     "Fight for a top-24 spot",
      "Evenly matched"
     ]
    },
    "breakdown": {
     "form": {
-     "value": 0.7,
-     "points": 17.5,
+     "value": 0.5,
+     "points": 12.5,
      "kind": "form",
-     "reason": "Wins in last 5: 4 v 3"
+     "reason": "Wins in last 5: 3 v 1"
     },
     "stakes": {
-     "value": 0.4,
-     "points": 8.0,
-     "kind": "stakes_europe"
+     "value": 1.0,
+     "points": 20.0,
+     "kind": "stakes_cutoff",
+     "reason": "Fight for a top-24 spot"
+    },
+    "entertainment": {
+     "value": 0.625,
+     "points": 9.4,
+     "kind": "entertainment",
+     "reason": "2.5 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.764,
+     "points": 3.8,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.212,
+     "points": 4.2
+    },
+    "par": {
+     "value": 0.2,
+     "points": 2.0,
+     "kind": "par_under"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Braga": 16,
+    "Egnatia": 22
+   },
+   "forms": {
+    "Braga": [
+     [
+      "W",
+      "1-0",
+      "Rio Ave"
+     ],
+     [
+      "W",
+      "4-0",
+      "KuPS Kuopio"
+     ],
+     [
+      "D",
+      "1-1",
+      "Casa Pia"
+     ],
+     [
+      "W",
+      "3-2",
+      "Arouca"
+     ],
+     [
+      "L",
+      "0-1",
+      "SK Brann"
+     ]
+    ],
+    "Egnatia": [
+     [
+      "L",
+      "1-2",
+      "Lillestrom"
+     ],
+     [
+      "D",
+      "1-1",
+      "FC Midtjylland"
+     ],
+     [
+      "D",
+      "1-1",
+      "AGF"
+     ],
+     [
+      "L",
+      "0-2",
+      "CSU Craiova"
+     ],
+     [
+      "W",
+      "2-1",
+      "Lincoln Red Imps"
+     ]
+    ]
+   },
+   "espn": {
+    "league": "uefa.europa.conf",
+    "id": "401915614",
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
+   "id": "espn-401915613",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Universitatea Craiova",
+   "away": "F.C. København",
+   "score": 62,
+   "base": 51.6,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Fight for a top-8 spot · 2.8 goals per game lately · Evenly matched",
+   "story_sides": {
+    "home": [
+     "3.0 goals per game lately"
+    ],
+    "away": [
+     "2.6 goals per game lately"
+    ],
+    "both": [
+     "Fight for a top-8 spot",
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.433,
+     "points": 10.8
+    },
+    "stakes": {
+     "value": 1.0,
+     "points": 20.0,
+     "kind": "stakes_cutoff",
+     "reason": "Fight for a top-8 spot"
     },
     "entertainment": {
      "value": 0.7,
@@ -3733,157 +2896,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.762,
-     "points": 3.8,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.8,
-     "points": 8.0,
-     "kind": "revenge",
-     "reason": "Iñigo Pérez faces his former club"
-    },
-    "big_match": {
-     "value": 0.315,
-     "points": 6.3
-    },
-    "par": {
-     "value": 0.067,
-     "points": 0.7,
-     "kind": "par_under"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Villarreal": 8,
-    "Rayo Vallecano": 13
-   },
-   "forms": {
-    "Villarreal": [
-     [
-      "L",
-      "2-3",
-      "Barcelona"
-     ],
-     [
-      "W",
-      "1-0",
-      "Slavia Praha"
-     ],
-     [
-      "W",
-      "2-1",
-      "Celta Vigo"
-     ],
-     [
-      "W",
-      "3-1",
-      "Real Sociedad"
-     ],
-     [
-      "W",
-      "4-2",
-      "Sabah FK"
-     ]
-    ],
-    "Rayo Vallecano": [
-     [
-      "W",
-      "3-0",
-      "Celta Vigo"
-     ],
-     [
-      "L",
-      "0-1",
-      "Real Sociedad"
-     ],
-     [
-      "L",
-      "0-1",
-      "Valencia"
-     ],
-     [
-      "W",
-      "1-0",
-      "Real Betis"
-     ],
-     [
-      "W",
-      "2-1",
-      "Levante"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401882767",
-    "league": "esp.1",
-    "teams": [
-     "102",
-     "101"
-    ],
-    "us_tv": [
-     "ESPN Deportes",
-     "ESPN+"
-    ]
-   }
-  },
-  {
-   "id": "fd-559594",
-   "competition": "Ligue 1",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-13T20:45:00+01:00",
-   "day": "2026-12-13",
-   "home": "Lyon",
-   "away": "Marseille",
-   "score": 59,
-   "base": 54.1,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Wins in last 5: 2 v 4 · Olympico / Choc des Olympiques · 2.2 goals per game lately",
-   "story_sides": {
-    "home": [
-     "2.0 goals per game lately"
-    ],
-    "away": [
-     "2.4 goals per game lately"
-    ],
-    "both": [
-     "Olympico / Choc des Olympiques",
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.633,
-     "points": 15.8,
-     "kind": "form",
-     "reason": "Wins in last 5: 2 v 4"
-    },
-    "stakes": {
-     "value": 0.382,
-     "points": 7.6,
-     "kind": "stakes_europe"
-    },
-    "entertainment": {
-     "value": 0.55,
-     "points": 8.2,
-     "kind": "entertainment",
-     "reason": "2.2 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.6,
-     "points": 9.0,
-     "kind": "rivalry",
-     "reason": "Olympico / Choc des Olympiques"
-    },
-    "closeness": {
-     "value": 0.796,
-     "points": 4.0,
+     "value": 0.728,
+     "points": 3.6,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -3892,85 +2906,359 @@
      "points": 0.0
     },
     "big_match": {
-     "value": 0.462,
-     "points": 9.2
+     "value": 0.333,
+     "points": 6.7
     },
     "par": {
-     "value": 0.033,
-     "points": 0.3,
-     "kind": "par_over"
+     "value": 0.0,
+     "points": 0.0
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Lyon": 4,
-    "Marseille": 2
+    "Universitatea Craiova": 8,
+    "F.C. København": 13
    },
    "forms": {
-    "Lyon": [
-     [
-      "L",
-      "0-2",
-      "Brest"
-     ],
-     [
-      "W",
-      "1-0",
-      "Lille"
-     ],
+    "Universitatea Craiova": [
      [
       "D",
-      "0-0",
-      "Lillestrom"
-     ],
-     [
-      "L",
-      "1-3",
-      "Monaco"
+      "1-1",
+      "Getafe"
      ],
      [
       "W",
-      "2-1",
-      "Troyes"
-     ]
-    ],
-    "Marseille": [
-     [
-      "W",
-      "2-1",
-      "Lens"
-     ],
-     [
-      "L",
-      "2-3",
-      "Le Mans"
-     ],
-     [
-      "W",
-      "1-0",
-      "Levski Sofia"
+      "3-1",
+      "Inter D'Escaldes"
      ],
      [
       "W",
       "2-0",
-      "Auxerre"
+      "Egnatia"
+     ],
+     [
+      "L",
+      "0-4",
+      "Brighton & Hove Albion"
      ],
      [
       "W",
-      "1-0",
-      "Nice"
+      "3-0",
+      "Kairat Almaty"
+     ]
+    ],
+    "F.C. København": [
+     [
+      "L",
+      "0-5",
+      "FC Nordsjælland"
+     ],
+     [
+      "L",
+      "0-2",
+      "Inter D'Escaldes"
+     ],
+     [
+      "D",
+      "0-0",
+      "FC Midtjylland"
+     ],
+     [
+      "D",
+      "2-2",
+      "AC Horsens"
+     ],
+     [
+      "D",
+      "1-1",
+      "FC Lugano"
      ]
     ]
    },
    "espn": {
-    "id": "401876368",
+    "league": "uefa.europa.conf",
+    "id": "401915613",
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
+   "id": "fd-559600",
+   "competition": "Ligue 1",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-13T17:15:00+01:00",
+   "day": "2026-12-13",
+   "home": "Rennes",
+   "away": "Monaco",
+   "score": 60,
+   "base": 55.1,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Fight for Europe · Wins in last 5: 2 v 3 · 3.7 goals per game lately",
+   "story_sides": {
+    "home": [
+     "4.2 goals per game lately"
+    ],
+    "away": [
+     "3.2 goals per game lately"
+    ],
+    "both": [
+     "Fight for Europe",
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.6,
+     "points": 15.0,
+     "kind": "form",
+     "reason": "Wins in last 5: 2 v 3"
+    },
+    "stakes": {
+     "value": 0.765,
+     "points": 15.3,
+     "kind": "stakes_europe",
+     "reason": "Fight for Europe"
+    },
+    "entertainment": {
+     "value": 0.925,
+     "points": 13.9,
+     "kind": "entertainment",
+     "reason": "3.7 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.752,
+     "points": 3.8,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.357,
+     "points": 7.1
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Rennes": 9,
+    "Monaco": 5
+   },
+   "forms": {
+    "Rennes": [
+     [
+      "D",
+      "1-1",
+      "Lorient"
+     ],
+     [
+      "L",
+      "1-3",
+      "NEC"
+     ],
+     [
+      "L",
+      "2-3",
+      "Toulouse"
+     ],
+     [
+      "W",
+      "4-3",
+      "Brest"
+     ],
+     [
+      "W",
+      "2-1",
+      "Dinamo Zagreb"
+     ]
+    ],
+    "Monaco": [
+     [
+      "D",
+      "1-1",
+      "Le Mans"
+     ],
+     [
+      "D",
+      "1-1",
+      "Auxerre"
+     ],
+     [
+      "W",
+      "3-2",
+      "Heart of Midlothian"
+     ],
+     [
+      "W",
+      "3-1",
+      "Lyon"
+     ],
+     [
+      "W",
+      "2-1",
+      "Angers"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401876369",
     "league": "fra.1",
     "teams": [
-     "167",
-     "176"
+     "169",
+     "174"
     ],
+    "us_tv": []
+   }
+  },
+  {
+   "id": "espn-401915619",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Inter D'Escaldes",
+   "away": "AGF",
+   "score": 59,
+   "base": 49.7,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Fight for a top-24 spot · Wins in last 5: 1 v 4 · 3.3 goals per game lately",
+   "story_sides": {
+    "home": [
+     "3.2 goals per game lately"
+    ],
+    "away": [
+     "3.4 goals per game lately"
+    ],
+    "both": [
+     "Fight for a top-24 spot"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.533,
+     "points": 13.3,
+     "kind": "form",
+     "reason": "Wins in last 5: 1 v 4"
+    },
+    "stakes": {
+     "value": 1.0,
+     "points": 20.0,
+     "kind": "stakes_cutoff",
+     "reason": "Fight for a top-24 spot"
+    },
+    "entertainment": {
+     "value": 0.825,
+     "points": 12.4,
+     "kind": "entertainment",
+     "reason": "3.3 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.545,
+     "points": 2.7
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.066,
+     "points": 1.3
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Inter D'Escaldes": 30,
+    "AGF": 19
+   },
+   "forms": {
+    "Inter D'Escaldes": [
+     [
+      "L",
+      "0-2",
+      "Mjällby AIF"
+     ],
+     [
+      "L",
+      "1-3",
+      "CSU Craiova"
+     ],
+     [
+      "L",
+      "1-2",
+      "Red Star Belgrade"
+     ],
+     [
+      "W",
+      "2-0",
+      "F.C. København"
+     ],
+     [
+      "L",
+      "1-4",
+      "Getafe"
+     ]
+    ],
+    "AGF": [
+     [
+      "W",
+      "2-0",
+      "AC Horsens"
+     ],
+     [
+      "W",
+      "2-1",
+      "Lyngby Boldklub"
+     ],
+     [
+      "W",
+      "4-1",
+      "SK Brann"
+     ],
+     [
+      "W",
+      "3-0",
+      "Silkeborg IF"
+     ],
+     [
+      "D",
+      "2-2",
+      "Randers FC"
+     ]
+    ]
+   },
+   "espn": {
+    "league": "uefa.europa.conf",
+    "id": "401915619",
     "us_tv": [
-     "beIn Sports"
+     "Paramount+"
     ]
    }
   },
@@ -4115,197 +3403,204 @@
    }
   },
   {
-   "id": "fd-559600",
-   "competition": "Ligue 1",
+   "id": "fd-564784",
+   "competition": "La Liga",
    "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-13T17:15:00+01:00",
-   "day": "2026-12-13",
-   "home": "Rennes",
-   "away": "Monaco",
+   "kickoff_paris": "2026-12-12T16:15:00+01:00",
+   "day": "2026-12-12",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
    "score": 57,
-   "base": 52.2,
+   "base": 52.6,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Fight for Europe · 3.7 goals per game lately · Wins in last 5: 1 v 3",
+   "story": "Wins in last 5: 4 v 2 · 3.0 goals per game lately · Iñigo Pérez faces his former club",
    "story_sides": {
     "home": [
-     "4.2 goals per game lately"
+     "3.8 goals per game lately",
+     "Iñigo Pérez faces his former club"
     ],
     "away": [
-     "3.2 goals per game lately"
+     "2.2 goals per game lately"
     ],
-    "both": [
-     "Fight for Europe"
-    ]
+    "both": []
    },
    "breakdown": {
     "form": {
-     "value": 0.5,
-     "points": 12.5,
+     "value": 0.6,
+     "points": 15.0,
      "kind": "form",
-     "reason": "Wins in last 5: 1 v 3"
+     "reason": "Wins in last 5: 4 v 2"
     },
     "stakes": {
-     "value": 0.765,
-     "points": 15.3,
-     "kind": "stakes_europe",
-     "reason": "Fight for Europe"
+     "value": 0.4,
+     "points": 8.0,
+     "kind": "stakes_europe"
     },
     "entertainment": {
-     "value": 0.925,
-     "points": 13.9,
+     "value": 0.75,
+     "points": 11.2,
      "kind": "entertainment",
-     "reason": "3.7 goals per game lately"
+     "reason": "3.0 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.672,
+     "value": 0.682,
      "points": 3.4
     },
     "revenge": {
-     "value": 0.0,
-     "points": 0.0
+     "value": 0.8,
+     "points": 8.0,
+     "kind": "revenge",
+     "reason": "Iñigo Pérez faces his former club"
     },
     "big_match": {
-     "value": 0.357,
-     "points": 7.1
+     "value": 0.315,
+     "points": 6.3
     },
     "par": {
-     "value": 0.0,
-     "points": 0.0
+     "value": 0.067,
+     "points": 0.7,
+     "kind": "par_under"
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Rennes": 9,
-    "Monaco": 5
+    "Villarreal": 8,
+    "Rayo Vallecano": 13
    },
    "forms": {
-    "Rennes": [
-     [
-      "L",
-      "1-2",
-      "Lille"
-     ],
-     [
-      "D",
-      "1-1",
-      "Lorient"
-     ],
-     [
-      "L",
-      "1-3",
-      "NEC"
-     ],
+    "Villarreal": [
      [
       "L",
       "2-3",
-      "Toulouse"
+      "Barcelona"
      ],
      [
       "W",
-      "4-3",
-      "Brest"
-     ]
-    ],
-    "Monaco": [
-     [
-      "D",
-      "1-1",
-      "Le Mans"
-     ],
-     [
-      "D",
-      "1-1",
-      "Auxerre"
-     ],
-     [
-      "W",
-      "3-2",
-      "Heart of Midlothian"
-     ],
-     [
-      "W",
-      "3-1",
-      "Lyon"
+      "1-0",
+      "Slavia Praha"
      ],
      [
       "W",
       "2-1",
-      "Angers"
+      "Celta Vigo"
+     ],
+     [
+      "W",
+      "3-1",
+      "Real Sociedad"
+     ],
+     [
+      "W",
+      "4-2",
+      "Sabah FK"
+     ]
+    ],
+    "Rayo Vallecano": [
+     [
+      "L",
+      "0-1",
+      "Real Sociedad"
+     ],
+     [
+      "L",
+      "0-1",
+      "Valencia"
+     ],
+     [
+      "W",
+      "1-0",
+      "Real Betis"
+     ],
+     [
+      "W",
+      "2-1",
+      "Levante"
+     ],
+     [
+      "L",
+      "0-5",
+      "Athletic Club"
      ]
     ]
    },
    "espn": {
-    "id": "401876369",
-    "league": "fra.1",
+    "id": "401882767",
+    "league": "esp.1",
     "teams": [
-     "169",
-     "174"
+     "102",
+     "101"
     ],
-    "us_tv": []
+    "us_tv": [
+     "ESPN Deportes",
+     "ESPN+"
+    ]
    }
   },
   {
-   "id": "espn-401915799",
-   "competition": "Conference League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Iberia 1999",
-   "away": "Red Star Belgrade",
-   "score": 56,
-   "base": 46.9,
-   "competition_bonus": 5,
+   "id": "fd-559594",
+   "competition": "Ligue 1",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-13T20:45:00+01:00",
+   "day": "2026-12-13",
+   "home": "Lyon",
+   "away": "Marseille",
+   "score": 57,
+   "base": 52.4,
+   "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Fight for a top-24 spot · 3.1 goals per game lately · Evenly matched",
+   "story": "Wins in last 5: 2 v 3 · Olympico / Choc des Olympiques · 2.1 goals per game lately",
    "story_sides": {
     "home": [
-     "2.2 goals per game lately"
+     "2.0 goals per game lately"
     ],
     "away": [
-     "4.0 goals per game lately"
+     "2.2 goals per game lately"
     ],
     "both": [
-     "Fight for a top-24 spot",
+     "Olympico / Choc des Olympiques",
      "Evenly matched"
     ]
    },
    "breakdown": {
     "form": {
-     "value": 0.3,
-     "points": 7.5
+     "value": 0.567,
+     "points": 14.2,
+     "kind": "form",
+     "reason": "Wins in last 5: 2 v 3"
     },
     "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-24 spot"
+     "value": 0.382,
+     "points": 7.6,
+     "kind": "stakes_europe"
     },
     "entertainment": {
-     "value": 0.775,
-     "points": 11.6,
+     "value": 0.525,
+     "points": 7.9,
      "kind": "entertainment",
-     "reason": "3.1 goals per game lately"
+     "reason": "2.1 goals per game lately"
     },
     "rivalry": {
-     "value": 0.0,
-     "points": 0.0
+     "value": 0.6,
+     "points": 9.0,
+     "kind": "rivalry",
+     "reason": "Olympico / Choc des Olympiques"
     },
     "closeness": {
-     "value": 0.888,
-     "points": 4.4,
+     "value": 0.849,
+     "points": 4.2,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -4314,80 +3609,85 @@
      "points": 0.0
     },
     "big_match": {
-     "value": 0.169,
-     "points": 3.4
+     "value": 0.462,
+     "points": 9.2
     },
     "par": {
-     "value": 0.0,
-     "points": 0.0
+     "value": 0.033,
+     "points": 0.3,
+     "kind": "par_over"
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Iberia 1999": 24,
-    "Red Star Belgrade": 19
+    "Lyon": 4,
+    "Marseille": 2
    },
    "forms": {
-    "Iberia 1999": [
-     [
-      "L",
-      "1-2",
-      "Jagiellonia Bialystok"
-     ],
+    "Lyon": [
      [
       "L",
       "0-2",
-      "Sint-Truidense"
-     ],
-     [
-      "D",
-      "1-1",
-      "Mjällby AIF"
-     ],
-     [
-      "L",
-      "1-2",
-      "F.C. København"
+      "Brest"
      ],
      [
       "W",
       "1-0",
-      "Getafe"
-     ]
-    ],
-    "Red Star Belgrade": [
-     [
-      "L",
-      "1-5",
-      "Viktoria Plzen"
-     ],
-     [
-      "L",
-      "2-3",
-      "FC Lugano"
+      "Lille"
      ],
      [
       "D",
-      "2-2",
-      "F.C. København"
+      "0-0",
+      "Lillestrom"
+     ],
+     [
+      "L",
+      "1-3",
+      "Monaco"
      ],
      [
       "W",
       "2-1",
-      "Inter D'Escaldes"
+      "Troyes"
+     ]
+    ],
+    "Marseille": [
+     [
+      "L",
+      "2-3",
+      "Le Mans"
+     ],
+     [
+      "W",
+      "1-0",
+      "Levski Sofia"
+     ],
+     [
+      "W",
+      "2-0",
+      "Auxerre"
+     ],
+     [
+      "W",
+      "1-0",
+      "Nice"
      ],
      [
       "D",
       "1-1",
-      "KAA Gent"
+      "Celta Vigo"
      ]
     ]
    },
    "espn": {
-    "league": "uefa.europa.conf",
-    "id": "401915799",
+    "id": "401876368",
+    "league": "fra.1",
+    "teams": [
+     "167",
+     "176"
+    ],
     "us_tv": [
-     "Paramount+"
+     "beIn Sports"
     ]
    }
   },
@@ -4399,15 +3699,15 @@
    "day": "2026-12-10",
    "home": "AGF",
    "away": "FC Twente",
-   "score": 56,
-   "base": 46.7,
+   "score": 54,
+   "base": 45.1,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Wins in last 5: 4 v 2 · 3.3 goals per game lately",
+   "story": "Wins in last 5: 4 v 2 · 3.3 goals per game lately · Evenly matched",
    "story_sides": {
     "home": [
      "3.4 goals per game lately"
@@ -4415,7 +3715,9 @@
     "away": [
      "3.2 goals per game lately"
     ],
-    "both": []
+    "both": [
+     "Evenly matched"
+    ]
    },
    "breakdown": {
     "form": {
@@ -4440,16 +3742,18 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.686,
-     "points": 3.4
+     "value": 0.703,
+     "points": 3.5,
+     "kind": "closeness",
+     "reason": "Evenly matched"
     },
     "revenge": {
      "value": 0.0,
      "points": 0.0
     },
     "big_match": {
-     "value": 0.212,
-     "points": 4.2
+     "value": 0.123,
+     "points": 2.5
     },
     "par": {
      "value": 0.0,
@@ -4458,8 +3762,8 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "AGF": 17,
-    "FC Twente": 8
+    "AGF": 19,
+    "FC Twente": 11
    },
    "forms": {
     "AGF": [
@@ -4520,6 +3824,140 @@
    "espn": {
     "league": "uefa.europa.conf",
     "id": "401915795",
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
+   "id": "espn-401915793",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-10T21:00:00+01:00",
+   "day": "2026-12-10",
+   "home": "Heart of Midlothian",
+   "away": "Borac Banja Luka",
+   "score": 54,
+   "base": 44.3,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "4.1 goals per game lately · Wins in last 5: 4 v 1",
+   "story_sides": {
+    "home": [
+     "5.4 goals per game lately"
+    ],
+    "away": [
+     "2.8 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.533,
+     "points": 13.3,
+     "kind": "form",
+     "reason": "Wins in last 5: 4 v 1"
+    },
+    "stakes": {
+     "value": 0.5,
+     "points": 10.0,
+     "kind": "stakes_cutoff"
+    },
+    "entertainment": {
+     "value": 1.0,
+     "points": 15.0,
+     "kind": "entertainment",
+     "reason": "4.1 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.684,
+     "points": 3.4
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.131,
+     "points": 2.6
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Heart of Midlothian": 34,
+    "Borac Banja Luka": 28
+   },
+   "forms": {
+    "Heart of Midlothian": [
+     [
+      "W",
+      "8-0",
+      "Dundee"
+     ],
+     [
+      "L",
+      "2-3",
+      "Monaco"
+     ],
+     [
+      "W",
+      "3-1",
+      "Celtic"
+     ],
+     [
+      "W",
+      "4-1",
+      "Aberdeen"
+     ],
+     [
+      "W",
+      "5-0",
+      "St Mirren"
+     ]
+    ],
+    "Borac Banja Luka": [
+     [
+      "D",
+      "1-1",
+      "Vojvodina"
+     ],
+     [
+      "L",
+      "1-2",
+      "Panathinaikos"
+     ],
+     [
+      "W",
+      "2-0",
+      "KuPS Kuopio"
+     ],
+     [
+      "L",
+      "0-2",
+      "Mjällby AIF"
+     ],
+     [
+      "L",
+      "2-3",
+      "Atalanta"
+     ]
+    ]
+   },
+   "espn": {
+    "league": "uefa.europa.conf",
+    "id": "401915793",
     "us_tv": [
      "Paramount+"
     ]
@@ -4710,7 +4148,7 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.851,
+     "value": 0.869,
      "points": 4.3,
      "kind": "closeness",
      "reason": "Evenly matched"
@@ -4730,8 +4168,8 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Real Sociedad": 27,
-    "Torreense": 23
+    "Real Sociedad": 28,
+    "Torreense": 25
    },
    "forms": {
     "Real Sociedad": [
@@ -4792,272 +4230,6 @@
    "espn": {
     "league": "uefa.europa",
     "id": "401915490",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
-   "id": "espn-401915487",
-   "competition": "Europa League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "NK Celje",
-   "away": "Olympiacos",
-   "score": 53,
-   "base": 43.9,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "3.2 goals per game lately",
-   "story_sides": {
-    "home": [
-     "2.8 goals per game lately"
-    ],
-    "away": [
-     "3.6 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.433,
-     "points": 10.8
-    },
-    "stakes": {
-     "value": 0.5,
-     "points": 10.0,
-     "kind": "stakes_cutoff"
-    },
-    "entertainment": {
-     "value": 0.8,
-     "points": 12.0,
-     "kind": "entertainment",
-     "reason": "3.2 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.594,
-     "points": 3.0
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.407,
-     "points": 8.1
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "NK Celje": 28,
-    "Olympiacos": 9
-   },
-   "forms": {
-    "NK Celje": [
-     [
-      "L",
-      "0-2",
-      "Bayer Leverkusen"
-     ],
-     [
-      "L",
-      "0-3",
-      "Omonia Nicosia"
-     ],
-     [
-      "D",
-      "2-2",
-      "RB Salzburg"
-     ],
-     [
-      "W",
-      "3-2",
-      "SK Sturm Graz"
-     ],
-     [
-      "D",
-      "0-0",
-      "Ferencvaros"
-     ]
-    ],
-    "Olympiacos": [
-     [
-      "D",
-      "0-0",
-      "Rennes"
-     ],
-     [
-      "D",
-      "1-1",
-      "PAOK"
-     ],
-     [
-      "W",
-      "6-2",
-      "Iraklis"
-     ],
-     [
-      "L",
-      "2-4",
-      "AC Milan"
-     ],
-     [
-      "W",
-      "2-0",
-      "Aris"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa",
-    "id": "401915487",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
-   "id": "espn-401915491",
-   "competition": "Europa League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T21:00:00+01:00",
-   "day": "2026-12-10",
-   "home": "Benfica",
-   "away": "OFI Crete",
-   "score": 53,
-   "base": 43.5,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Wins in last 5: 4 v 2 · 3.0 goals per game lately",
-   "story_sides": {
-    "home": [
-     "4.2 goals per game lately"
-    ],
-    "away": [
-     "1.8 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.633,
-     "points": 15.8,
-     "kind": "form",
-     "reason": "Wins in last 5: 4 v 2"
-    },
-    "stakes": {
-     "value": 0.5,
-     "points": 10.0,
-     "kind": "stakes_cutoff"
-    },
-    "entertainment": {
-     "value": 0.75,
-     "points": 11.2,
-     "kind": "entertainment",
-     "reason": "3.0 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.592,
-     "points": 3.0
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.177,
-     "points": 3.5
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Benfica": 5,
-    "OFI Crete": 21
-   },
-   "forms": {
-    "Benfica": [
-     [
-      "W",
-      "3-1",
-      "Lech Poznan"
-     ],
-     [
-      "W",
-      "3-2",
-      "Amadora"
-     ],
-     [
-      "L",
-      "0-4",
-      "Viktoria Plzen"
-     ],
-     [
-      "W",
-      "4-0",
-      "Famalicão"
-     ],
-     [
-      "W",
-      "4-0",
-      "Nacional"
-     ]
-    ],
-    "OFI Crete": [
-     [
-      "D",
-      "0-0",
-      "Atromitos"
-     ],
-     [
-      "L",
-      "0-2",
-      "Panathinaikos"
-     ],
-     [
-      "L",
-      "1-3",
-      "Anderlecht"
-     ],
-     [
-      "W",
-      "1-0",
-      "Levadiakos"
-     ],
-     [
-      "W",
-      "2-0",
-      "Iraklis"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa",
-    "id": "401915491",
     "us_tv": [
      "Paramount+"
     ]
@@ -5354,58 +4526,58 @@
    }
   },
   {
-   "id": "fd-558807",
-   "competition": "Eredivisie",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-13T16:45:00+01:00",
-   "day": "2026-12-13",
-   "home": "AZ",
-   "away": "NEC",
+   "id": "espn-401915623",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Borac Banja Luka",
+   "away": "Riga FC",
    "score": 53,
-   "base": 49.1,
-   "competition_bonus": 0,
+   "base": 43.7,
+   "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Wins in last 5: 3 v 3 · 4.2 goals per game lately · Evenly matched",
+   "story": "Fight for a top-24 spot · 2.9 goals per game lately · Evenly matched",
    "story_sides": {
     "home": [
-     "4.8 goals per game lately"
+     "2.8 goals per game lately"
     ],
     "away": [
-     "3.6 goals per game lately"
+     "3.0 goals per game lately"
     ],
     "both": [
+     "Fight for a top-24 spot",
      "Evenly matched"
     ]
    },
    "breakdown": {
     "form": {
-     "value": 0.633,
-     "points": 15.8,
-     "kind": "form",
-     "reason": "Wins in last 5: 3 v 3"
+     "value": 0.233,
+     "points": 5.8
     },
     "stakes": {
-     "value": 0.438,
-     "points": 8.8,
-     "kind": "stakes_europe"
+     "value": 1.0,
+     "points": 20.0,
+     "kind": "stakes_cutoff",
+     "reason": "Fight for a top-24 spot"
     },
     "entertainment": {
-     "value": 1.0,
-     "points": 15.0,
+     "value": 0.725,
+     "points": 10.9,
      "kind": "entertainment",
-     "reason": "4.2 goals per game lately"
+     "reason": "2.9 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.762,
-     "points": 3.8,
+     "value": 0.922,
+     "points": 4.6,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -5414,85 +4586,80 @@
      "points": 0.0
     },
     "big_match": {
-     "value": 0.198,
-     "points": 4.0
+     "value": 0.122,
+     "points": 2.4
     },
     "par": {
-     "value": 0.167,
-     "points": 1.7,
-     "kind": "par_under"
+     "value": 0.0,
+     "points": 0.0
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "AZ": 5,
-    "NEC": 11
+    "Borac Banja Luka": 28,
+    "Riga FC": 31
    },
    "forms": {
-    "AZ": [
-     [
-      "W",
-      "4-3",
-      "FC Groningen"
-     ],
-     [
-      "W",
-      "5-1",
-      "Sparta Rotterdam"
-     ],
-     [
-      "W",
-      "4-2",
-      "Sparta Prague"
-     ],
+    "Borac Banja Luka": [
      [
       "D",
       "1-1",
-      "PEC Zwolle"
+      "Vojvodina"
      ],
      [
       "L",
       "1-2",
-      "PSV"
+      "Panathinaikos"
+     ],
+     [
+      "W",
+      "2-0",
+      "KuPS Kuopio"
+     ],
+     [
+      "L",
+      "0-2",
+      "Mjällby AIF"
+     ],
+     [
+      "L",
+      "2-3",
+      "Atalanta"
      ]
     ],
-    "NEC": [
+    "Riga FC": [
      [
-      "W",
-      "3-2",
-      "Utrecht"
+      "D",
+      "1-1",
+      "Kairat Almaty"
+     ],
+     [
+      "D",
+      "1-1",
+      "Pafos"
+     ],
+     [
+      "D",
+      "1-1",
+      "Jablonec"
      ],
      [
       "L",
-      "1-4",
-      "PSV"
-     ],
-     [
-      "W",
-      "3-1",
-      "Rennes"
+      "0-2",
+      "Kauno Zalgiris"
      ],
      [
       "L",
-      "0-1",
-      "FC Twente"
-     ],
-     [
-      "W",
-      "3-0",
-      "Sparta Rotterdam"
+      "1-6",
+      "Atalanta"
      ]
     ]
    },
    "espn": {
-    "id": "401875519",
-    "league": "ned.1",
-    "teams": [
-     "140",
-     "147"
-    ],
+    "league": "uefa.europa.conf",
+    "id": "401915623",
     "us_tv": [
-     "ESPN+"
+     "Paramount+"
     ]
    }
   },
@@ -5505,7 +4672,7 @@
    "home": "Egnatia",
    "away": "Kauno Zalgiris",
    "score": 52,
-   "base": 43.0,
+   "base": 42.9,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -5547,8 +4714,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.775,
-     "points": 3.9,
+     "value": 0.758,
+     "points": 3.8,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -5567,8 +4734,8 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Egnatia": 21,
-    "Kauno Zalgiris": 31
+    "Egnatia": 22,
+    "Kauno Zalgiris": 33
    },
    "forms": {
     "Egnatia": [
@@ -5643,7 +4810,7 @@
    "home": "FC Thun",
    "away": "KAA Gent",
    "score": 52,
-   "base": 42.5,
+   "base": 42.7,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -5685,8 +4852,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.836,
-     "points": 4.2,
+     "value": 0.87,
+     "points": 4.4,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -5705,8 +4872,8 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "FC Thun": 30,
-    "KAA Gent": 22
+    "FC Thun": 29,
+    "KAA Gent": 23
    },
    "forms": {
     "FC Thun": [
@@ -5773,65 +4940,64 @@
    }
   },
   {
-   "id": "espn-401915628",
-   "competition": "Conference League",
+   "id": "espn-401915491",
+   "competition": "Europa League",
    "stage": "league-phase",
    "kickoff_paris": "2026-12-10T21:00:00+01:00",
    "day": "2026-12-10",
-   "home": "Mjällby AIF",
-   "away": "Pafos",
+   "home": "Benfica",
+   "away": "OFI Crete",
    "score": 52,
-   "base": 42.4,
+   "base": 43.3,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Fight for a top-24 spot · 2.6 goals per game lately",
+   "story": "Wins in last 5: 4 v 2 · 3.0 goals per game lately",
    "story_sides": {
     "home": [
-     "1.6 goals per game lately"
+     "4.2 goals per game lately"
     ],
     "away": [
-     "3.6 goals per game lately"
+     "1.8 goals per game lately"
     ],
-    "both": [
-     "Fight for a top-24 spot"
-    ]
+    "both": []
    },
    "breakdown": {
     "form": {
-     "value": 0.3,
-     "points": 7.5
+     "value": 0.633,
+     "points": 15.8,
+     "kind": "form",
+     "reason": "Wins in last 5: 4 v 2"
     },
     "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-24 spot"
+     "value": 0.5,
+     "points": 10.0,
+     "kind": "stakes_cutoff"
     },
     "entertainment": {
-     "value": 0.65,
-     "points": 9.8,
+     "value": 0.75,
+     "points": 11.2,
      "kind": "entertainment",
-     "reason": "2.6 goals per game lately"
+     "reason": "3.0 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.579,
-     "points": 2.9
+     "value": 0.558,
+     "points": 2.8
     },
     "revenge": {
      "value": 0.0,
      "points": 0.0
     },
     "big_match": {
-     "value": 0.112,
-     "points": 2.2
+     "value": 0.177,
+     "points": 3.5
     },
     "par": {
      "value": 0.0,
@@ -5840,68 +5006,68 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Mjällby AIF": 12,
-    "Pafos": 35
+    "Benfica": 6,
+    "OFI Crete": 24
    },
    "forms": {
-    "Mjällby AIF": [
+    "Benfica": [
      [
       "W",
-      "2-0",
-      "Borac Banja Luka"
+      "3-1",
+      "Lech Poznan"
      ],
+     [
+      "W",
+      "3-2",
+      "Amadora"
+     ],
+     [
+      "L",
+      "0-4",
+      "Viktoria Plzen"
+     ],
+     [
+      "W",
+      "4-0",
+      "Famalicão"
+     ],
+     [
+      "W",
+      "4-0",
+      "Nacional"
+     ]
+    ],
+    "OFI Crete": [
      [
       "D",
       "0-0",
-      "IF Brommapojkarna"
-     ],
-     [
-      "D",
-      "1-1",
-      "Malmö FF"
-     ],
-     [
-      "L",
-      "0-1",
-      "Kairat Almaty"
-     ],
-     [
-      "L",
-      "1-2",
-      "Halmstads BK"
-     ]
-    ],
-    "Pafos": [
-     [
-      "W",
-      "4-2",
-      "Dinamo City"
-     ],
-     [
-      "L",
-      "1-3",
-      "Atalanta"
-     ],
-     [
-      "D",
-      "1-1",
-      "Riga FC"
-     ],
-     [
-      "L",
-      "1-3",
-      "FC Twente"
+      "Atromitos"
      ],
      [
       "L",
       "0-2",
-      "FC Midtjylland"
+      "Panathinaikos"
+     ],
+     [
+      "L",
+      "1-3",
+      "Anderlecht"
+     ],
+     [
+      "W",
+      "1-0",
+      "Levadiakos"
+     ],
+     [
+      "W",
+      "2-0",
+      "Iraklis"
      ]
     ]
    },
    "espn": {
-    "league": "uefa.europa.conf",
-    "id": "401915628",
+    "league": "uefa.europa",
+    "id": "401915491",
     "us_tv": [
      "Paramount+"
     ]
@@ -6193,28 +5359,28 @@
    }
   },
   {
-   "id": "espn-401915796",
-   "competition": "Conference League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Trabzonspor",
-   "away": "Jablonec",
-   "score": 51,
-   "base": 41.7,
-   "competition_bonus": 5,
+   "id": "fd-558807",
+   "competition": "Eredivisie",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-13T16:45:00+01:00",
+   "day": "2026-12-13",
+   "home": "AZ",
+   "away": "NEC",
+   "score": 52,
+   "base": 47.6,
+   "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Wins in last 5: 4 v 2 · 2.1 goals per game lately · Evenly matched",
+   "story": "Wins in last 5: 3 v 3 · 3.6 goals per game lately · Evenly matched",
    "story_sides": {
     "home": [
-     "2.2 goals per game lately"
+     "3.6 goals per game lately"
     ],
     "away": [
-     "2.0 goals per game lately"
+     "3.6 goals per game lately"
     ],
     "both": [
      "Evenly matched"
@@ -6222,29 +5388,29 @@
    },
    "breakdown": {
     "form": {
-     "value": 0.667,
-     "points": 16.7,
+     "value": 0.633,
+     "points": 15.8,
      "kind": "form",
-     "reason": "Wins in last 5: 4 v 2"
+     "reason": "Wins in last 5: 3 v 3"
     },
     "stakes": {
-     "value": 0.5,
-     "points": 10.0,
-     "kind": "stakes_cutoff"
+     "value": 0.438,
+     "points": 8.8,
+     "kind": "stakes_europe"
     },
     "entertainment": {
-     "value": 0.525,
-     "points": 7.9,
+     "value": 0.9,
+     "points": 13.5,
      "kind": "entertainment",
-     "reason": "2.1 goals per game lately"
+     "reason": "3.6 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.739,
-     "points": 3.7,
+     "value": 0.762,
+     "points": 3.8,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -6253,8 +5419,151 @@
      "points": 0.0
     },
     "big_match": {
-     "value": 0.17,
-     "points": 3.4
+     "value": 0.198,
+     "points": 4.0
+    },
+    "par": {
+     "value": 0.167,
+     "points": 1.7,
+     "kind": "par_under"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "AZ": 5,
+    "NEC": 11
+   },
+   "forms": {
+    "AZ": [
+     [
+      "W",
+      "5-1",
+      "Sparta Rotterdam"
+     ],
+     [
+      "W",
+      "4-2",
+      "Sparta Prague"
+     ],
+     [
+      "D",
+      "1-1",
+      "PEC Zwolle"
+     ],
+     [
+      "L",
+      "1-2",
+      "PSV"
+     ],
+     [
+      "W",
+      "1-0",
+      "SK Sturm Graz"
+     ]
+    ],
+    "NEC": [
+     [
+      "L",
+      "1-4",
+      "PSV"
+     ],
+     [
+      "W",
+      "3-1",
+      "Rennes"
+     ],
+     [
+      "L",
+      "0-1",
+      "FC Twente"
+     ],
+     [
+      "W",
+      "3-0",
+      "Sparta Rotterdam"
+     ],
+     [
+      "W",
+      "3-2",
+      "Ararat-Armenia"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401875519",
+    "league": "ned.1",
+    "teams": [
+     "140",
+     "147"
+    ],
+    "us_tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "id": "espn-401915615",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "CSKA Sofia",
+   "away": "FC Thun",
+   "score": 52,
+   "base": 43.1,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Fight for a top-24 spot · 2.6 goals per game lately · Evenly matched",
+   "story_sides": {
+    "home": [
+     "2.8 goals per game lately"
+    ],
+    "away": [
+     "2.4 goals per game lately"
+    ],
+    "both": [
+     "Fight for a top-24 spot",
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.333,
+     "points": 8.3
+    },
+    "stakes": {
+     "value": 1.0,
+     "points": 20.0,
+     "kind": "stakes_cutoff",
+     "reason": "Fight for a top-24 spot"
+    },
+    "entertainment": {
+     "value": 0.65,
+     "points": 9.7,
+     "kind": "entertainment",
+     "reason": "2.6 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.895,
+     "points": 4.5,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.032,
+     "points": 0.6
     },
     "par": {
      "value": 0.0,
@@ -6263,68 +5572,68 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Trabzonspor": 9,
-    "Jablonec": 18
+    "CSKA Sofia": 26,
+    "FC Thun": 29
    },
    "forms": {
-    "Trabzonspor": [
+    "CSKA Sofia": [
      [
       "L",
-      "0-3",
-      "Zenit St Petersburg"
+      "1-2",
+      "Monaco"
+     ],
+     [
+      "D",
+      "2-2",
+      "FC Nordsjælland"
+     ],
+     [
+      "L",
+      "1-2",
+      "Panathinaikos"
+     ],
+     [
+      "L",
+      "1-2",
+      "Trabzonspor"
      ],
      [
       "W",
       "1-0",
-      "Eyupspor"
-     ],
-     [
-      "W",
-      "2-1",
-      "CSKA Sofia"
-     ],
-     [
-      "W",
-      "1-0",
-      "Goztepe"
-     ],
-     [
-      "W",
-      "3-0",
-      "Çorum FK"
+      "KuPS Kuopio"
      ]
     ],
-    "Jablonec": [
-     [
-      "W",
-      "1-0",
-      "Rangers"
-     ],
-     [
-      "L",
-      "2-3",
-      "SC Freiburg"
-     ],
-     [
-      "D",
-      "0-0",
-      "Brighton & Hove Albion"
-     ],
-     [
-      "D",
-      "1-1",
-      "Riga FC"
-     ],
+    "FC Thun": [
      [
       "W",
       "2-0",
-      "FC Lugano"
+      "Kriens"
+     ],
+     [
+      "L",
+      "0-1",
+      "FC Twente"
+     ],
+     [
+      "L",
+      "0-1",
+      "Hajduk Split"
+     ],
+     [
+      "W",
+      "3-1",
+      "Heart of Midlothian"
+     ],
+     [
+      "L",
+      "0-4",
+      "Ajax"
      ]
     ]
    },
    "espn": {
     "league": "uefa.europa.conf",
-    "id": "401915796",
+    "id": "401915615",
     "us_tv": [
      "Paramount+"
     ]
@@ -6759,68 +6068,65 @@
    }
   },
   {
-   "id": "espn-401915736",
+   "id": "espn-401915731",
    "competition": "Conference League",
    "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Getafe",
-   "away": "Inter D'Escaldes",
-   "score": 50,
-   "base": 40.6,
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Ajax",
+   "away": "Getafe",
+   "score": 51,
+   "base": 41.8,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Fight for a top-24 spot · 2.2 goals per game lately · Getafe usually finish 12th: under par",
+   "story": "Wins in last 5: 3 v 1 · 2.9 goals per game lately · Getafe usually finish 12th: under par",
    "story_sides": {
     "home": [
-     "1.8 goals per game lately",
-     "Usually finish 12th: under par"
+     "3.4 goals per game lately"
     ],
     "away": [
-     "2.6 goals per game lately"
+     "2.4 goals per game lately",
+     "Usually finish 12th: under par"
     ],
-    "both": [
-     "Fight for a top-24 spot"
-    ]
+    "both": []
    },
    "breakdown": {
     "form": {
-     "value": 0.133,
-     "points": 3.3
+     "value": 0.5,
+     "points": 12.5,
+     "kind": "form",
+     "reason": "Wins in last 5: 3 v 1"
     },
     "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-24 spot"
+     "value": 0.5,
+     "points": 10.0,
+     "kind": "stakes_cutoff"
     },
     "entertainment": {
-     "value": 0.55,
-     "points": 8.2,
+     "value": 0.725,
+     "points": 10.9,
      "kind": "entertainment",
-     "reason": "2.2 goals per game lately"
+     "reason": "2.9 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.844,
-     "points": 4.2,
-     "kind": "closeness",
-     "reason": "Evenly matched"
+     "value": 0.556,
+     "points": 2.8
     },
     "revenge": {
      "value": 0.0,
      "points": 0.0
     },
     "big_match": {
-     "value": 0.028,
-     "points": 0.6
+     "value": 0.065,
+     "points": 1.3
     },
     "par": {
      "value": 0.433,
@@ -6831,16 +6137,38 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Getafe": 34,
-    "Inter D'Escaldes": 28
+    "Ajax": 10,
+    "Getafe": 25
    },
    "forms": {
-    "Getafe": [
+    "Ajax": [
      [
-      "L",
-      "0-2",
-      "Villarreal"
+      "D",
+      "2-2",
+      "FC Twente"
      ],
+     [
+      "W",
+      "3-0",
+      "ADO Den Haag"
+     ],
+     [
+      "W",
+      "4-0",
+      "FC Thun"
+     ],
+     [
+      "D",
+      "1-1",
+      "Feyenoord"
+     ],
+     [
+      "W",
+      "4-0",
+      "Utrecht"
+     ]
+    ],
+    "Getafe": [
      [
       "L",
       "0-3",
@@ -6860,174 +6188,17 @@
       "L",
       "0-3",
       "Valencia"
-     ]
-    ],
-    "Inter D'Escaldes": [
-     [
-      "L",
-      "0-2",
-      "Rodez Aveyron"
-     ],
-     [
-      "L",
-      "0-2",
-      "Mjällby AIF"
-     ],
-     [
-      "L",
-      "1-3",
-      "CSU Craiova"
-     ],
-     [
-      "L",
-      "1-2",
-      "Red Star Belgrade"
      ],
      [
       "W",
-      "2-0",
-      "F.C. København"
+      "4-1",
+      "Inter D'Escaldes"
      ]
     ]
    },
    "espn": {
     "league": "uefa.europa.conf",
-    "id": "401915736",
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
-   "id": "espn-401915488",
-   "competition": "Europa League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T21:00:00+01:00",
-   "day": "2026-12-10",
-   "home": "AFC Bournemouth",
-   "away": "Viktoria Plzen",
-   "score": 50,
-   "base": 40.6,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Wins in last 5: 3 v 2 · 2.4 goals per game lately",
-   "story_sides": {
-    "home": [
-     "2.0 goals per game lately"
-    ],
-    "away": [
-     "2.8 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.533,
-     "points": 13.3,
-     "kind": "form",
-     "reason": "Wins in last 5: 3 v 2"
-    },
-    "stakes": {
-     "value": 0.5,
-     "points": 10.0,
-     "kind": "stakes_cutoff"
-    },
-    "entertainment": {
-     "value": 0.6,
-     "points": 9.0,
-     "kind": "entertainment",
-     "reason": "2.4 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.585,
-     "points": 2.9
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.228,
-     "points": 4.6
-    },
-    "par": {
-     "value": 0.083,
-     "points": 0.8,
-     "kind": "par_over"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "AFC Bournemouth": 1,
-    "Viktoria Plzen": 19
-   },
-   "forms": {
-    "AFC Bournemouth": [
-     [
-      "W",
-      "2-0",
-      "Nottingham Forest"
-     ],
-     [
-      "W",
-      "2-1",
-      "Celta Vigo"
-     ],
-     [
-      "W",
-      "2-1",
-      "Fulham"
-     ],
-     [
-      "D",
-      "0-0",
-      "Brighton & Hove Albion"
-     ],
-     [
-      "L",
-      "0-2",
-      "Hull City"
-     ]
-    ],
-    "Viktoria Plzen": [
-     [
-      "L",
-      "0-3",
-      "Union St.-Gilloise"
-     ],
-     [
-      "L",
-      "1-2",
-      "Ferencvaros"
-     ],
-     [
-      "L",
-      "1-2",
-      "Levski Sofia"
-     ],
-     [
-      "W",
-      "1-0",
-      "Lillestrom"
-     ],
-     [
-      "W",
-      "4-0",
-      "Benfica"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa",
-    "id": "401915488",
+    "id": "401915731",
     "us_tv": [
      "Paramount+"
     ]
@@ -7175,58 +6346,59 @@
    }
   },
   {
-   "id": "espn-401915735",
-   "competition": "Conference League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "KuPS Kuopio",
-   "away": "CSKA Sofia",
-   "score": 49,
-   "base": 40.5,
-   "competition_bonus": 5,
+   "id": "fd-558497",
+   "competition": "Serie A",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-14T18:30:00+01:00",
+   "day": "2026-12-14",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "score": 50,
+   "base": 46.0,
+   "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Fight for a top-24 spot · 2.6 goals per game lately · Evenly matched",
+   "story": "Wins in last 5: 3 v 2 · 4.3 goals per game lately · Atalanta usually finish 5th: under par",
    "story_sides": {
     "home": [
-     "2.2 goals per game lately"
+     "5.4 goals per game lately",
+     "Usually finish 5th: under par"
     ],
     "away": [
-     "3.0 goals per game lately"
+     "3.2 goals per game lately"
     ],
     "both": [
-     "Fight for a top-24 spot",
      "Evenly matched"
     ]
    },
    "breakdown": {
     "form": {
-     "value": 0.2,
-     "points": 5.0
+     "value": 0.6,
+     "points": 15.0,
+     "kind": "form",
+     "reason": "Wins in last 5: 3 v 2"
     },
     "stakes": {
-     "value": 1.0,
-     "points": 20.0,
-     "kind": "stakes_cutoff",
-     "reason": "Fight for a top-24 spot"
+     "value": 0.368,
+     "points": 7.4,
+     "kind": "stakes_europe"
     },
     "entertainment": {
-     "value": 0.65,
-     "points": 9.8,
+     "value": 1.0,
+     "points": 15.0,
      "kind": "entertainment",
-     "reason": "2.6 goals per game lately"
+     "reason": "4.3 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.825,
-     "points": 4.1,
+     "value": 0.862,
+     "points": 4.3,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -7235,78 +6407,219 @@
      "points": 0.0
     },
     "big_match": {
-     "value": 0.079,
-     "points": 1.6
-    },
-    "par": {
      "value": 0.0,
      "points": 0.0
+    },
+    "par": {
+     "value": 0.433,
+     "points": 4.3,
+     "kind": "par_under",
+     "reason": "Atalanta usually finish 5th: under par"
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "KuPS Kuopio": 36,
-    "CSKA Sofia": 32
+    "Atalanta": 10,
+    "Genoa": 11
    },
    "forms": {
-    "KuPS Kuopio": [
+    "Atalanta": [
      [
-      "L",
-      "0-2",
+      "D",
+      "4-4",
+      "Inter"
+     ],
+     [
+      "W",
+      "3-2",
       "Borac Banja Luka"
-     ],
-     [
-      "D",
-      "0-0",
-      "KAA Gent"
-     ],
-     [
-      "D",
-      "1-1",
-      "IFK Norrköping"
-     ],
-     [
-      "L",
-      "0-4",
-      "Braga"
      ],
      [
       "W",
       "2-1",
-      "Kauno Zalgiris"
-     ]
-    ],
-    "CSKA Sofia": [
-     [
-      "L",
-      "0-2",
-      "OFI Crete"
-     ],
-     [
-      "L",
-      "1-2",
-      "Monaco"
+      "Lecce"
      ],
      [
       "D",
       "2-2",
-      "FC Nordsjælland"
+      "Lazio"
+     ],
+     [
+      "W",
+      "6-1",
+      "Riga FC"
+     ]
+    ],
+    "Genoa": [
+     [
+      "W",
+      "2-1",
+      "Lecce"
      ],
      [
       "L",
       "1-2",
-      "Panathinaikos"
+      "AC Milan"
+     ],
+     [
+      "W",
+      "2-0",
+      "Sassuolo"
      ],
      [
       "L",
-      "1-2",
-      "Trabzonspor"
+      "0-4",
+      "Inter"
+     ],
+     [
+      "D",
+      "2-2",
+      "Torino"
      ]
     ]
    },
    "espn": {
-    "league": "uefa.europa.conf",
-    "id": "401915735",
+    "id": "401875032",
+    "league": "ita.1",
+    "teams": [
+     "105",
+     "3263"
+    ],
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
+   "id": "espn-401915488",
+   "competition": "Europa League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-10T21:00:00+01:00",
+   "day": "2026-12-10",
+   "home": "AFC Bournemouth",
+   "away": "Viktoria Plzen",
+   "score": 49,
+   "base": 40.5,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Wins in last 5: 3 v 2 · 2.4 goals per game lately",
+   "story_sides": {
+    "home": [
+     "2.0 goals per game lately"
+    ],
+    "away": [
+     "2.8 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.533,
+     "points": 13.3,
+     "kind": "form",
+     "reason": "Wins in last 5: 3 v 2"
+    },
+    "stakes": {
+     "value": 0.5,
+     "points": 10.0,
+     "kind": "stakes_cutoff"
+    },
+    "entertainment": {
+     "value": 0.6,
+     "points": 9.0,
+     "kind": "entertainment",
+     "reason": "2.4 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.55,
+     "points": 2.8
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.228,
+     "points": 4.6
+    },
+    "par": {
+     "value": 0.083,
+     "points": 0.8,
+     "kind": "par_over"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "AFC Bournemouth": 2,
+    "Viktoria Plzen": 22
+   },
+   "forms": {
+    "AFC Bournemouth": [
+     [
+      "W",
+      "2-0",
+      "Nottingham Forest"
+     ],
+     [
+      "W",
+      "2-1",
+      "Celta Vigo"
+     ],
+     [
+      "W",
+      "2-1",
+      "Fulham"
+     ],
+     [
+      "D",
+      "0-0",
+      "Brighton & Hove Albion"
+     ],
+     [
+      "L",
+      "0-2",
+      "Hull City"
+     ]
+    ],
+    "Viktoria Plzen": [
+     [
+      "L",
+      "0-3",
+      "Union St.-Gilloise"
+     ],
+     [
+      "L",
+      "1-2",
+      "Ferencvaros"
+     ],
+     [
+      "L",
+      "1-2",
+      "Levski Sofia"
+     ],
+     [
+      "W",
+      "1-0",
+      "Lillestrom"
+     ],
+     [
+      "W",
+      "4-0",
+      "Benfica"
+     ]
+    ]
+   },
+   "espn": {
+    "league": "uefa.europa",
+    "id": "401915488",
     "us_tv": [
      "Paramount+"
     ]
@@ -7599,59 +6912,190 @@
    }
   },
   {
-   "id": "fd-558497",
-   "competition": "Serie A",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-14T18:30:00+01:00",
-   "day": "2026-12-14",
-   "home": "Atalanta",
-   "away": "Genoa",
+   "id": "espn-401915627",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Monaco",
+   "away": "Lincoln Red Imps",
    "score": 49,
-   "base": 44.9,
-   "competition_bonus": 0,
+   "base": 40.0,
+   "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Wins in last 5: 3 v 2 · 3.7 goals per game lately · Atalanta usually finish 5th: under par",
+   "story": "3.2 goals per game lately",
    "story_sides": {
     "home": [
-     "4.2 goals per game lately",
-     "Usually finish 5th: under par"
+     "3.2 goals per game lately"
     ],
     "away": [
      "3.2 goals per game lately"
     ],
-    "both": [
-     "Evenly matched"
-    ]
+    "both": []
    },
    "breakdown": {
     "form": {
-     "value": 0.6,
-     "points": 15.0,
-     "kind": "form",
-     "reason": "Wins in last 5: 3 v 2"
+     "value": 0.467,
+     "points": 11.7
     },
     "stakes": {
-     "value": 0.368,
-     "points": 7.4,
-     "kind": "stakes_europe"
+     "value": 0.5,
+     "points": 10.0,
+     "kind": "stakes_cutoff"
     },
     "entertainment": {
-     "value": 0.925,
-     "points": 13.9,
+     "value": 0.8,
+     "points": 12.0,
      "kind": "entertainment",
-     "reason": "3.7 goals per game lately"
+     "reason": "3.2 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.862,
-     "points": 4.3,
+     "value": 0.255,
+     "points": 1.3
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.252,
+     "points": 5.0
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Monaco": 1,
+    "Lincoln Red Imps": 32
+   },
+   "forms": {
+    "Monaco": [
+     [
+      "D",
+      "1-1",
+      "Le Mans"
+     ],
+     [
+      "D",
+      "1-1",
+      "Auxerre"
+     ],
+     [
+      "W",
+      "3-2",
+      "Heart of Midlothian"
+     ],
+     [
+      "W",
+      "3-1",
+      "Lyon"
+     ],
+     [
+      "W",
+      "2-1",
+      "Angers"
+     ]
+    ],
+    "Lincoln Red Imps": [
+     [
+      "L",
+      "1-2",
+      "SK Brann"
+     ],
+     [
+      "L",
+      "1-4",
+      "FC Twente"
+     ],
+     [
+      "W",
+      "1-0",
+      "Hajduk Split"
+     ],
+     [
+      "L",
+      "1-2",
+      "Egnatia"
+     ],
+     [
+      "L",
+      "0-4",
+      "FC Midtjylland"
+     ]
+    ]
+   },
+   "espn": {
+    "league": "uefa.europa.conf",
+    "id": "401915627",
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
+   "id": "espn-401915621",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Jablonec",
+   "away": "Iberia 1999",
+   "score": 49,
+   "base": 40.5,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Fight for a top-24 spot · 2.0 goals per game lately · Evenly matched",
+   "story_sides": {
+    "home": [
+     "2.2 goals per game lately"
+    ],
+    "away": [
+     "1.8 goals per game lately"
+    ],
+    "both": [
+     "Fight for a top-24 spot",
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.3,
+     "points": 7.5
+    },
+    "stakes": {
+     "value": 1.0,
+     "points": 20.0,
+     "kind": "stakes_cutoff",
+     "reason": "Fight for a top-24 spot"
+    },
+    "entertainment": {
+     "value": 0.5,
+     "points": 7.5,
+     "kind": "entertainment",
+     "reason": "2.0 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.87,
+     "points": 4.4,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -7660,119 +7104,113 @@
      "points": 0.0
     },
     "big_match": {
-     "value": 0.0,
-     "points": 0.0
+     "value": 0.057,
+     "points": 1.1
     },
     "par": {
-     "value": 0.433,
-     "points": 4.3,
-     "kind": "par_under",
-     "reason": "Atalanta usually finish 5th: under par"
+     "value": 0.0,
+     "points": 0.0
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Atalanta": 10,
-    "Genoa": 11
+    "Jablonec": 21,
+    "Iberia 1999": 27
    },
    "forms": {
-    "Atalanta": [
-     [
-      "W",
-      "1-0",
-      "Monza"
-     ],
-     [
-      "D",
-      "4-4",
-      "Inter"
-     ],
-     [
-      "W",
-      "3-2",
-      "Borac Banja Luka"
-     ],
-     [
-      "W",
-      "2-1",
-      "Lecce"
-     ],
-     [
-      "D",
-      "2-2",
-      "Lazio"
-     ]
-    ],
-    "Genoa": [
-     [
-      "W",
-      "2-1",
-      "Lecce"
-     ],
+    "Jablonec": [
      [
       "L",
-      "1-2",
-      "AC Milan"
+      "2-3",
+      "SC Freiburg"
+     ],
+     [
+      "D",
+      "0-0",
+      "Brighton & Hove Albion"
+     ],
+     [
+      "D",
+      "1-1",
+      "Riga FC"
      ],
      [
       "W",
       "2-0",
-      "Sassuolo"
+      "FC Lugano"
      ],
      [
       "L",
-      "0-4",
-      "Inter"
+      "0-2",
+      "Trabzonspor"
+     ]
+    ],
+    "Iberia 1999": [
+     [
+      "L",
+      "0-2",
+      "Sint-Truidense"
      ],
      [
       "D",
-      "2-2",
-      "Torino"
+      "1-1",
+      "Mjällby AIF"
+     ],
+     [
+      "L",
+      "1-2",
+      "F.C. København"
+     ],
+     [
+      "W",
+      "1-0",
+      "Getafe"
+     ],
+     [
+      "L",
+      "0-1",
+      "Red Star Belgrade"
      ]
     ]
    },
    "espn": {
-    "id": "401875032",
-    "league": "ita.1",
-    "teams": [
-     "105",
-     "3263"
-    ],
+    "league": "uefa.europa.conf",
+    "id": "401915621",
     "us_tv": [
      "Paramount+"
     ]
    }
   },
   {
-   "id": "espn-401915500",
-   "competition": "Europa League",
+   "id": "espn-401915618",
+   "competition": "Conference League",
    "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Ararat-Armenia",
-   "away": "NEC",
-   "score": 48,
-   "base": 38.8,
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "KAA Gent",
+   "away": "SK Brann",
+   "score": 49,
+   "base": 40.2,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "3.7 goals per game lately",
+   "story": "2.8 goals per game lately",
    "story_sides": {
     "home": [
-     "3.8 goals per game lately"
+     "1.6 goals per game lately"
     ],
     "away": [
-     "3.6 goals per game lately"
+     "4.0 goals per game lately"
     ],
     "both": []
    },
    "breakdown": {
     "form": {
-     "value": 0.4,
-     "points": 10.0
+     "value": 0.467,
+     "points": 11.7
     },
     "stakes": {
      "value": 0.5,
@@ -7780,97 +7218,96 @@
      "kind": "stakes_cutoff"
     },
     "entertainment": {
-     "value": 0.925,
-     "points": 13.9,
+     "value": 0.7,
+     "points": 10.5,
      "kind": "entertainment",
-     "reason": "3.7 goals per game lately"
+     "reason": "2.8 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.36,
-     "points": 1.8
+     "value": 0.653,
+     "points": 3.3
     },
     "revenge": {
      "value": 0.0,
      "points": 0.0
     },
     "big_match": {
-     "value": 0.07,
-     "points": 1.4
+     "value": 0.235,
+     "points": 4.7
     },
     "par": {
-     "value": 0.167,
-     "points": 1.7,
-     "kind": "par_under"
+     "value": 0.0,
+     "points": 0.0
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Ararat-Armenia": 36,
-    "NEC": 8
+    "KAA Gent": 23,
+    "SK Brann": 9
    },
    "forms": {
-    "Ararat-Armenia": [
+    "KAA Gent": [
      [
-      "W",
-      "4-0",
-      "Ararat Yerevan"
-     ],
-     [
-      "L",
-      "1-3",
-      "Jagiellonia Bialystok"
-     ],
-     [
-      "L",
-      "0-4",
-      "AZ"
-     ],
-     [
-      "L",
-      "2-3",
-      "Torreense"
-     ],
-     [
-      "L",
-      "0-2",
-      "RB Salzburg"
-     ]
-    ],
-    "NEC": [
-     [
-      "W",
-      "3-2",
-      "Utrecht"
-     ],
-     [
-      "L",
-      "1-4",
-      "PSV"
+      "D",
+      "0-0",
+      "KuPS Kuopio"
      ],
      [
       "W",
-      "3-1",
-      "Rennes"
+      "1-0",
+      "KV Kortrijk"
      ],
      [
       "L",
       "0-1",
-      "FC Twente"
+      "Waasland-Beveren"
+     ],
+     [
+      "D",
+      "1-1",
+      "Red Star Belgrade"
+     ],
+     [
+      "L",
+      "1-3",
+      "Union St.-Gilloise"
+     ]
+    ],
+    "SK Brann": [
+     [
+      "W",
+      "4-3",
+      "KFUM Oslo"
+     ],
+     [
+      "L",
+      "1-4",
+      "AGF"
      ],
      [
       "W",
-      "3-0",
-      "Sparta Rotterdam"
+      "2-0",
+      "Kristiansund BK"
+     ],
+     [
+      "L",
+      "2-3",
+      "Sarpsborg FK"
+     ],
+     [
+      "W",
+      "1-0",
+      "Braga"
      ]
     ]
    },
    "espn": {
-    "league": "uefa.europa",
-    "id": "401915500",
+    "league": "uefa.europa.conf",
+    "id": "401915618",
     "us_tv": [
      "Paramount+"
     ]
@@ -7885,20 +7322,20 @@
    "home": "Mainz",
    "away": "SC Freiburg",
    "score": 48,
-   "base": 44.0,
+   "base": 44.4,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Wins in last 5: 2 v 3 · 3.1 goals per game lately",
+   "story": "Wins in last 5: 2 v 3 · 3.2 goals per game lately",
    "story_sides": {
     "home": [
      "3.8 goals per game lately"
     ],
     "away": [
-     "2.4 goals per game lately"
+     "2.6 goals per game lately"
     ],
     "both": []
    },
@@ -7915,10 +7352,10 @@
      "kind": "stakes_title"
     },
     "entertainment": {
-     "value": 0.775,
-     "points": 11.6,
+     "value": 0.8,
+     "points": 12.0,
      "kind": "entertainment",
-     "reason": "3.1 goals per game lately"
+     "reason": "3.2 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
@@ -7978,9 +7415,275 @@
     "SC Freiburg": [
      [
       "W",
-      "2-0",
-      "Union Berlin"
+      "1-0",
+      "Elversberg"
      ],
+     [
+      "W",
+      "2-1",
+      "FC Twente"
+     ],
+     [
+      "D",
+      "2-2",
+      "RB Leipzig"
+     ],
+     [
+      "D",
+      "1-1",
+      "Hoffenheim"
+     ],
+     [
+      "W",
+      "2-1",
+      "Panathinaikos"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401884706",
+    "league": "ger.1",
+    "teams": [
+     "2950",
+     "126"
+    ],
+    "us_tv": [
+     "Fandango"
+    ]
+   }
+  },
+  {
+   "id": "espn-401915729",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "FC Nordsjælland",
+   "away": "KuPS Kuopio",
+   "score": 48,
+   "base": 39.0,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Wins in last 5: 3 v 1 · 3.0 goals per game lately",
+   "story_sides": {
+    "home": [
+     "4.0 goals per game lately"
+    ],
+    "away": [
+     "2.0 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.5,
+     "points": 12.5,
+     "kind": "form",
+     "reason": "Wins in last 5: 3 v 1"
+    },
+    "stakes": {
+     "value": 0.5,
+     "points": 10.0,
+     "kind": "stakes_cutoff"
+    },
+    "entertainment": {
+     "value": 0.75,
+     "points": 11.2,
+     "kind": "entertainment",
+     "reason": "3.0 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.592,
+     "points": 3.0
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.117,
+     "points": 2.3
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "FC Nordsjælland": 20,
+    "KuPS Kuopio": 36
+   },
+   "forms": {
+    "FC Nordsjælland": [
+     [
+      "W",
+      "6-1",
+      "Randers FC"
+     ],
+     [
+      "W",
+      "5-0",
+      "F.C. København"
+     ],
+     [
+      "W",
+      "3-2",
+      "Panathinaikos"
+     ],
+     [
+      "L",
+      "1-2",
+      "Odense Boldklub"
+     ],
+     [
+      "D",
+      "0-0",
+      "Lyngby Boldklub"
+     ]
+    ],
+    "KuPS Kuopio": [
+     [
+      "D",
+      "0-0",
+      "KAA Gent"
+     ],
+     [
+      "D",
+      "1-1",
+      "IFK Norrköping"
+     ],
+     [
+      "L",
+      "0-4",
+      "Braga"
+     ],
+     [
+      "W",
+      "2-1",
+      "Kauno Zalgiris"
+     ],
+     [
+      "L",
+      "0-1",
+      "CSKA Sofia"
+     ]
+    ]
+   },
+   "espn": {
+    "league": "uefa.europa.conf",
+    "id": "401915729",
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
+   "id": "espn-401915620",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Kauno Zalgiris",
+   "away": "SC Freiburg",
+   "score": 48,
+   "base": 39.3,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "3.0 goals per game lately",
+   "story_sides": {
+    "home": [
+     "3.4 goals per game lately"
+    ],
+    "away": [
+     "2.6 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.467,
+     "points": 11.7
+    },
+    "stakes": {
+     "value": 0.5,
+     "points": 10.0,
+     "kind": "stakes_cutoff"
+    },
+    "entertainment": {
+     "value": 0.75,
+     "points": 11.2,
+     "kind": "entertainment",
+     "reason": "3.0 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.272,
+     "points": 1.4
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.202,
+     "points": 4.0
+    },
+    "par": {
+     "value": 0.1,
+     "points": 1.0,
+     "kind": "par_over"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Kauno Zalgiris": 33,
+    "SC Freiburg": 3
+   },
+   "forms": {
+    "Kauno Zalgiris": [
+     [
+      "L",
+      "0-4",
+      "Brighton & Hove Albion"
+     ],
+     [
+      "L",
+      "1-4",
+      "SK Brann"
+     ],
+     [
+      "L",
+      "0-3",
+      "FC Lugano"
+     ],
+     [
+      "W",
+      "2-0",
+      "Riga FC"
+     ],
+     [
+      "L",
+      "1-2",
+      "KuPS Kuopio"
+     ]
+    ],
+    "SC Freiburg": [
      [
       "W",
       "1-0",
@@ -8000,149 +7703,17 @@
       "D",
       "1-1",
       "Hoffenheim"
+     ],
+     [
+      "W",
+      "2-1",
+      "Panathinaikos"
      ]
     ]
    },
    "espn": {
-    "id": "401884706",
-    "league": "ger.1",
-    "teams": [
-     "2950",
-     "126"
-    ],
-    "us_tv": [
-     "Fandango"
-    ]
-   }
-  },
-  {
-   "id": "espn-401915499",
-   "competition": "Europa League",
-   "stage": "league-phase",
-   "kickoff_paris": "2026-12-10T18:45:00+01:00",
-   "day": "2026-12-10",
-   "home": "Hapoel Be'er",
-   "away": "Juventus",
-   "score": 47,
-   "base": 38.0,
-   "competition_bonus": 5,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "3.2 goals per game lately",
-   "story_sides": {
-    "home": [
-     "2.4 goals per game lately"
-    ],
-    "away": [
-     "4.0 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.367,
-     "points": 9.2
-    },
-    "stakes": {
-     "value": 0.5,
-     "points": 10.0,
-     "kind": "stakes_cutoff"
-    },
-    "entertainment": {
-     "value": 0.8,
-     "points": 12.0,
-     "kind": "entertainment",
-     "reason": "3.2 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.194,
-     "points": 1.0
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.277,
-     "points": 5.5
-    },
-    "par": {
-     "value": 0.033,
-     "points": 0.3,
-     "kind": "par_under"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Hapoel Be'er": 35,
-    "Juventus": 2
-   },
-   "forms": {
-    "Hapoel Be'er": [
-     [
-      "D",
-      "0-0",
-      "Dinamo Zagreb"
-     ],
-     [
-      "L",
-      "1-2",
-      "AZ"
-     ],
-     [
-      "L",
-      "0-4",
-      "Union St.-Gilloise"
-     ],
-     [
-      "L",
-      "0-2",
-      "OFI Crete"
-     ],
-     [
-      "L",
-      "1-2",
-      "Besiktas"
-     ]
-    ],
-    "Juventus": [
-     [
-      "D",
-      "2-2",
-      "Fiorentina"
-     ],
-     [
-      "W",
-      "4-0",
-      "Venezia"
-     ],
-     [
-      "W",
-      "4-1",
-      "Omonia Nicosia"
-     ],
-     [
-      "L",
-      "0-3",
-      "Como"
-     ],
-     [
-      "W",
-      "4-0",
-      "Udinese"
-     ]
-    ]
-   },
-   "espn": {
-    "league": "uefa.europa",
-    "id": "401915499",
+    "league": "uefa.europa.conf",
+    "id": "401915620",
     "us_tv": [
      "Paramount+"
     ]
@@ -8579,6 +8150,145 @@
    }
   },
   {
+   "id": "fd-565891",
+   "competition": "Bundesliga",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-13T17:30:00+01:00",
+   "day": "2026-12-13",
+   "home": "Hoffenheim",
+   "away": "Bayern Munich",
+   "score": 47,
+   "base": 43.3,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "3.0 goals per game lately · Hoffenheim usually finish 10th: under par",
+   "story_sides": {
+    "home": [
+     "3.2 goals per game lately",
+     "Usually finish 10th: under par"
+    ],
+    "away": [
+     "2.8 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.4,
+     "points": 10.0
+    },
+    "stakes": {
+     "value": 0.353,
+     "points": 7.1,
+     "kind": "stakes_title"
+    },
+    "entertainment": {
+     "value": 0.75,
+     "points": 11.2,
+     "kind": "entertainment",
+     "reason": "3.0 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.488,
+     "points": 2.4
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.346,
+     "points": 6.9
+    },
+    "par": {
+     "value": 0.567,
+     "points": 5.7,
+     "kind": "par_under",
+     "reason": "Hoffenheim usually finish 10th: under par"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Hoffenheim": 15,
+    "Bayern Munich": 2
+   },
+   "forms": {
+    "Hoffenheim": [
+     [
+      "L",
+      "0-1",
+      "Eintracht Frankfurt"
+     ],
+     [
+      "W",
+      "3-1",
+      "SK Sturm Graz"
+     ],
+     [
+      "L",
+      "0-4",
+      "FC Augsburg"
+     ],
+     [
+      "D",
+      "1-1",
+      "SC Freiburg"
+     ],
+     [
+      "W",
+      "4-1",
+      "Anderlecht"
+     ]
+    ],
+    "Bayern Munich": [
+     [
+      "D",
+      "1-1",
+      "1. FC Köln"
+     ],
+     [
+      "L",
+      "1-2",
+      "Lille"
+     ],
+     [
+      "D",
+      "0-0",
+      "Hamburger SV"
+     ],
+     [
+      "W",
+      "1-0",
+      "SC Paderborn"
+     ],
+     [
+      "L",
+      "3-5",
+      "Slavia Praha"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401884707",
+    "league": "ger.1",
+    "teams": [
+     "7911",
+     "132"
+    ],
+    "us_tv": [
+     "Fandango"
+    ]
+   }
+  },
+  {
    "id": "fd-567382",
    "competition": "Primeira Liga",
    "stage": "REGULAR_SEASON",
@@ -8715,6 +8425,142 @@
      "21610"
     ],
     "us_tv": []
+   }
+  },
+  {
+   "id": "espn-401915624",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "FC Twente",
+   "away": "Kairat Almaty",
+   "score": 47,
+   "base": 37.9,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "3.0 goals per game lately · Evenly matched",
+   "story_sides": {
+    "home": [
+     "3.2 goals per game lately"
+    ],
+    "away": [
+     "2.8 goals per game lately"
+    ],
+    "both": [
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.4,
+     "points": 10.0
+    },
+    "stakes": {
+     "value": 0.5,
+     "points": 10.0,
+     "kind": "stakes_cutoff"
+    },
+    "entertainment": {
+     "value": 0.75,
+     "points": 11.2,
+     "kind": "entertainment",
+     "reason": "3.0 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.724,
+     "points": 3.6,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.156,
+     "points": 3.1
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "FC Twente": 11,
+    "Kairat Almaty": 24
+   },
+   "forms": {
+    "FC Twente": [
+     [
+      "D",
+      "2-2",
+      "Ajax"
+     ],
+     [
+      "W",
+      "2-1",
+      "Willem II"
+     ],
+     [
+      "L",
+      "1-2",
+      "SC Freiburg"
+     ],
+     [
+      "W",
+      "1-0",
+      "NEC"
+     ],
+     [
+      "L",
+      "2-3",
+      "Go Ahead Eagles"
+     ]
+    ],
+    "Kairat Almaty": [
+     [
+      "D",
+      "1-1",
+      "Riga FC"
+     ],
+     [
+      "L",
+      "1-5",
+      "Panathinaikos"
+     ],
+     [
+      "D",
+      "1-1",
+      "Atalanta"
+     ],
+     [
+      "W",
+      "1-0",
+      "Mjällby AIF"
+     ],
+     [
+      "L",
+      "0-3",
+      "Universitatea Craiova"
+     ]
+    ]
+   },
+   "espn": {
+    "league": "uefa.europa.conf",
+    "id": "401915624",
+    "us_tv": [
+     "Paramount+"
+    ]
    }
   },
   {
@@ -9143,145 +8989,6 @@
    }
   },
   {
-   "id": "fd-565891",
-   "competition": "Bundesliga",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-13T17:30:00+01:00",
-   "day": "2026-12-13",
-   "home": "Hoffenheim",
-   "away": "Bayern Munich",
-   "score": 46,
-   "base": 42.6,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "2.8 goals per game lately · Hoffenheim usually finish 10th: under par",
-   "story_sides": {
-    "home": [
-     "2.8 goals per game lately",
-     "Usually finish 10th: under par"
-    ],
-    "away": [
-     "2.8 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.4,
-     "points": 10.0
-    },
-    "stakes": {
-     "value": 0.353,
-     "points": 7.1,
-     "kind": "stakes_title"
-    },
-    "entertainment": {
-     "value": 0.7,
-     "points": 10.5,
-     "kind": "entertainment",
-     "reason": "2.8 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.488,
-     "points": 2.4
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.346,
-     "points": 6.9
-    },
-    "par": {
-     "value": 0.567,
-     "points": 5.7,
-     "kind": "par_under",
-     "reason": "Hoffenheim usually finish 10th: under par"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Hoffenheim": 15,
-    "Bayern Munich": 2
-   },
-   "forms": {
-    "Hoffenheim": [
-     [
-      "W",
-      "2-1",
-      "Schalke 04"
-     ],
-     [
-      "L",
-      "0-1",
-      "Eintracht Frankfurt"
-     ],
-     [
-      "W",
-      "3-1",
-      "SK Sturm Graz"
-     ],
-     [
-      "L",
-      "0-4",
-      "FC Augsburg"
-     ],
-     [
-      "D",
-      "1-1",
-      "SC Freiburg"
-     ]
-    ],
-    "Bayern Munich": [
-     [
-      "D",
-      "1-1",
-      "1. FC Köln"
-     ],
-     [
-      "L",
-      "1-2",
-      "Lille"
-     ],
-     [
-      "D",
-      "0-0",
-      "Hamburger SV"
-     ],
-     [
-      "W",
-      "1-0",
-      "SC Paderborn"
-     ],
-     [
-      "L",
-      "3-5",
-      "Slavia Praha"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401884707",
-    "league": "ger.1",
-    "teams": [
-     "7911",
-     "132"
-    ],
-    "us_tv": [
-     "Fandango"
-    ]
-   }
-  },
-  {
    "id": "fd-558801",
    "competition": "Eredivisie",
    "stage": "REGULAR_SEASON",
@@ -9573,7 +9280,7 @@
    "home": "Levski Sofia",
    "away": "Lillestrom",
    "score": 45,
-   "base": 36.6,
+   "base": 36.8,
    "competition_bonus": 5,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -9613,8 +9320,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.629,
-     "points": 3.1
+     "value": 0.663,
+     "points": 3.3
     },
     "revenge": {
      "value": 0.0,
@@ -9631,7 +9338,7 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Levski Sofia": 16,
+    "Levski Sofia": 18,
     "Lillestrom": 33
    },
    "forms": {
@@ -10689,6 +10396,143 @@
    }
   },
   {
+   "id": "espn-401915617",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-17T21:00:00+01:00",
+   "day": "2026-12-17",
+   "home": "Pafos",
+   "away": "Heart of Midlothian",
+   "score": 44,
+   "base": 35.6,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "4.5 goals per game lately · Wins in last 5: 1 v 4 · Evenly matched",
+   "story_sides": {
+    "home": [
+     "3.6 goals per game lately"
+    ],
+    "away": [
+     "5.4 goals per game lately"
+    ],
+    "both": [
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.533,
+     "points": 13.3,
+     "kind": "form",
+     "reason": "Wins in last 5: 1 v 4"
+    },
+    "stakes": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "entertainment": {
+     "value": 1.0,
+     "points": 15.0,
+     "kind": "entertainment",
+     "reason": "4.5 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.77,
+     "points": 3.8,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.177,
+     "points": 3.5
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Pafos": 35,
+    "Heart of Midlothian": 34
+   },
+   "forms": {
+    "Pafos": [
+     [
+      "W",
+      "4-2",
+      "Dinamo City"
+     ],
+     [
+      "L",
+      "1-3",
+      "Atalanta"
+     ],
+     [
+      "D",
+      "1-1",
+      "Riga FC"
+     ],
+     [
+      "L",
+      "1-3",
+      "FC Twente"
+     ],
+     [
+      "L",
+      "0-2",
+      "FC Midtjylland"
+     ]
+    ],
+    "Heart of Midlothian": [
+     [
+      "W",
+      "8-0",
+      "Dundee"
+     ],
+     [
+      "L",
+      "2-3",
+      "Monaco"
+     ],
+     [
+      "W",
+      "3-1",
+      "Celtic"
+     ],
+     [
+      "W",
+      "4-1",
+      "Aberdeen"
+     ],
+     [
+      "W",
+      "5-0",
+      "St Mirren"
+     ]
+    ]
+   },
+   "espn": {
+    "league": "uefa.europa.conf",
+    "id": "401915617",
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
    "id": "fd-560682",
    "competition": "Premier League",
    "stage": "REGULAR_SEASON",
@@ -10964,6 +10808,277 @@
     ],
     "us_tv": [
      "Peacock"
+    ]
+   }
+  },
+  {
+   "id": "fd-558496",
+   "competition": "Serie A",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-14T20:45:00+01:00",
+   "day": "2026-12-14",
+   "home": "Juventus",
+   "away": "Monza",
+   "score": 42,
+   "base": 38.9,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Wins in last 5: 4 v 2 · 3.5 goals per game lately",
+   "story_sides": {
+    "home": [
+     "4.4 goals per game lately"
+    ],
+    "away": [
+     "2.6 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.6,
+     "points": 15.0,
+     "kind": "form",
+     "reason": "Wins in last 5: 4 v 2"
+    },
+    "stakes": {
+     "value": 0.368,
+     "points": 7.4,
+     "kind": "stakes_europe"
+    },
+    "entertainment": {
+     "value": 0.875,
+     "points": 13.1,
+     "kind": "entertainment",
+     "reason": "3.5 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.619,
+     "points": 3.1
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.033,
+     "points": 0.3,
+     "kind": "par_under"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Juventus": 7,
+    "Monza": 14
+   },
+   "forms": {
+    "Juventus": [
+     [
+      "W",
+      "4-0",
+      "Venezia"
+     ],
+     [
+      "W",
+      "4-1",
+      "Omonia Nicosia"
+     ],
+     [
+      "L",
+      "0-3",
+      "Como"
+     ],
+     [
+      "W",
+      "4-0",
+      "Udinese"
+     ],
+     [
+      "W",
+      "5-1",
+      "Hapoel Be'er"
+     ]
+    ],
+    "Monza": [
+     [
+      "L",
+      "1-2",
+      "Bologna"
+     ],
+     [
+      "L",
+      "0-1",
+      "Atalanta"
+     ],
+     [
+      "W",
+      "3-0",
+      "Fiorentina"
+     ],
+     [
+      "L",
+      "0-4",
+      "Roma"
+     ],
+     [
+      "W",
+      "2-0",
+      "Como"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401874783",
+    "league": "ita.1",
+    "teams": [
+     "111",
+     "4007"
+    ],
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
+   "id": "espn-401915628",
+   "competition": "Conference League",
+   "stage": "league-phase",
+   "kickoff_paris": "2026-12-10T21:00:00+01:00",
+   "day": "2026-12-10",
+   "home": "Mjällby AIF",
+   "away": "Pafos",
+   "score": 41,
+   "base": 32.7,
+   "competition_bonus": 5,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "2.6 goals per game lately",
+   "story_sides": {
+    "home": [
+     "1.6 goals per game lately"
+    ],
+    "away": [
+     "3.6 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.3,
+     "points": 7.5
+    },
+    "stakes": {
+     "value": 0.5,
+     "points": 10.0,
+     "kind": "stakes_cutoff"
+    },
+    "entertainment": {
+     "value": 0.65,
+     "points": 9.8,
+     "kind": "entertainment",
+     "reason": "2.6 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.63,
+     "points": 3.2
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.112,
+     "points": 2.2
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Mjällby AIF": 15,
+    "Pafos": 35
+   },
+   "forms": {
+    "Mjällby AIF": [
+     [
+      "W",
+      "2-0",
+      "Borac Banja Luka"
+     ],
+     [
+      "D",
+      "0-0",
+      "IF Brommapojkarna"
+     ],
+     [
+      "D",
+      "1-1",
+      "Malmö FF"
+     ],
+     [
+      "L",
+      "0-1",
+      "Kairat Almaty"
+     ],
+     [
+      "L",
+      "1-2",
+      "Halmstads BK"
+     ]
+    ],
+    "Pafos": [
+     [
+      "W",
+      "4-2",
+      "Dinamo City"
+     ],
+     [
+      "L",
+      "1-3",
+      "Atalanta"
+     ],
+     [
+      "D",
+      "1-1",
+      "Riga FC"
+     ],
+     [
+      "L",
+      "1-3",
+      "FC Twente"
+     ],
+     [
+      "L",
+      "0-2",
+      "FC Midtjylland"
+     ]
+    ]
+   },
+   "espn": {
+    "league": "uefa.europa.conf",
+    "id": "401915628",
+    "us_tv": [
+     "Paramount+"
     ]
    }
   },
@@ -11527,6 +11642,149 @@
    }
   },
   {
+   "id": "fd-564781",
+   "competition": "La Liga",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-13T16:15:00+01:00",
+   "day": "2026-12-13",
+   "home": "Deportivo La Coruña",
+   "away": "Athletic Club",
+   "score": 40,
+   "base": 36.8,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Wins in last 5: 2 v 2 · 3.3 goals per game lately · Evenly matched",
+   "story_sides": {
+    "home": [
+     "3.2 goals per game lately"
+    ],
+    "away": [
+     "3.4 goals per game lately"
+    ],
+    "both": [
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.5,
+     "points": 12.5,
+     "kind": "form",
+     "reason": "Wins in last 5: 2 v 2"
+    },
+    "stakes": {
+     "value": 0.4,
+     "points": 8.0,
+     "kind": "stakes_europe"
+    },
+    "entertainment": {
+     "value": 0.825,
+     "points": 12.4,
+     "kind": "entertainment",
+     "reason": "3.3 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.784,
+     "points": 3.9,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Deportivo La Coruña": 12,
+    "Athletic Club": 6
+   },
+   "forms": {
+    "Deportivo La Coruña": [
+     [
+      "W",
+      "2-1",
+      "Osasuna"
+     ],
+     [
+      "D",
+      "0-0",
+      "Espanyol"
+     ],
+     [
+      "L",
+      "1-3",
+      "Alavés"
+     ],
+     [
+      "L",
+      "1-5",
+      "Barcelona"
+     ],
+     [
+      "W",
+      "2-1",
+      "Racing Santander"
+     ]
+    ],
+    "Athletic Club": [
+     [
+      "D",
+      "1-1",
+      "Osasuna"
+     ],
+     [
+      "L",
+      "0-1",
+      "Espanyol"
+     ],
+     [
+      "W",
+      "4-3",
+      "Málaga"
+     ],
+     [
+      "D",
+      "1-1",
+      "Real Madrid"
+     ],
+     [
+      "W",
+      "5-0",
+      "Rayo Vallecano"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401882774",
+    "league": "esp.1",
+    "teams": [
+     "90",
+     "93"
+    ],
+    "us_tv": [
+     "ESPN Deportes",
+     "ESPN+"
+    ]
+   }
+  },
+  {
    "id": "fd-564780",
    "competition": "La Liga",
    "stage": "REGULAR_SEASON",
@@ -11664,145 +11922,6 @@
     "us_tv": [
      "ESPN Deportes",
      "ESPN+"
-    ]
-   }
-  },
-  {
-   "id": "fd-558496",
-   "competition": "Serie A",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-14T20:45:00+01:00",
-   "day": "2026-12-14",
-   "home": "Juventus",
-   "away": "Monza",
-   "score": 40,
-   "base": 36.8,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Wins in last 5: 3 v 2 · 3.3 goals per game lately",
-   "story_sides": {
-    "home": [
-     "4.0 goals per game lately"
-    ],
-    "away": [
-     "2.6 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.533,
-     "points": 13.3,
-     "kind": "form",
-     "reason": "Wins in last 5: 3 v 2"
-    },
-    "stakes": {
-     "value": 0.368,
-     "points": 7.4,
-     "kind": "stakes_europe"
-    },
-    "entertainment": {
-     "value": 0.825,
-     "points": 12.4,
-     "kind": "entertainment",
-     "reason": "3.3 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.672,
-     "points": 3.4
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.033,
-     "points": 0.3,
-     "kind": "par_under"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Juventus": 7,
-    "Monza": 14
-   },
-   "forms": {
-    "Juventus": [
-     [
-      "D",
-      "2-2",
-      "Fiorentina"
-     ],
-     [
-      "W",
-      "4-0",
-      "Venezia"
-     ],
-     [
-      "W",
-      "4-1",
-      "Omonia Nicosia"
-     ],
-     [
-      "L",
-      "0-3",
-      "Como"
-     ],
-     [
-      "W",
-      "4-0",
-      "Udinese"
-     ]
-    ],
-    "Monza": [
-     [
-      "L",
-      "1-2",
-      "Bologna"
-     ],
-     [
-      "L",
-      "0-1",
-      "Atalanta"
-     ],
-     [
-      "W",
-      "3-0",
-      "Fiorentina"
-     ],
-     [
-      "L",
-      "0-4",
-      "Roma"
-     ],
-     [
-      "W",
-      "2-0",
-      "Como"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401874783",
-    "league": "ita.1",
-    "teams": [
-     "111",
-     "4007"
-    ],
-    "us_tv": [
-     "Paramount+"
     ]
    }
   },
@@ -12226,149 +12345,6 @@
    }
   },
   {
-   "id": "fd-564781",
-   "competition": "La Liga",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-13T16:15:00+01:00",
-   "day": "2026-12-13",
-   "home": "Deportivo La Coruña",
-   "away": "Athletic Club",
-   "score": 39,
-   "base": 36.0,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Wins in last 5: 2 v 2 · 3.1 goals per game lately · Evenly matched",
-   "story_sides": {
-    "home": [
-     "3.2 goals per game lately"
-    ],
-    "away": [
-     "3.0 goals per game lately"
-    ],
-    "both": [
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.5,
-     "points": 12.5,
-     "kind": "form",
-     "reason": "Wins in last 5: 2 v 2"
-    },
-    "stakes": {
-     "value": 0.4,
-     "points": 8.0,
-     "kind": "stakes_europe"
-    },
-    "entertainment": {
-     "value": 0.775,
-     "points": 11.6,
-     "kind": "entertainment",
-     "reason": "3.1 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.784,
-     "points": 3.9,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Deportivo La Coruña": 12,
-    "Athletic Club": 6
-   },
-   "forms": {
-    "Deportivo La Coruña": [
-     [
-      "W",
-      "2-1",
-      "Osasuna"
-     ],
-     [
-      "D",
-      "0-0",
-      "Espanyol"
-     ],
-     [
-      "L",
-      "1-3",
-      "Alavés"
-     ],
-     [
-      "L",
-      "1-5",
-      "Barcelona"
-     ],
-     [
-      "W",
-      "2-1",
-      "Racing Santander"
-     ]
-    ],
-    "Athletic Club": [
-     [
-      "W",
-      "2-1",
-      "Real Sociedad"
-     ],
-     [
-      "D",
-      "1-1",
-      "Osasuna"
-     ],
-     [
-      "L",
-      "0-1",
-      "Espanyol"
-     ],
-     [
-      "W",
-      "4-3",
-      "Málaga"
-     ],
-     [
-      "D",
-      "1-1",
-      "Real Madrid"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401882774",
-    "league": "esp.1",
-    "teams": [
-     "90",
-     "93"
-    ],
-    "us_tv": [
-     "ESPN Deportes",
-     "ESPN+"
-    ]
-   }
-  },
-  {
    "id": "fd-565884",
    "competition": "Bundesliga",
    "stage": "REGULAR_SEASON",
@@ -12653,21 +12629,21 @@
    "day": "2026-12-14",
    "home": "Espanyol",
    "away": "Celta Vigo",
-   "score": 37,
-   "base": 34.1,
+   "score": 38,
+   "base": 34.8,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "2.0 goals per game lately · Celta Vigo usually finish 10th: under par · Evenly matched",
+   "story": "2.2 goals per game lately · Celta Vigo usually finish 10th: under par · Evenly matched",
    "story_sides": {
     "home": [
      "1.2 goals per game lately"
     ],
     "away": [
-     "2.8 goals per game lately",
+     "3.2 goals per game lately",
      "Usually finish 10th: under par"
     ],
     "both": [
@@ -12685,10 +12661,10 @@
      "kind": "stakes_relegation"
     },
     "entertainment": {
-     "value": 0.5,
-     "points": 7.5,
+     "value": 0.55,
+     "points": 8.2,
      "kind": "entertainment",
-     "reason": "2.0 goals per game lately"
+     "reason": "2.2 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
@@ -12750,11 +12726,6 @@
     ],
     "Celta Vigo": [
      [
-      "D",
-      "0-0",
-      "Levante"
-     ],
-     [
       "L",
       "1-2",
       "Real Madrid"
@@ -12773,6 +12744,11 @@
       "L",
       "1-4",
       "Barcelona"
+     ],
+     [
+      "D",
+      "1-1",
+      "Marseille"
      ]
     ]
    },
@@ -13065,6 +13041,146 @@
     ],
     "us_tv": [
      "beIn Sports"
+    ]
+   }
+  },
+  {
+   "id": "fd-564786",
+   "competition": "La Liga",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-13T18:30:00+01:00",
+   "day": "2026-12-13",
+   "home": "Real Sociedad",
+   "away": "Getafe",
+   "score": 36,
+   "base": 32.7,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "3.4 goals per game lately · Getafe usually finish 12th: under par",
+   "story_sides": {
+    "home": [
+     "4.4 goals per game lately"
+    ],
+    "away": [
+     "2.4 goals per game lately",
+     "Usually finish 12th: under par"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.133,
+     "points": 3.3
+    },
+    "stakes": {
+     "value": 0.4,
+     "points": 8.0,
+     "kind": "stakes_europe"
+    },
+    "entertainment": {
+     "value": 0.85,
+     "points": 12.8,
+     "kind": "entertainment",
+     "reason": "3.4 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.578,
+     "points": 2.9
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.072,
+     "points": 1.4
+    },
+    "par": {
+     "value": 0.433,
+     "points": 4.3,
+     "kind": "par_under",
+     "reason": "Getafe usually finish 12th: under par"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Real Sociedad": 7,
+    "Getafe": 17
+   },
+   "forms": {
+    "Real Sociedad": [
+     [
+      "L",
+      "2-3",
+      "Racing Santander"
+     ],
+     [
+      "L",
+      "1-2",
+      "Crystal Palace"
+     ],
+     [
+      "L",
+      "2-4",
+      "Sevilla"
+     ],
+     [
+      "L",
+      "0-4",
+      "Real Madrid"
+     ],
+     [
+      "L",
+      "1-3",
+      "Villarreal"
+     ]
+    ],
+    "Getafe": [
+     [
+      "L",
+      "0-3",
+      "Atlético Madrid"
+     ],
+     [
+      "L",
+      "0-1",
+      "Iberia 1999"
+     ],
+     [
+      "D",
+      "0-0",
+      "Espanyol"
+     ],
+     [
+      "L",
+      "0-3",
+      "Valencia"
+     ],
+     [
+      "W",
+      "4-1",
+      "Inter D'Escaldes"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401882768",
+    "league": "esp.1",
+    "teams": [
+     "89",
+     "2922"
+    ],
+    "us_tv": [
+     "ESPN Deportes",
+     "ESPN+"
     ]
    }
   },
@@ -13629,146 +13745,6 @@
    }
   },
   {
-   "id": "fd-564786",
-   "competition": "La Liga",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-13T18:30:00+01:00",
-   "day": "2026-12-13",
-   "home": "Real Sociedad",
-   "away": "Getafe",
-   "score": 32,
-   "base": 29.4,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "3.1 goals per game lately · Getafe usually finish 12th: under par",
-   "story_sides": {
-    "home": [
-     "4.4 goals per game lately"
-    ],
-    "away": [
-     "1.8 goals per game lately",
-     "Usually finish 12th: under par"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.033,
-     "points": 0.8
-    },
-    "stakes": {
-     "value": 0.4,
-     "points": 8.0,
-     "kind": "stakes_europe"
-    },
-    "entertainment": {
-     "value": 0.775,
-     "points": 11.6,
-     "kind": "entertainment",
-     "reason": "3.1 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.658,
-     "points": 3.3
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.072,
-     "points": 1.4
-    },
-    "par": {
-     "value": 0.433,
-     "points": 4.3,
-     "kind": "par_under",
-     "reason": "Getafe usually finish 12th: under par"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Real Sociedad": 7,
-    "Getafe": 17
-   },
-   "forms": {
-    "Real Sociedad": [
-     [
-      "L",
-      "2-3",
-      "Racing Santander"
-     ],
-     [
-      "L",
-      "1-2",
-      "Crystal Palace"
-     ],
-     [
-      "L",
-      "2-4",
-      "Sevilla"
-     ],
-     [
-      "L",
-      "0-4",
-      "Real Madrid"
-     ],
-     [
-      "L",
-      "1-3",
-      "Villarreal"
-     ]
-    ],
-    "Getafe": [
-     [
-      "L",
-      "0-2",
-      "Villarreal"
-     ],
-     [
-      "L",
-      "0-3",
-      "Atlético Madrid"
-     ],
-     [
-      "L",
-      "0-1",
-      "Iberia 1999"
-     ],
-     [
-      "D",
-      "0-0",
-      "Espanyol"
-     ],
-     [
-      "L",
-      "0-3",
-      "Valencia"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401882768",
-    "league": "esp.1",
-    "teams": [
-     "89",
-     "2922"
-    ],
-    "us_tv": [
-     "ESPN Deportes",
-     "ESPN+"
-    ]
-   }
-  },
-  {
    "id": "fd-565888",
    "competition": "Bundesliga",
    "stage": "REGULAR_SEASON",
@@ -14049,184 +14025,176 @@
  ],
  "warnings": [],
  "crests": {
-  "Mjällby AIF": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
-  "Fulham": "https://crests.football-data.org/63.png",
-  "Benfica": "https://crests.football-data.org/1903.png",
-  "Real Betis": "https://crests.football-data.org/90.png",
-  "Nice": "https://crests.football-data.org/522.png",
-  "Newcastle United": "https://crests.football-data.org/67.png",
-  "FC Augsburg": "https://crests.football-data.org/16.png",
-  "RB Salzburg": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
-  "Estoril Praia": "https://crests.football-data.org/582.png",
-  "Sporting CP": "https://crests.football-data.org/498.png",
-  "Olympiacos": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
-  "Manchester United": "https://crests.football-data.org/66.png",
-  "Bologna": "https://crests.football-data.org/103.png",
-  "PSV": "https://crests.football-data.org/674.png",
-  "Torreense": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
-  "Udinese": "https://crests.football-data.org/115.png",
-  "Deportivo La Coruña": "https://crests.football-data.org/560.png",
-  "Toulouse": "https://crests.football-data.org/511.png",
-  "Egnatia": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
-  "Atlético Madrid": "https://crests.football-data.org/78.png",
-  "PEC Zwolle": "https://crests.football-data.org/684.png",
-  "FC Twente": "https://crests.football-data.org/666.png",
-  "Go Ahead Eagles": "https://crests.football-data.org/718.png",
-  "FC Thun": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
-  "Real Madrid": "https://crests.football-data.org/86.png",
-  "Marítimo": "https://crests.football-data.org/5575.png",
-  "Lille": "https://crests.football-data.org/521.png",
-  "Monaco": "https://crests.football-data.org/548.png",
-  "SC Freiburg": "https://crests.football-data.org/17.png",
-  "Lech Poznan": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
-  "Le Mans": "https://crests.football-data.org/535.png",
-  "Roma": "https://crests.football-data.org/100.png",
-  "Riga FC": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
-  "Jagiellonia Bialystok": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
-  "Parma": "https://crests.football-data.org/112.png",
-  "Chelsea": "https://crests.football-data.org/61.png",
-  "Hull City": "https://crests.football-data.org/322.png",
-  "Brest": "https://crests.football-data.org/512.png",
-  "Barcelona": "https://crests.football-data.org/81.png",
-  "Amadora": "https://crests.football-data.org/9136.png",
-  "Cagliari": "https://crests.football-data.org/104.png",
-  "SC Paderborn": "https://crests.football-data.org/29.png",
-  "SC Cambuur": "https://crests.football-data.org/1909.png",
-  "Angers": "https://crests.football-data.org/532.png",
-  "Ferencvaros": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
-  "FC Midtjylland": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
-  "SC Heerenveen": "https://crests.football-data.org/673.png",
-  "NEC": "https://crests.football-data.org/1915.png",
-  "Elche": "https://crests.football-data.org/285.png",
-  "Porto": "https://crests.football-data.org/503.png",
-  "Rayo Vallecano": "https://crests.football-data.org/87.png",
-  "Everton": "https://crests.football-data.org/62.png",
-  "Ajax": "https://crests.football-data.org/678.png",
-  "Marseille": "https://crests.football-data.org/516.png",
-  "Nacional": "https://crests.football-data.org/5529.png",
-  "Trabzonspor": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-  "Borussia Mönchengladbach": "https://crests.football-data.org/18.png",
-  "Lecce": "https://crests.football-data.org/5890.png",
-  "Braga": "https://crests.football-data.org/5613.png",
-  "Casa Pia": "https://crests.football-data.org/6618.png",
-  "Levski Sofia": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
-  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
-  "Nottingham Forest": "https://crests.football-data.org/351.png",
-  "Athletic Club": "https://crests.football-data.org/77.png",
-  "Telstar": "https://crests.football-data.org/1912.png",
-  "Hoffenheim": "https://crests.football-data.org/2.png",
-  "Omonia Nicosia": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
-  "Manchester City": "https://crests.football-data.org/65.png",
-  "Pafos": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
-  "Union St.-Gilloise": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
-  "Elversberg": "https://crests.football-data.org/719.png",
-  "Como": "https://crests.football-data.org/7397.png",
-  "Gil Vicente": "https://crests.football-data.org/5533.png",
-  "Alavés": "https://crests.football-data.org/263.png",
-  "Torino": "https://crests.football-data.org/586.png",
-  "Besiktas": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-  "Sunderland": "https://crests.football-data.org/71.png",
-  "Arouca": "https://crests.football-data.org/712.png",
-  "Hajduk Split": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png",
-  "1. FC Köln": "https://crests.football-data.org/1.png",
-  "Liverpool": "https://crests.football-data.org/64.png",
-  "Rio Ave": "https://crests.football-data.org/496.png",
-  "Vitória SC": "https://crests.football-data.org/5543.png",
-  "Troyes": "https://crests.football-data.org/531.png",
-  "Osasuna": "https://crests.football-data.org/79.png",
-  "Lazio": "https://crests.football-data.org/110.png",
-  "Excelsior": "https://crests.football-data.org/670.png",
-  "Borac Banja Luka": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
-  "Lillestrom": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
-  "Heart of Midlothian": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-  "RB Leipzig": "https://crests.football-data.org/721.png",
-  "Brentford": "https://crests.football-data.org/402.png",
-  "Genoa": "https://crests.football-data.org/107.png",
-  "Racing Santander": "https://crests.football-data.org/5335.png",
-  "Lens": "https://crests.football-data.org/546.png",
-  "AC Milan": "https://crests.football-data.org/98.png",
-  "Moreirense": "https://crests.football-data.org/583.png",
-  "FC Groningen": "https://crests.football-data.org/677.png",
-  "FC Nordsjælland": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
-  "ADO Den Haag": "https://crests.football-data.org/680.png",
-  "Arsenal": "https://crests.football-data.org/57.png",
-  "Bayer Leverkusen": "https://crests.football-data.org/3.png",
-  "FC Lugano": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
-  "Union Berlin": "https://crests.football-data.org/28.png",
-  "AGF": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
-  "Le Havre": "https://crests.football-data.org/533.png",
-  "Crystal Palace": "https://crests.football-data.org/354.png",
-  "Fortuna Sittard": "https://crests.football-data.org/1920.png",
-  "Paris Saint-Germain": "https://crests.football-data.org/524.png",
-  "Sint-Truidense": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
-  "Borussia Dortmund": "https://crests.football-data.org/4.png",
-  "Coventry City": "https://crests.football-data.org/1076.png",
-  "Schalke 04": "https://crests.football-data.org/6.png",
-  "Paris FC": "https://crests.football-data.org/1045.png",
-  "Valencia": "https://crests.football-data.org/95.png",
-  "Lyon": "https://crests.football-data.org/523.png",
-  "Werder Bremen": "https://crests.football-data.org/12.png",
-  "AZ": "https://crests.football-data.org/682.png",
-  "Famalicão": "https://crests.football-data.org/5531.png",
-  "Sparta Prague": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
-  "Espanyol": "https://crests.football-data.org/80.png",
-  "Iberia 1999": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
-  "Eintracht Frankfurt": "https://crests.football-data.org/19.png",
-  "Viktoria Plzen": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
-  "Napoli": "https://crests.football-data.org/113.png",
-  "KAA Gent": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
-  "Monza": "https://crests.football-data.org/5911.png",
-  "Málaga": "https://crests.football-data.org/84.png",
-  "Red Star Belgrade": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
-  "Sevilla": "https://crests.football-data.org/559.png",
-  "Strasbourg": "https://crests.football-data.org/576.png",
-  "Venezia": "https://crests.football-data.org/454.png",
-  "Real Sociedad": "https://crests.football-data.org/92.png",
-  "Alverca": "https://crests.football-data.org/7822.png",
-  "Inter": "https://crests.football-data.org/108.png",
-  "Bayern Munich": "https://crests.football-data.org/5.png",
-  "Hamburger SV": "https://crests.football-data.org/7.png",
-  "Villarreal": "https://crests.football-data.org/94.png",
-  "NK Celje": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
-  "F.C. København": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
-  "Juventus": "https://crests.football-data.org/109.png",
-  "SK Sturm Graz": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
-  "CSKA Sofia": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
-  "Getafe": "https://crests.football-data.org/82.png",
-  "Celta Vigo": "https://crests.football-data.org/558.png",
-  "Celtic": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-  "Auxerre": "https://crests.football-data.org/519.png",
-  "Mainz": "https://crests.football-data.org/15.png",
-  "Atalanta": "https://crests.football-data.org/102.png",
-  "Ipswich Town": "https://crests.football-data.org/349.png",
-  "Feyenoord": "https://crests.football-data.org/675.png",
-  "Acad. Viseu": "https://crests.football-data.org/5527.png",
-  "Anderlecht": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
-  "Dinamo Zagreb": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
-  "Jablonec": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
-  "Hapoel Be'er": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
-  "Utrecht": "https://crests.football-data.org/676.png",
-  "Willem II": "https://crests.football-data.org/672.png",
-  "Sassuolo": "https://crests.football-data.org/471.png",
-  "Leeds United": "https://crests.football-data.org/341.png",
   "Lincoln Red Imps": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
-  "Kauno Zalgiris": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
-  "Frosinone": "https://crests.football-data.org/470.png",
-  "VfB Stuttgart": "https://crests.football-data.org/10.png",
+  "Lyon": "https://crests.football-data.org/523.png",
   "Aston Villa": "https://crests.football-data.org/58.png",
-  "Santa Clara": "https://crests.football-data.org/5530.png",
-  "Panathinaikos": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
-  "Inter D'Escaldes": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
-  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
-  "SK Brann": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
-  "KuPS Kuopio": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
-  "Lorient": "https://crests.football-data.org/525.png",
-  "OFI Crete": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
-  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
-  "Fiorentina": "https://crests.football-data.org/99.png",
-  "Ararat-Armenia": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
+  "FC Lugano": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
+  "Torino": "https://crests.football-data.org/586.png",
+  "Genoa": "https://crests.football-data.org/107.png",
+  "Levski Sofia": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
   "Levante": "https://crests.football-data.org/88.png",
-  "Rennes": "https://crests.football-data.org/529.png"
+  "Napoli": "https://crests.football-data.org/113.png",
+  "Fiorentina": "https://crests.football-data.org/99.png",
+  "SC Heerenveen": "https://crests.football-data.org/673.png",
+  "VfB Stuttgart": "https://crests.football-data.org/10.png",
+  "Pafos": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
+  "Amadora": "https://crests.football-data.org/9136.png",
+  "Vitória SC": "https://crests.football-data.org/5543.png",
+  "AC Milan": "https://crests.football-data.org/98.png",
+  "Nottingham Forest": "https://crests.football-data.org/351.png",
+  "Málaga": "https://crests.football-data.org/84.png",
+  "Elversberg": "https://crests.football-data.org/719.png",
+  "Braga": "https://crests.football-data.org/5613.png",
+  "Troyes": "https://crests.football-data.org/531.png",
+  "Bayer Leverkusen": "https://crests.football-data.org/3.png",
+  "Racing Santander": "https://crests.football-data.org/5335.png",
+  "Toulouse": "https://crests.football-data.org/511.png",
+  "Mainz": "https://crests.football-data.org/15.png",
+  "Everton": "https://crests.football-data.org/62.png",
+  "Rio Ave": "https://crests.football-data.org/496.png",
+  "FC Thun": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
+  "AZ": "https://crests.football-data.org/682.png",
+  "Venezia": "https://crests.football-data.org/454.png",
+  "F.C. København": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
+  "Parma": "https://crests.football-data.org/112.png",
+  "Viktoria Plzen": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
+  "Union St.-Gilloise": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+  "Rennes": "https://crests.football-data.org/529.png",
+  "Rayo Vallecano": "https://crests.football-data.org/87.png",
+  "Red Star Belgrade": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
+  "Villarreal": "https://crests.football-data.org/94.png",
+  "Hull City": "https://crests.football-data.org/322.png",
+  "Espanyol": "https://crests.football-data.org/80.png",
+  "Ipswich Town": "https://crests.football-data.org/349.png",
+  "1. FC Köln": "https://crests.football-data.org/1.png",
+  "Chelsea": "https://crests.football-data.org/61.png",
+  "KAA Gent": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+  "Fortuna Sittard": "https://crests.football-data.org/1920.png",
+  "Deportivo La Coruña": "https://crests.football-data.org/560.png",
+  "Leeds United": "https://crests.football-data.org/341.png",
+  "Hamburger SV": "https://crests.football-data.org/7.png",
+  "Werder Bremen": "https://crests.football-data.org/12.png",
+  "Gil Vicente": "https://crests.football-data.org/5533.png",
+  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
+  "Willem II": "https://crests.football-data.org/672.png",
+  "Torreense": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
+  "Paris FC": "https://crests.football-data.org/1045.png",
+  "Mjällby AIF": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
+  "Arouca": "https://crests.football-data.org/712.png",
+  "Sint-Truidense": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
+  "FC Twente": "https://crests.football-data.org/666.png",
+  "Cagliari": "https://crests.football-data.org/104.png",
+  "Kairat Almaty": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
+  "Athletic Club": "https://crests.football-data.org/77.png",
+  "Kauno Zalgiris": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
+  "Brest": "https://crests.football-data.org/512.png",
+  "Heart of Midlothian": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+  "Borac Banja Luka": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
+  "Inter": "https://crests.football-data.org/108.png",
+  "Moreirense": "https://crests.football-data.org/583.png",
+  "Porto": "https://crests.football-data.org/503.png",
+  "Juventus": "https://crests.football-data.org/109.png",
+  "Auxerre": "https://crests.football-data.org/519.png",
+  "RB Salzburg": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
+  "PEC Zwolle": "https://crests.football-data.org/684.png",
+  "Riga FC": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
+  "Paris Saint-Germain": "https://crests.football-data.org/524.png",
+  "Real Madrid": "https://crests.football-data.org/86.png",
+  "Bayern Munich": "https://crests.football-data.org/5.png",
+  "Bologna": "https://crests.football-data.org/103.png",
+  "Real Betis": "https://crests.football-data.org/90.png",
+  "Hoffenheim": "https://crests.football-data.org/2.png",
+  "FC Nordsjælland": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
+  "Manchester City": "https://crests.football-data.org/65.png",
+  "Inter D'Escaldes": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
+  "Liverpool": "https://crests.football-data.org/64.png",
+  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
+  "Egnatia": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
+  "Go Ahead Eagles": "https://crests.football-data.org/718.png",
+  "Strasbourg": "https://crests.football-data.org/576.png",
+  "CSKA Sofia": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
+  "NEC": "https://crests.football-data.org/1915.png",
+  "Coventry City": "https://crests.football-data.org/1076.png",
+  "Lecce": "https://crests.football-data.org/5890.png",
+  "Borussia Mönchengladbach": "https://crests.football-data.org/18.png",
+  "Lens": "https://crests.football-data.org/546.png",
+  "FC Midtjylland": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
+  "Union Berlin": "https://crests.football-data.org/28.png",
+  "FC Augsburg": "https://crests.football-data.org/16.png",
+  "Lorient": "https://crests.football-data.org/525.png",
+  "Monaco": "https://crests.football-data.org/548.png",
+  "Sevilla": "https://crests.football-data.org/559.png",
+  "Santa Clara": "https://crests.football-data.org/5530.png",
+  "AGF": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
+  "Schalke 04": "https://crests.football-data.org/6.png",
+  "Roma": "https://crests.football-data.org/100.png",
+  "Sunderland": "https://crests.football-data.org/71.png",
+  "Sporting CP": "https://crests.football-data.org/498.png",
+  "Feyenoord": "https://crests.football-data.org/675.png",
+  "Udinese": "https://crests.football-data.org/115.png",
+  "Marseille": "https://crests.football-data.org/516.png",
+  "Casa Pia": "https://crests.football-data.org/6618.png",
+  "Valencia": "https://crests.football-data.org/95.png",
+  "Lille": "https://crests.football-data.org/521.png",
+  "Lillestrom": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
+  "Frosinone": "https://crests.football-data.org/470.png",
+  "Telstar": "https://crests.football-data.org/1912.png",
+  "Osasuna": "https://crests.football-data.org/79.png",
+  "Celta Vigo": "https://crests.football-data.org/558.png",
+  "Universitatea Craiova": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
+  "Angers": "https://crests.football-data.org/532.png",
+  "Hajduk Split": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png",
+  "Alverca": "https://crests.football-data.org/7822.png",
+  "Alavés": "https://crests.football-data.org/263.png",
+  "Panathinaikos": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
+  "Excelsior": "https://crests.football-data.org/670.png",
+  "Sassuolo": "https://crests.football-data.org/471.png",
+  "SC Freiburg": "https://crests.football-data.org/17.png",
+  "Brentford": "https://crests.football-data.org/402.png",
+  "RB Leipzig": "https://crests.football-data.org/721.png",
+  "Barcelona": "https://crests.football-data.org/81.png",
+  "Acad. Viseu": "https://crests.football-data.org/5527.png",
+  "PSV": "https://crests.football-data.org/674.png",
+  "Real Sociedad": "https://crests.football-data.org/92.png",
+  "Atlético Madrid": "https://crests.football-data.org/78.png",
+  "Nice": "https://crests.football-data.org/522.png",
+  "Borussia Dortmund": "https://crests.football-data.org/4.png",
+  "ADO Den Haag": "https://crests.football-data.org/680.png",
+  "Besiktas": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+  "Crystal Palace": "https://crests.football-data.org/354.png",
+  "Jablonec": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
+  "Elche": "https://crests.football-data.org/285.png",
+  "Ajax": "https://crests.football-data.org/678.png",
+  "Le Havre": "https://crests.football-data.org/533.png",
+  "SC Paderborn": "https://crests.football-data.org/29.png",
+  "Arsenal": "https://crests.football-data.org/57.png",
+  "Nacional": "https://crests.football-data.org/5529.png",
+  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
+  "Benfica": "https://crests.football-data.org/1903.png",
+  "Sparta Prague": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
+  "Le Mans": "https://crests.football-data.org/535.png",
+  "SK Brann": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
+  "Famalicão": "https://crests.football-data.org/5531.png",
+  "Monza": "https://crests.football-data.org/5911.png",
+  "Utrecht": "https://crests.football-data.org/676.png",
+  "SC Cambuur": "https://crests.football-data.org/1909.png",
+  "Iberia 1999": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
+  "Como": "https://crests.football-data.org/7397.png",
+  "Lech Poznan": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
+  "Lazio": "https://crests.football-data.org/110.png",
+  "Estoril Praia": "https://crests.football-data.org/582.png",
+  "Fulham": "https://crests.football-data.org/63.png",
+  "OFI Crete": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+  "Ferencvaros": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
+  "Getafe": "https://crests.football-data.org/82.png",
+  "Atalanta": "https://crests.football-data.org/102.png",
+  "Marítimo": "https://crests.football-data.org/5575.png",
+  "Newcastle United": "https://crests.football-data.org/67.png",
+  "Manchester United": "https://crests.football-data.org/66.png",
+  "KuPS Kuopio": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
+  "Trabzonspor": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+  "Eintracht Frankfurt": "https://crests.football-data.org/19.png",
+  "FC Groningen": "https://crests.football-data.org/677.png"
  },
  "styles": {
   "1. FC Köln": {
@@ -14355,10 +14323,6 @@
   },
   "Celta Vigo": {
    "style": "possession",
-   "confidence": "medium"
-  },
-  "Celtic": {
-   "style": "pragmatic",
    "confidence": "medium"
   },
   "Chelsea": {
@@ -14593,10 +14557,6 @@
    "style": "press",
    "confidence": "high"
   },
-  "Olympiacos": {
-   "style": "possession",
-   "confidence": "medium"
-  },
   "Osasuna": {
    "style": "low_block",
    "confidence": "medium"
@@ -14679,10 +14639,6 @@
   },
   "SC Paderborn": {
    "style": "possession",
-   "confidence": "medium"
-  },
-  "SK Sturm Graz": {
-   "style": "low_block",
    "confidence": "medium"
   },
   "Santa Clara": {
