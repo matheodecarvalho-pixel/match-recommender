@@ -2,7 +2,7 @@
 
 const SOURCES = ["matches_ranked.json", "../output/matches_ranked.json"];
 const SIGNAL_LABELS = {
-  form: "Form", stakes: "Stakes", entertainment: "Goals", rivalry: "Rivalry",
+  form: "Form", stakes: "On the line", entertainment: "Goals", rivalry: "Rivalry",
   closeness: "Closeness", records: "Records", revenge: "Revenge",
   big_match: "Big match", par: "Above / under par",
 };
@@ -36,7 +36,7 @@ const PRESETS = {
 // Six quick questions; each answer sets a few sliders (later answers win).
 const QUIZ = [
   { q: "Saturday night, one match on TV. You pick…", a: [
-    ["Two giants, whatever's at stake", { big_match: 2, rivalry: 1.5 }],
+    ["Two giants, whatever's on the line", { big_match: 2, rivalry: 1.5 }],
     ["A wild 4–3 between two mid-table sides", { entertainment: 2, closeness: 0.5 }],
     ["The bottom two fighting to stay up", { relegation: 2, closeness: 1.5 }],
     ["First v second, one point apart", { title: 2, closeness: 1.5 }],
