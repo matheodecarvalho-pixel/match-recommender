@@ -34,17 +34,27 @@ function dayLabel(day) {
 }
 
 // Same layout as the football cards: away on the left, home on the right, logo over the name, a line between.
-function side(name, logo, record) {
+// Last 5 results, oldest on the left: green win, grey tie, red loss (same dots as the football cards).
+const RESULT_WORD = { W: "Win", D: "Tie", L: "Loss" };
+function formBar(results) {
+  if (!results?.length) return null;
+  const label = "Form, oldest first: " + results.map(([r, s, opp]) => `${RESULT_WORD[r]} ${s} v ${opp}`).join(", ");
+  return el("span", { class: "form-bar", role: "img", "aria-label": label },
+    results.map(([r, s, opp]) => el("span", { class: "dot " + r, title: `${RESULT_WORD[r]} ${s} v ${opp}` })));
+}
+
+function side(name, logo, record, form) {
   return el("div", { class: "vs-side" },
     el("div", { class: "vs-team" },
       logo ? el("img", { class: "crest", src: logo, alt: "", width: "40", height: "40", loading: "lazy" }) : el("span", { class: "crest-gap" }),
       el("span", { class: "vs-name" + (favs.includes(name) ? " fav" : "") }, name)),
+    formBar(form),
     record ? el("ul", { class: "vs-facts" }, el("li", {}, record)) : null);
 }
 function versus(m) {
-  return el("div", { class: "versus" }, side(m.away, m.away_logo, m.away_record),
+  return el("div", { class: "versus" }, side(m.away, m.away_logo, m.away_record, m.away_form),
     el("div", { class: "vs-line" }, el("span", { class: "vs-mid", "aria-hidden": "true" }, "@")),
-    side(m.home, m.home_logo, m.home_record));
+    side(m.home, m.home_logo, m.home_record, m.home_form));
 }
 
 function breakdown(m) {

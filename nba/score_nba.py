@@ -302,6 +302,7 @@ def build(raw=None, cfg=None, now=None):
         m = score_game(g, raw.get("standings", {}), injuries, reg, rivalry, cfg, now, lists)
         if bucket is recent:
             m["final"] = {"home": g["home"].get("score"), "away": g["away"].get("score")}
+        m["home_form"], m["away_form"] = raw.get("form", {}).get(g["home"]["id"]), raw.get("form", {}).get(g["away"]["id"])
         bucket.append(m)
     upcoming.sort(key=lambda m: (not m["must_watch"], -m["score"], m["kickoff_paris"]))
     recent.sort(key=lambda m: -m["score"])
