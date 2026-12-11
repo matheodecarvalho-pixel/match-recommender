@@ -719,6 +719,7 @@ function showLanding(show) {
 function setupShell() {
   const enter = () => { save(LANDING_KEY, true); showLanding(false); };
   document.getElementById("enter").addEventListener("click", enter);
+  document.getElementById("go-football").addEventListener("click", e => { e.preventDefault(); enter(); });
   document.getElementById("enter-quiz").addEventListener("click", () => {
     enter();
     endQuiz();
