@@ -477,3 +477,4 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .facts a:hover, .facts a:focus-visible { border-color: var(--accent); }
 .facts li:has(a) { padding: 0; background: none; border: none; }
 @media (max-width: 520px) { .facts li:has(a) { display: block; } .facts a { grid-template-columns: auto 1fr; gap: 10px; text-align: left; align-items: baseline; } }
+.vs-side .form-bar { justify-content: center; margin: 2px 0 4px; }
