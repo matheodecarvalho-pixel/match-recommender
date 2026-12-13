@@ -129,3 +129,25 @@ def test_parse_standings_nested_with_ties_and_totals():
     r = fetch_nfl.parse_standings(payload)["2"]
     assert r["wins"] == 10 and r["ties"] == 1 and r["streak"] == "W4"
     assert abs(r["points_for"] - 30.0) < 1e-9 and abs(r["win_pct"] - 10.5 / 13) < 1e-9
+
+
+def test_recent_form_keeps_last_five_oldest_first_and_handles_ties(monkeypatch):
+    import fetch_nba
+    fin = lambda i, day, hs, as_: {"id": i, "kickoff_utc": f"2026-12-{day:02d}T18:00:00Z", "status": "STATUS_FINAL",
+                                   "home": {"id": "1", "abbr": "AAA", "score": hs}, "away": {"id": "2", "abbr": "BBB", "score": as_}}
+    games = [fin(str(d), d, 20 + d % 3, 20) for d in range(1, 8)] + [fin("x", 9, 17, 17),
+             {"id": "y", "kickoff_utc": "2026-12-10T18:00:00Z", "status": "STATUS_SCHEDULED", "home": {"id": "1", "score": None}, "away": {"id": "2", "score": None}}]
+    monkeypatch.setattr(fetch_nba, "parse_scoreboard", lambda payload: games)
+    class F:
+        def get(self, *a, **k): return {}
+    w = []
+    out = fetch_nba.recent_form(F(), "x", 30, "t", w)
+    assert len(out["1"]) == 5 and out["1"][-1] == ["D", "17-17", "BBB"] and out["2"][-1][0] == "D"
+    assert w == []
+
+
+def test_scored_games_carry_both_teams_form():
+    raw = {"games": [game()], "standings": STANDINGS, "injuries": {}, "form": {"12": [["W", "27-20", "LV"]], "2": [["L", "17-24", "MIA"]]}}
+    m = score_nfl.build(raw, CFG, NOW)["matches"][0]
+    assert m["home_form"] == [["W", "27-20", "LV"]] and m["away_form"][0][0] == "L"
+    assert score_nfl.build({"games": [game()], "standings": STANDINGS, "injuries": {}}, CFG, NOW)["matches"][0]["home_form"] is None

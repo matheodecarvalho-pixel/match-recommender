@@ -169,6 +169,33 @@ def prior_standings(f, today, warnings):
     return {k: {"wins": v["wins"], "losses": v["losses"], "win_pct": v.get("win_pct")} for k, v in table.items()}
 
 
+def recent_form(f, site, days_back, tag, warnings, last=5):
+    """-> {espn_team_id: [[W|D|L, "score-score", opponent abbr], ...]} oldest first, the team's last `last` finished games.
+    One scoreboard request for a date range (ESPN accepts dates=YYYYMMDD-YYYYMMDD). Unverified on the live feed until the
+    first Actions run: if nothing comes back, a warning is logged and the cards simply show no form dots."""
+    today = datetime.now(timezone.utc).date()
+    span = f"{(today - timedelta(days=days_back)).strftime('%Y%m%d')}-{today.strftime('%Y%m%d')}"
+    try:
+        games = parse_scoreboard(f.get(f"{site}/scoreboard", tag, dates=span, limit=1000))
+    except Exception as e:
+        warnings.append(f"form {span}: {e}")
+        return {}
+    rows = {}
+    for g in games:
+        if g.get("status") != "STATUS_FINAL" or not g.get("kickoff_utc"):
+            continue
+        h, a = g["home"], g["away"]
+        if h.get("score") is None or a.get("score") is None:
+            continue
+        for me, other in ((h, a), (a, h)):
+            r = "W" if me["score"] > other["score"] else "L" if me["score"] < other["score"] else "D"
+            rows.setdefault(me["id"], []).append((g["kickoff_utc"], [r, f"{me['score']:g}-{other['score']:g}", other.get("abbr") or other.get("name")]))
+    out = {tid: [x[1] for x in sorted(v, key=lambda x: x[0])][-last:] for tid, v in rows.items()}
+    if not out:
+        warnings.append(f"form {span}: no finished games parsed")
+    return out
+
+
 class Fetcher:
     def __init__(self, debug):
         self.s = requests.Session()
@@ -217,6 +244,7 @@ def main():
     except Exception as e:
         warnings.append(f"injuries: {e}")
     prior = prior_standings(f, today, warnings)
+    form = recent_form(f, SITE, 21, "form", warnings)
     seen, uniq = set(), []
     for g in games:
         if g["id"] not in seen:
@@ -228,7 +256,7 @@ def main():
         warnings.append("0 standings rows parsed")
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"fetched_at": datetime.now(timezone.utc).isoformat(), "games": uniq,
-                               "standings": standings, "prior_standings": prior, "injuries": injuries, "warnings": warnings},
+                               "standings": standings, "prior_standings": prior, "injuries": injuries, "form": form, "warnings": warnings},
                               ensure_ascii=False), encoding="utf-8")
     print(f"{len(uniq)} games, {len(standings)} standings rows, {len(prior)} prior-season rows, {len(injuries)} teams with injury lists")
     for w in warnings:

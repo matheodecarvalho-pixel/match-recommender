@@ -83,6 +83,7 @@ def main():
         injuries = base.parse_injuries(f.get(f"{SITE}/injuries", "injuries"))
     except Exception as e:
         warnings.append(f"injuries: {e}")
+    form = base.recent_form(f, SITE, 49, "form", warnings)
     seen, uniq = set(), []
     for g in games:
         if g["id"] not in seen:
@@ -94,7 +95,7 @@ def main():
         warnings.append("0 standings rows parsed")
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"fetched_at": datetime.now(timezone.utc).isoformat(), "games": uniq,
-                               "standings": standings, "injuries": injuries, "warnings": warnings},
+                               "standings": standings, "injuries": injuries, "form": form, "warnings": warnings},
                               ensure_ascii=False), encoding="utf-8")
     print(f"{len(uniq)} games, {len(standings)} standings rows, {len(injuries)} teams with injury lists")
     for w in warnings:

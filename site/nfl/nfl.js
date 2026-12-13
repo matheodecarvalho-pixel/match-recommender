@@ -30,21 +30,37 @@ function el(tag, attrs = {}, ...kids) {
 function dayLabel(day) {
   const today = ymd.format(new Date()), tomorrow = ymd.format(new Date(Date.now() + 864e5));
   const text = dayFmt.format(new Date(day + "T12:00:00Z"));
-  return day === today ? `Today · ${text}` : day === tomorrow ? `Tomorrow · ${text}` : text;
+  return day === today ? "Today" : day === tomorrow ? "Tomorrow" : text;
+}
+// Right of the day heading: the date when the heading says Today or Tomorrow, then how many games.
+function dayNote(day, n) {
+  const today = ymd.format(new Date()), tomorrow = ymd.format(new Date(Date.now() + 864e5));
+  const count = `${n} ${n === 1 ? "game" : "games"}`;
+  return day === today || day === tomorrow ? `${dayFmt.format(new Date(day + "T12:00:00Z"))}, ${count}` : count;
 }
 
 // Same layout as the football cards: away on the left, home on the right, logo over the name, a line between.
-function side(name, logo, record) {
+// Last 5 results, oldest on the left: green win, grey tie, red loss (same dots as the football cards).
+const RESULT_WORD = { W: "Win", D: "Tie", L: "Loss" };
+function formBar(results) {
+  if (!results?.length) return null;
+  const label = "Form, oldest first: " + results.map(([r, s, opp]) => `${RESULT_WORD[r]} ${s} v ${opp}`).join(", ");
+  return el("span", { class: "form-bar", role: "img", "aria-label": label },
+    results.map(([r, s, opp]) => el("span", { class: "dot " + r, title: `${RESULT_WORD[r]} ${s} v ${opp}` })));
+}
+
+function side(name, logo, record, form) {
   return el("div", { class: "vs-side" },
     el("div", { class: "vs-team" },
       logo ? el("img", { class: "crest", src: logo, alt: "", width: "40", height: "40", loading: "lazy" }) : el("span", { class: "crest-gap" }),
       el("span", { class: "vs-name" + (favs.includes(name) ? " fav" : "") }, name)),
+    formBar(form),
     record ? el("ul", { class: "vs-facts" }, el("li", {}, record)) : null);
 }
 function versus(m) {
-  return el("div", { class: "versus" }, side(m.away, m.away_logo, m.away_record),
+  return el("div", { class: "versus" }, side(m.away, m.away_logo, m.away_record, m.away_form),
     el("div", { class: "vs-line" }, el("span", { class: "vs-mid", "aria-hidden": "true" }, "@")),
-    side(m.home, m.home_logo, m.home_record));
+    side(m.home, m.home_logo, m.home_record, m.home_form));
 }
 
 function breakdown(m) {
@@ -71,12 +87,12 @@ function card(m) {
   const cls = "card" + (m.must_watch ? " must" : m.recommended ? " rec" : "") + (isFav(m) ? " fav" : "");
   const bd = breakdown(m);
   const btn = el("button", { type: "button", "aria-expanded": "false" },
-    el("div", { class: "meta" }, timeFmt.format(new Date(m.kickoff_paris)),
+    el("div", { class: "meta" }, el("span", { class: "ko" }, timeFmt.format(new Date(m.kickoff_paris))),
       m.week ? el("span", {}, `Week ${m.week}`) : null,
       m.competition !== "NFL" ? el("span", {}, m.competition) : null,
       m.must_watch ? el("span", { class: "badge" }, "Must watch") : m.recommended ? el("span", { class: "badge rec" }, "Recommended") : null,
       m.broadcasts && m.broadcasts.length ? el("span", {}, m.broadcasts.join(", ")) : null),
-    el("div", { class: "score", "aria-label": `Score ${shown(m)} out of 100` }, String(shown(m))),
+    el("div", { class: "score", style: `--s:${shown(m)}`, "aria-label": `Score ${shown(m)} out of 100` }, String(shown(m))),
     versus(m),
     m.story ? el("div", { class: "story both" }, m.story) : null);
   btn.addEventListener("click", () => { bd.hidden = !bd.hidden; btn.setAttribute("aria-expanded", String(!bd.hidden)); });
@@ -93,7 +109,7 @@ function render() {
     const ms = list.filter(m => m.day === d);
     ms.sort(sortBy === "time" ? (a, b) => a.kickoff_paris.localeCompare(b.kickoff_paris)
       : (a, b) => (b.must_watch - a.must_watch) || (shown(b) - shown(a)) || a.kickoff_paris.localeCompare(b.kickoff_paris));
-    root.append(el("div", { class: "day" }, el("h2", {}, dayLabel(d)), ms.map(card)));
+    root.append(el("div", { class: "day" }, el("h2", {}, dayLabel(d), el("span", { class: "count" }, dayNote(d, ms.length))), ms.map(card)));
   }
 }
 

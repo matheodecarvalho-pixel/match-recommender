@@ -138,10 +138,6 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--night); }
 
-.day h2 {
-  font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em;
-  color: var(--muted); margin: 24px 0 8px;
-}
 .empty { color: var(--muted); padding: 32px 0; text-align: center; }
 
 .card {
@@ -189,20 +185,6 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 .form-bar .L { background: #E5534B; }
 .versus.compact .vs-name { font-size: 0.85rem; }
 .centred { text-align: center; }
-.score {
-  grid-row: 1; grid-column: 2;
-  align-self: start;
-  min-width: 48px; height: 48px; border-radius: 12px;
-  display: grid; place-items: center;
-  font-weight: 750; font-size: 1.25rem; font-variant-numeric: tabular-nums;
-  background: var(--raised); color: var(--ink);
-}
-.must .score { background: var(--must-soft); color: var(--must); }
-.badge {
-  font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
-  padding: 2px 7px; border-radius: 6px;
-  background: var(--must); color: var(--night);
-}
 
 .breakdown { padding: 0 14px 12px; border-top: 1px dashed var(--line); }
 /* One row per signal: label with its reason under it, then a bar that carries the points. */
@@ -273,8 +255,6 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 
 /* Recommended tier */
 .badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
-.card.rec .score { background: #3a2c12; color: var(--rec); }
-.must .score { background: var(--must); color: var(--night); }
 .mult { color: var(--accent); font-weight: 600; }
 
 /* My Feed */
@@ -477,3 +457,184 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .facts a:hover, .facts a:focus-visible { border-color: var(--accent); }
 .facts li:has(a) { padding: 0; background: none; border: none; }
 @media (max-width: 520px) { .facts li:has(a) { display: block; } .facts a { grid-template-columns: auto 1fr; gap: 10px; text-align: left; align-items: baseline; } }
+.vs-side .form-bar { justify-content: center; margin: 2px 0 4px; }
+
+/* ===== Design v2 =====
+   One memorable thing: the score is a ring that fills to the score, like a centre circle being drawn.
+   Must-watch games get a soft floodlight; everything else stays quiet. */
+@property --p { syntax: "<number>"; inherits: false; initial-value: 0; }
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
+
+.appbar { background: color-mix(in srgb, var(--bg) 82%, transparent); -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+
+/* Days: sentence-case display type on a touchline */
+.day h2 {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  font-family: var(--display); font-weight: 800; font-size: 1.55rem; letter-spacing: -0.035em; line-height: 1.1;
+  color: var(--ink); margin: 34px 0 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line);
+}
+.day:first-child h2 { margin-top: 22px; }
+.day h2 .count { font-family: var(--sans); font-weight: 500; font-size: 0.82rem; letter-spacing: 0; color: var(--muted); }
+
+/* Controls: tighter, so the first match is on screen sooner */
+.controls-area { gap: 10px; padding-block: 12px 0; }
+.feed-btn { min-height: 44px; border-radius: 14px; }
+.filter-row { flex-wrap: nowrap; gap: 8px; }
+.filter-btn { min-width: 0; font-size: 0.85rem; padding: 7px 12px; }
+.filter-btn #comps-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sort button { font-size: 0.82rem; padding: 5px 10px; white-space: nowrap; }
+.sort { flex: none; }
+
+/* Cards */
+.card {
+  border-radius: 20px; margin-bottom: 12px;
+  transition: transform 0.16s var(--ease-out), border-color 0.2s;
+}
+.card:has(> button:active) { transform: scale(0.985); }
+.card > button { padding: 16px 16px 18px; gap: 6px 12px; transition: background-color 0.15s; }
+.card > button:active { background: color-mix(in srgb, var(--ink) 4%, transparent); }
+.card > button:focus-visible { border-radius: 20px; }
+.card.must { border: 1px solid color-mix(in srgb, var(--must) 70%, transparent);
+  background: radial-gradient(120% 80% at 50% -25%, color-mix(in srgb, var(--must) 28%, var(--card)), var(--card) 65%);
+  box-shadow: 0 16px 40px -22px color-mix(in srgb, var(--must) 70%, transparent); }
+.card.rec { border-color: color-mix(in srgb, var(--rec) 55%, var(--line)); }
+.card.must.fav { border-color: var(--must); }
+
+.meta { font-size: 0.82rem; align-self: center; gap: 4px 8px; }
+.meta .ko { color: var(--ink); font-weight: 650; font-variant-numeric: tabular-nums; }
+.badge { font-size: 0.72rem; font-weight: 650; padding: 2px 9px; border-radius: 999px; background: var(--must); color: var(--night); }
+.badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
+
+/* The score ring */
+.score {
+  --ring: color-mix(in srgb, var(--ink) 55%, transparent);
+  position: relative; isolation: isolate;
+  grid-row: 1; grid-column: 2; align-self: center;
+  width: 56px; height: 56px; border-radius: 50%;
+  display: grid; place-items: center;
+  font-family: var(--display); font-weight: 800; font-size: 1.35rem; letter-spacing: -0.03em; font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.score::before {
+  content: ""; position: absolute; inset: 0; border-radius: 50%; z-index: -1;
+  --p: var(--s, 0);
+  background: conic-gradient(var(--ring) calc(var(--p) * 1%), color-mix(in srgb, var(--ink) 12%, transparent) 0);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
+  animation: sweep 0.6s var(--ease-out) both;
+}
+@keyframes sweep { from { --p: 0; } }
+.settled .score::before { animation: none; }
+.rec .score, .card.rec .score { --ring: var(--rec); }
+.must .score { --ring: var(--must); }
+
+/* Teams */
+.vs-name { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; font-size: 1.08rem; line-height: 1.15; }
+.versus.compact .vs-name { font-size: 0.9rem; }
+.vs-line::before { top: 30px; bottom: 4px; }
+.vs-line span { background: none; text-transform: none; font-size: 0.8rem; font-weight: 600; margin-top: 6px; padding: 0; }
+.story { font-size: 0.9rem; }
+.story.both { margin-top: 8px; padding-top: 12px; border-top: 1px solid color-mix(in srgb, var(--ink) 10%, transparent); font-size: 0.92rem; font-weight: 550; }
+
+/* Opening a card: it unfolds and the bars draw in */
+.breakdown, .centre, .watch-detail { animation: unfold 0.2s var(--ease-out) both; }
+@keyframes unfold { from { opacity: 0; transform: translateY(-6px); } }
+.breakdown .fill { transform-origin: left; animation: grow 0.35s var(--ease-out) 0.05s both; }
+.breakdown .pts.on-fill { animation: appear 0.15s ease-out 0.25s both; }
+@keyframes grow { from { transform: scaleX(0); } }
+@keyframes appear { from { opacity: 0; } }
+.track { border-radius: 8px; }
+
+/* Landing */
+.toppick {
+  --ring: color-mix(in srgb, var(--ink) 55%, transparent);
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 16px; width: 100%; text-align: left;
+  padding: 16px 18px; border-radius: 20px; color: var(--ink); text-decoration: none;
+  background: var(--card); border: 1px solid var(--line);
+}
+.toppick.must { border-color: color-mix(in srgb, var(--must) 70%, transparent);
+  background: radial-gradient(120% 90% at 50% -30%, color-mix(in srgb, var(--must) 28%, var(--card)), var(--card) 65%); }
+.toppick .tp-text { display: grid; gap: 2px; min-width: 0; }
+.toppick .tp-when { color: var(--muted); font-size: 0.82rem; }
+.toppick .tp-teams { font-family: var(--display); font-weight: 800; font-size: 1.35rem; letter-spacing: -0.03em; line-height: 1.15; text-wrap: balance; }
+.toppick .score { grid-row: auto; grid-column: auto; }
+.toppick:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.facts { grid-template-columns: 1fr; gap: 10px; }
+.facts li:has(a) { display: block; }
+.facts a {
+  grid-template-columns: 44px 1fr; gap: 0 14px; align-items: center; text-align: left;
+  padding: 12px 16px; border-radius: 20px; border: 1px solid color-mix(in srgb, var(--edge, var(--line)) 60%, var(--line));
+  transition: transform 0.16s var(--ease-out), border-color 0.2s;
+}
+.facts a:active { transform: scale(0.985); }
+.facts a img { grid-row: span 2; width: 44px; height: 44px; }
+.facts a strong { font-family: var(--display); font-weight: 800; font-size: 1.25rem; letter-spacing: -0.03em; align-self: end; }
+.facts a span { align-self: start; }
+.facts li:nth-child(1) a { --edge: #129A55; }
+.facts li:nth-child(2) a { --edge: #DB6A27; }
+.facts li:nth-child(3) a { --edge: #D62839; }
+
+/* Taller touch targets for the controls people tap most */
+.sort button, .filter-btn { min-height: 40px; display: inline-flex; align-items: center; }
+.sort button { padding-inline: 12px; }
+.chip { min-height: 36px; }
+
+/* Press feedback on everything pressable (Emil Kowalski: scale 0.95-0.98, fast, strong ease-out) */
+.primary, .secondary, .tool, .chip, .sort button, .filter-btn, .feed-btn, .answer, .tabs button, .socials a, .more {
+  transition: transform 0.16s var(--ease-out), background-color 0.15s, border-color 0.15s;
+}
+.primary:active, .secondary:active, .tool:active, .chip:active, .sort button:active, .filter-btn:active, .feed-btn:active, .answer:active, .tabs button:active, .socials a:active, .more:active { transform: scale(0.97); }
+
+/* Hover only where there is a real pointer; touch screens would fire it on tap */
+@media (hover: hover) and (pointer: fine) {
+  .card:hover { border-color: color-mix(in srgb, var(--ink) 28%, var(--line)); }
+  .card.must:hover { border-color: var(--must); }
+  .facts a:hover, .toppick:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--edge, var(--ink)) 80%, var(--line)); }
+}
+
+/* First six cards of a day: rings start one after another, short and uneven */
+.day > .card:nth-child(3) .score::before { animation-delay: 40ms; }
+.day > .card:nth-child(4) .score::before { animation-delay: 80ms; }
+.day > .card:nth-child(5) .score::before { animation-delay: 110ms; }
+.day > .card:nth-child(n+6) .score::before { animation-delay: 130ms; }
+
+/* The browser's own surfaces take the section colours */
+::selection { background: color-mix(in srgb, var(--accent) 45%, transparent); color: var(--ink); }
+:root { accent-color: var(--accent); }
+body { scrollbar-color: var(--line) var(--bg); }
+.story { text-wrap: pretty; }
+
+/* Reduced motion: fewer and gentler, not zero. Movement goes; fades that explain a change stay. */
+@keyframes fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .score::before, .breakdown .fill, .breakdown .pts.on-fill { animation: none; }
+  .breakdown, .centre, .watch-detail { animation: fade 0.2s ease both; }
+  .card, .facts a, .toppick, .primary, .secondary, .tool, .chip, .sort button, .filter-btn, .feed-btn, .answer, .tabs button, .socials a, .more { transition: none; }
+  .card:has(> button:active), .primary:active, .secondary:active, .tool:active, .chip:active, .sort button:active, .filter-btn:active, .feed-btn:active, .answer:active, .tabs button:active, .socials a:active, .more:active, .facts a:active { transform: none; }
+}
+.day h2 .count { white-space: nowrap; flex: none; }
+
+/* Small phones (320 px): nothing past the edge, and bigger hit areas in the header and footer */
+.controls-area > * { min-width: 0; }
+.brand-link { padding-block: 6px; }
+.switcher a { height: 40px; }
+.appbar .tool { height: 40px; }
+.socials a { padding: 9px 14px; }
+@media (max-width: 400px) { .switcher a { width: 34px; height: 40px; } }
+@media (max-width: 360px) {
+  .tabs button { padding: 8px 10px; font-size: 1rem; }
+  .day h2 .count { white-space: normal; flex: 0 1 auto; text-align: right; }
+}
+
+/* Landing: when the content is taller than the screen it scrolls from the top instead of being cut off */
+.landing { display: flex; }
+.landing-inner { margin: auto; }
+.landing-logo { width: min(220px, 56vw, 26vh); }
+@media (max-width: 360px) { .filter-row { flex-wrap: wrap; } }
+@media (min-width: 720px) {
+  .landing-inner { max-width: 720px; }
+  .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .facts a { grid-template-columns: 1fr; justify-items: center; text-align: center; row-gap: 4px; padding: 16px 12px; }
+  .facts a img { grid-row: auto; margin-bottom: 4px; }
+  .facts a strong { align-self: auto; }
+}
