@@ -93,10 +93,11 @@ function card(m) {
       m.must_watch ? el("span", { class: "badge" }, "Must watch") : m.recommended ? el("span", { class: "badge rec" }, "Recommended") : null,
       m.broadcasts && m.broadcasts.length ? el("span", {}, m.broadcasts.join(", ")) : null),
     el("div", { class: "score", style: `--s:${shown(m)}`, "aria-label": `Score ${shown(m)} out of 100` }, String(shown(m))),
+    el("div", { class: "live", hidden: "" }),
     versus(m),
     m.story ? el("div", { class: "story both" }, m.story) : null);
   btn.addEventListener("click", () => { bd.hidden = !bd.hidden; btn.setAttribute("aria-expanded", String(!bd.hidden)); });
-  return el("section", { class: cls }, btn, bd);
+  return el("section", { class: cls, "data-game": m.id, "data-kickoff": m.kickoff_paris }, btn, bd);
 }
 
 function render() {
