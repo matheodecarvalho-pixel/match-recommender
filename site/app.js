@@ -299,6 +299,13 @@ function rescore(m) {
 const dayFmt = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Paris" });
 const timeFmt = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" });
 
+// Right of the day heading: the date when the heading says Today or Tomorrow, then how many matches.
+function dayNote(iso, n) {
+  const count = `${n} ${n === 1 ? "match" : "matches"}`;
+  const label = dayLabel(iso);
+  return label === "Today" || label === "Tomorrow" ? `${dayFmt.format(new Date(iso + "T12:00:00Z"))}, ${count}` : count;
+}
+
 function dayLabel(iso) {
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date());
   const tomorrow = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date(Date.now() + 864e5));
@@ -530,11 +537,11 @@ function card(m) {
     },
   },
     el("div", { class: "meta" },
-      el("span", {}, timeFmt.format(new Date(m.kickoff_paris))),
+      el("span", { class: "ko" }, timeFmt.format(new Date(m.kickoff_paris))),
       el("span", {}, m.competition),
       m.must ? el("span", { class: "badge" }, "Must-watch") : null,
       m.rec ? el("span", { class: "badge rec" }, "Recommended") : null),
-    el("div", { class: "score", "aria-label": `Score ${m.score} out of 100` }, String(m.score)),
+    el("div", { class: "score", style: `--s:${m.score}`, "aria-label": `Score ${m.score} out of 100` }, String(m.score)),
     el("div", { class: "live", hidden: "" }),
     versus(m, m.story_sides, true),
     m.story_sides ? (m.story_sides.both.length ? el("div", { class: "story both" }, m.story_sides.both.join(" · ")) : null)
@@ -578,7 +585,7 @@ function render() {
     const list = byDay.get(day).sort(sortBy === "time"
       ? (a, b) => a.kickoff_paris.localeCompare(b.kickoff_paris) || (b.score - a.score)
       : (a, b) => (b.must - a.must) || (b.fav - a.fav) || (b.score - a.score) || a.kickoff_paris.localeCompare(b.kickoff_paris));
-    root.append(el("section", { class: "day" }, el("h2", {}, dayLabel(day)), list.map(card)));
+    root.append(el("section", { class: "day" }, el("h2", {}, dayLabel(day), el("span", { class: "count" }, dayNote(day, list.length))), list.map(card)));
   }
   const n = favourites.size + data.favourites.length;
   document.getElementById("fav-count").textContent = n ? `(${n})` : "";
@@ -716,8 +723,27 @@ function showLanding(show) {
   window.scrollTo(0, 0);
 }
 
+// The landing page opens with a real answer: the best-scored match still to play.
+function renderTopPick() {
+  const link = document.getElementById("toppick");
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date());
+  const upcoming = data.matches.map(rescore).filter(m => m.day >= today);
+  if (!link || !upcoming.length) return;
+  const rank = m => (m.must ? 1000 : 0) + m.score;  // must-watch always first, then the score
+  const best = upcoming.reduce((a, b) => rank(b) > rank(a) ? b : a);
+  link.className = "toppick" + (best.must ? " must" : best.rec ? " rec" : "");
+  link.replaceChildren(
+    el("span", { class: "tp-text" },
+      el("span", { class: "tp-kicker" }, "Best match this week"),
+      el("strong", { class: "tp-teams" }, `${best.home} v ${best.away}`),
+      el("span", { class: "tp-when" }, `${dayLabel(best.day)} ${timeFmt.format(new Date(best.kickoff_paris))}, ${best.competition}`)),
+    el("span", { class: "score", style: `--s:${best.score}`, "aria-label": `Score ${best.score} out of 100` }, String(best.score)));
+  link.hidden = false;
+}
+
 function setupShell() {
   const enter = () => { save(LANDING_KEY, true); showLanding(false); };
+  document.getElementById("toppick")?.addEventListener("click", e => { e.preventDefault(); enter(); });
   document.getElementById("enter").addEventListener("click", enter);
   document.getElementById("go-football").addEventListener("click", e => { e.preventDefault(); enter(); });
   document.getElementById("enter-quiz").addEventListener("click", () => {
@@ -1223,6 +1249,7 @@ Promise.all([fetchData(), fetchJson(TV_SOURCES)]).then(([d, t]) => {
   setupStyle();
   setupTabs();
   setupShell();
+  renderTopPick();
   render();
   pollLive();
   watchForUpdates(d.generated_at);

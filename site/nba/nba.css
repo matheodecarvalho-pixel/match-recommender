@@ -7,7 +7,6 @@ body.nba {
   --gold: #EDBC4F; --fav: #EDBC4F; --rec: #EDBC4F;
 }
 .nba .badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
-.nba .card.rec .score { background: #4A3512; color: var(--rec); }
 .brand-link { text-decoration: none; color: inherit; }
 .controls-area .sort { justify-self: start; }
 .vs-row { display: flex; align-items: center; gap: 10px; }
