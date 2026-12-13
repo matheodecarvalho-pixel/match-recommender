@@ -613,3 +613,28 @@ body { scrollbar-color: var(--line) var(--bg); }
   .card:has(> button:active), .primary:active, .secondary:active, .tool:active, .chip:active, .sort button:active, .filter-btn:active, .feed-btn:active, .answer:active, .tabs button:active, .socials a:active, .more:active, .facts a:active { transform: none; }
 }
 .day h2 .count { white-space: nowrap; flex: none; }
+
+/* Small phones (320 px): nothing past the edge, and bigger hit areas in the header and footer */
+.controls-area > * { min-width: 0; }
+.brand-link { padding-block: 6px; }
+.switcher a { height: 40px; }
+.appbar .tool { height: 40px; }
+.socials a { padding: 9px 14px; }
+@media (max-width: 400px) { .switcher a { width: 34px; height: 40px; } }
+@media (max-width: 360px) {
+  .tabs button { padding: 8px 10px; font-size: 1rem; }
+  .day h2 .count { white-space: normal; flex: 0 1 auto; text-align: right; }
+}
+
+/* Landing: when the content is taller than the screen it scrolls from the top instead of being cut off */
+.landing { display: flex; }
+.landing-inner { margin: auto; }
+.landing-logo { width: min(220px, 56vw, 26vh); }
+@media (max-width: 360px) { .filter-row { flex-wrap: wrap; } }
+@media (min-width: 720px) {
+  .landing-inner { max-width: 720px; }
+  .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .facts a { grid-template-columns: 1fr; justify-items: center; text-align: center; row-gap: 4px; padding: 16px 12px; }
+  .facts a img { grid-row: auto; margin-bottom: 4px; }
+  .facts a strong { align-self: auto; }
+}
