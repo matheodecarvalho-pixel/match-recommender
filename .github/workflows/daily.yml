@@ -84,6 +84,13 @@ jobs:
           git diff --cached --quiet || git commit -m "Daily update $(date -u +%Y-%m-%d)"
           git push
 
+      - name: Form cache (last 5 results, reused for 6 hours)
+        uses: actions/cache@v4
+        with:
+          path: .cache/form
+          key: form-${{ github.run_id }}
+          restore-keys: form-
+
       - name: NBA games (fetch and score; never blocks football)
         continue-on-error: true
         run: |

@@ -169,30 +169,52 @@ def prior_standings(f, today, warnings):
     return {k: {"wins": v["wins"], "losses": v["losses"], "win_pct": v.get("win_pct")} for k, v in table.items()}
 
 
-def recent_form(f, site, days_back, tag, warnings, last=5):
+FORM_CACHE_HOURS = 6
+
+
+def recent_form(f, site, days_back, tag, warnings, last=5, cache=None, skip_weekdays=()):
     """-> {espn_team_id: [[W|D|L, "score-score", opponent abbr], ...]} oldest first, the team's last `last` finished games.
-    One scoreboard request for a date range (ESPN accepts dates=YYYYMMDD-YYYYMMDD). Unverified on the live feed until the
-    first Actions run: if nothing comes back, a warning is logged and the cards simply show no form dots."""
-    today = datetime.now(timezone.utc).date()
-    span = f"{(today - timedelta(days=days_back)).strftime('%Y%m%d')}-{today.strftime('%Y%m%d')}"
-    try:
-        games = parse_scoreboard(f.get(f"{site}/scoreboard", tag, dates=span, limit=1000))
-    except Exception as e:
-        warnings.append(f"form {span}: {e}")
-        return {}
+    One scoreboard request per day: the date-range request (dates=A-B) was refused with HTTP 400 on the live feed.
+    Days in `skip_weekdays` (Monday=0) are not asked for (NFL has no games on Tuesday or Wednesday).
+    The result is cached for FORM_CACHE_HOURS in `cache` (a file), because it only changes when games finish and the
+    requests are slow (4 s apart). If any day fails, nothing is returned (a missing day would give wrong dots)."""
+    now = datetime.now(timezone.utc)
+    if cache and Path(cache).exists():
+        try:
+            c = json.loads(Path(cache).read_text(encoding="utf-8"))
+            age = (now - datetime.fromisoformat(c["fetched_at"])).total_seconds() / 3600
+            if age < FORM_CACHE_HOURS and c.get("days_back") == days_back and c.get("form"):
+                return c["form"]
+        except Exception:
+            pass  # unreadable cache: fetch again
     rows = {}
-    for g in games:
-        if g.get("status") != "STATUS_FINAL" or not g.get("kickoff_utc"):
+    for n in range(days_back, -1, -1):
+        day = now.date() - timedelta(days=n)
+        if day.weekday() in skip_weekdays:
             continue
-        h, a = g["home"], g["away"]
-        if h.get("score") is None or a.get("score") is None:
-            continue
-        for me, other in ((h, a), (a, h)):
-            r = "W" if me["score"] > other["score"] else "L" if me["score"] < other["score"] else "D"
-            rows.setdefault(me["id"], []).append((g["kickoff_utc"], [r, f"{me['score']:g}-{other['score']:g}", other.get("abbr") or other.get("name")]))
+        try:
+            games = parse_scoreboard(f.get(f"{site}/scoreboard", tag, dates=day.strftime("%Y%m%d")))
+        except Exception as e:
+            warnings.append(f"form {day}: {e} (no form dots this run)")
+            return {}
+        for g in games:
+            if g.get("status") != "STATUS_FINAL" or not g.get("kickoff_utc"):
+                continue
+            h, a = g["home"], g["away"]
+            if h.get("score") is None or a.get("score") is None:
+                continue
+            for me, other in ((h, a), (a, h)):
+                r = "W" if me["score"] > other["score"] else "L" if me["score"] < other["score"] else "D"
+                rows.setdefault(me["id"], []).append((g["kickoff_utc"], [r, f"{me['score']:g}-{other['score']:g}", other.get("abbr") or other.get("name")]))
     out = {tid: [x[1] for x in sorted(v, key=lambda x: x[0])][-last:] for tid, v in rows.items()}
     if not out:
-        warnings.append(f"form {span}: no finished games parsed")
+        warnings.append(f"form {days_back} days: no finished games parsed")
+    elif cache:
+        try:
+            Path(cache).parent.mkdir(parents=True, exist_ok=True)
+            Path(cache).write_text(json.dumps({"fetched_at": now.isoformat(), "days_back": days_back, "form": out}), encoding="utf-8")
+        except Exception as e:
+            warnings.append(f"form cache not saved: {e}")
     return out
 
 
@@ -244,7 +266,7 @@ def main():
     except Exception as e:
         warnings.append(f"injuries: {e}")
     prior = prior_standings(f, today, warnings)
-    form = recent_form(f, SITE, 21, "form", warnings)
+    form = recent_form(f, SITE, 16, "form", warnings, cache=ROOT / ".cache" / "form" / "nba.json")
     seen, uniq = set(), []
     for g in games:
         if g["id"] not in seen:
