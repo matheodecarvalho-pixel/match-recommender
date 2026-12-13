@@ -731,12 +731,12 @@ function renderTopPick() {
   if (!link || !upcoming.length) return;
   const rank = m => (m.must ? 1000 : 0) + m.score;  // must-watch always first, then the score
   const best = upcoming.reduce((a, b) => rank(b) > rank(a) ? b : a);
+  const day = dayLabel(best.day), when = day === "Today" || day === "Tomorrow" ? day.toLowerCase() : day;
   link.className = "toppick" + (best.must ? " must" : best.rec ? " rec" : "");
   link.replaceChildren(
     el("span", { class: "tp-text" },
-      el("span", { class: "tp-kicker" }, "Best match this week"),
       el("strong", { class: "tp-teams" }, `${best.home} v ${best.away}`),
-      el("span", { class: "tp-when" }, `${dayLabel(best.day)} ${timeFmt.format(new Date(best.kickoff_paris))}, ${best.competition}`)),
+      el("span", { class: "tp-when" }, `Best match this week, ${when} at ${timeFmt.format(new Date(best.kickoff_paris))} in ${best.competition}`)),
     el("span", { class: "score", style: `--s:${best.score}`, "aria-label": `Score ${best.score} out of 100` }, String(best.score)));
   link.hidden = false;
 }

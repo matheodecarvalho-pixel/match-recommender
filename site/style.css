@@ -463,6 +463,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
    One memorable thing: the score is a ring that fills to the score, like a centre circle being drawn.
    Must-watch games get a soft floodlight; everything else stays quiet. */
 @property --p { syntax: "<number>"; inherits: false; initial-value: 0; }
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
 
 .appbar { background: color-mix(in srgb, var(--bg) 82%, transparent); -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
 
@@ -487,9 +488,9 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 /* Cards */
 .card {
   border-radius: 20px; margin-bottom: 12px;
-  transition: transform 0.15s ease-out, border-color 0.2s;
+  transition: transform 0.16s var(--ease-out), border-color 0.2s;
 }
-.card:has(> button:active) { transform: scale(0.992); }
+.card:has(> button:active) { transform: scale(0.985); }
 .card > button { padding: 16px 16px 18px; gap: 6px 12px; transition: background-color 0.15s; }
 .card > button:active { background: color-mix(in srgb, var(--ink) 4%, transparent); }
 .card > button:focus-visible { border-radius: 20px; }
@@ -520,13 +521,12 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
   background: conic-gradient(var(--ring) calc(var(--p) * 1%), color-mix(in srgb, var(--ink) 12%, transparent) 0);
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
   mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
-  animation: sweep 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation: sweep 0.6s var(--ease-out) both;
 }
 @keyframes sweep { from { --p: 0; } }
 .settled .score::before { animation: none; }
 .rec .score, .card.rec .score { --ring: var(--rec); }
 .must .score { --ring: var(--must); }
-.must .score::before { filter: drop-shadow(0 0 6px color-mix(in srgb, var(--must) 70%, transparent)); }
 
 /* Teams */
 .vs-name { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; font-size: 1.08rem; line-height: 1.15; }
@@ -537,11 +537,11 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .story.both { margin-top: 8px; padding-top: 12px; border-top: 1px solid color-mix(in srgb, var(--ink) 10%, transparent); font-size: 0.92rem; font-weight: 550; }
 
 /* Opening a card: it unfolds and the bars draw in */
-.breakdown, .centre, .watch-detail { animation: unfold 0.22s ease-out both; }
+.breakdown, .centre, .watch-detail { animation: unfold 0.2s var(--ease-out) both; }
 @keyframes unfold { from { opacity: 0; transform: translateY(-6px); } }
-.breakdown .fill { animation: grow 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) 0.05s both; }
-.breakdown .pts.on-fill { animation: appear 0.2s ease-out 0.4s both; }
-@keyframes grow { from { width: 0; } }
+.breakdown .fill { transform-origin: left; animation: grow 0.35s var(--ease-out) 0.05s both; }
+.breakdown .pts.on-fill { animation: appear 0.15s ease-out 0.25s both; }
+@keyframes grow { from { transform: scaleX(0); } }
 @keyframes appear { from { opacity: 0; } }
 .track { border-radius: 8px; }
 
@@ -555,7 +555,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .toppick.must { border-color: color-mix(in srgb, var(--must) 70%, transparent);
   background: radial-gradient(120% 90% at 50% -30%, color-mix(in srgb, var(--must) 28%, var(--card)), var(--card) 65%); }
 .toppick .tp-text { display: grid; gap: 2px; min-width: 0; }
-.toppick .tp-kicker, .toppick .tp-when { color: var(--muted); font-size: 0.82rem; }
+.toppick .tp-when { color: var(--muted); font-size: 0.82rem; }
 .toppick .tp-teams { font-family: var(--display); font-weight: 800; font-size: 1.35rem; letter-spacing: -0.03em; line-height: 1.15; text-wrap: balance; }
 .toppick .score { grid-row: auto; grid-column: auto; }
 .toppick:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -563,9 +563,10 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .facts li:has(a) { display: block; }
 .facts a {
   grid-template-columns: 44px 1fr; gap: 0 14px; align-items: center; text-align: left;
-  padding: 12px 16px; border-radius: 18px; border-left: 4px solid var(--edge, var(--line)); transition: background-color 0.15s, transform 0.15s;
+  padding: 12px 16px; border-radius: 20px; border: 1px solid color-mix(in srgb, var(--edge, var(--line)) 60%, var(--line));
+  transition: transform 0.16s var(--ease-out), border-color 0.2s;
 }
-.facts a:active { transform: scale(0.99); }
+.facts a:active { transform: scale(0.985); }
 .facts a img { grid-row: span 2; width: 44px; height: 44px; }
 .facts a strong { font-family: var(--display); font-weight: 800; font-size: 1.25rem; letter-spacing: -0.03em; align-self: end; }
 .facts a span { align-self: start; }
@@ -573,7 +574,42 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .facts li:nth-child(2) a { --edge: #DB6A27; }
 .facts li:nth-child(3) a { --edge: #D62839; }
 
+/* Taller touch targets for the controls people tap most */
+.sort button, .filter-btn { min-height: 40px; display: inline-flex; align-items: center; }
+.sort button { padding-inline: 12px; }
+.chip { min-height: 36px; }
+
+/* Press feedback on everything pressable (Emil Kowalski: scale 0.95-0.98, fast, strong ease-out) */
+.primary, .secondary, .tool, .chip, .sort button, .filter-btn, .feed-btn, .answer, .tabs button, .socials a, .more {
+  transition: transform 0.16s var(--ease-out), background-color 0.15s, border-color 0.15s;
+}
+.primary:active, .secondary:active, .tool:active, .chip:active, .sort button:active, .filter-btn:active, .feed-btn:active, .answer:active, .tabs button:active, .socials a:active, .more:active { transform: scale(0.97); }
+
+/* Hover only where there is a real pointer; touch screens would fire it on tap */
+@media (hover: hover) and (pointer: fine) {
+  .card:hover { border-color: color-mix(in srgb, var(--ink) 28%, var(--line)); }
+  .card.must:hover { border-color: var(--must); }
+  .facts a:hover, .toppick:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--edge, var(--ink)) 80%, var(--line)); }
+}
+
+/* First six cards of a day: rings start one after another, short and uneven */
+.day > .card:nth-child(3) .score::before { animation-delay: 40ms; }
+.day > .card:nth-child(4) .score::before { animation-delay: 80ms; }
+.day > .card:nth-child(5) .score::before { animation-delay: 110ms; }
+.day > .card:nth-child(n+6) .score::before { animation-delay: 130ms; }
+
+/* The browser's own surfaces take the section colours */
+::selection { background: color-mix(in srgb, var(--accent) 45%, transparent); color: var(--ink); }
+:root { accent-color: var(--accent); }
+body { scrollbar-color: var(--line) var(--bg); }
+.story { text-wrap: pretty; }
+
+/* Reduced motion: fewer and gentler, not zero. Movement goes; fades that explain a change stay. */
+@keyframes fade { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .score::before, .breakdown .fill, .breakdown .pts.on-fill { animation: none; }
+  .breakdown, .centre, .watch-detail { animation: fade 0.2s ease both; }
+  .card, .facts a, .toppick, .primary, .secondary, .tool, .chip, .sort button, .filter-btn, .feed-btn, .answer, .tabs button, .socials a, .more { transition: none; }
+  .card:has(> button:active), .primary:active, .secondary:active, .tool:active, .chip:active, .sort button:active, .filter-btn:active, .feed-btn:active, .answer:active, .tabs button:active, .socials a:active, .more:active, .facts a:active { transform: none; }
 }
 .day h2 .count { white-space: nowrap; flex: none; }
