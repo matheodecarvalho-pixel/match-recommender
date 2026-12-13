@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cookies and storage · eyeball</title>
+<meta name="description" content="What eyeball stores on your device, and how to switch off visit counting.">
+<meta name="theme-color" content="#0F1A14">
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<main class="wrap legal">
+  <a href="./" class="brand-link" style="text-decoration:none"><img src="brand/logo.svg" alt="" width="34" height="34"> <span class="wordmark">eyeball</span></a>
+  <h1>Cookies and storage</h1>
+  <p class="sub">Last updated 13 December 2026</p>
+
+  <p>eyeball sets <strong>no cookies</strong>. It does save small items in your browser's local storage so the site remembers what you chose. Each one is needed for something you asked for (keeping your feed, signing in), so there is no cookie banner. You can clear all of it in your browser settings, and the site still works.</p>
+
+  <h2>What is saved on your device</h2>
+  <table>
+    <thead><tr><th scope="col">Name</th><th scope="col">What it remembers</th></tr></thead>
+    <tbody>
+      <tr><td><code>mr.feed</code>, <code>mr.style</code></td><td>Your My Feed and My Style choices</td></tr>
+      <tr><td><code>mr.favourites</code>, <code>mr.myTeam</code>, <code>eyeball.nba.favs</code>, <code>eyeball.nfl.favs</code></td><td>Your favourite teams</td></tr>
+      <tr><td><code>mr.competitions</code>, <code>mr.sort</code>, <code>mr.view</code>, <code>mr.hideScores</code></td><td>Competition filter, sort order, tab and the hide-scores setting</td></tr>
+      <tr><td><code>mr.country</code></td><td>The country you pick for where to watch</td></tr>
+      <tr><td><code>mr.seenLanding</code></td><td>That you have already seen the welcome screen</td></tr>
+      <tr><td><code>eyeball.noAnalytics</code></td><td>Your choice not to be counted (see below)</td></tr>
+      <tr><td><code>eyeball.accounts</code>, <code>sb-…-auth-token</code>, <code>eyeball.synced</code></td><td>Only if you use an account: that you opted in, your sign-in session, and a one-time flag that stops a page reload loop</td></tr>
+    </tbody>
+  </table>
+  <p>None of this is sent anywhere unless you sign in, and then only your settings go to your account.</p>
+
+  <h2 id="analytics">Visit counting</h2>
+  <p>The football page loads Cloudflare Web Analytics to count visits as anonymous totals. Cloudflare says it does this without cookies or local storage. The NBA, NFL and legal pages do not load it. It stays off if your browser sends a Do Not Track or Global Privacy Control signal.</p>
+  <label class="switch"><input type="checkbox" id="no-analytics"> <span>Do not count my visits</span></label>
+  <p class="hint" id="analytics-state" role="status"></p>
+
+  <h2>Other sites</h2>
+  <p>Images and live scores come from ESPN and football-data.org, and the account library from jsDelivr, as the <a href="privacy.html">privacy page</a> explains. Those requests can carry your IP address, but eyeball does not store anything from them on your device.</p>
+  <script>
+  (function () {
+    var box = document.getElementById("no-analytics"), msg = document.getElementById("analytics-state"), KEY = "eyeball.noAnalytics";
+    var signal = navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true;
+    function get() { try { return localStorage.getItem(KEY) === "1"; } catch (e) { return false; } }
+    function show() {
+      box.checked = get() || signal;
+      box.disabled = signal;
+      msg.textContent = signal ? "Your browser sends a Do Not Track or Global Privacy Control signal, so your visits are not counted." : box.checked ? "Your visits are not counted." : "Your visits are counted as anonymous totals.";
+    }
+    box.addEventListener("change", function () {
+      try { box.checked ? localStorage.setItem(KEY, "1") : localStorage.removeItem(KEY); }
+      catch (e) { msg.textContent = "Your browser blocks storage, so this choice cannot be saved. Your visits are only counted if scripts and storage are allowed."; return; }
+      show();
+    });
+    show();
+  })();
+  </script>
+  <nav class="legal-nav" aria-label="Legal pages">
+    <a href="./">Back to eyeball</a> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="cookies.html">Cookies and storage</a> <a href="legal.html">Legal notice</a>
+  </nav>
+</main>
+</body>
+</html>

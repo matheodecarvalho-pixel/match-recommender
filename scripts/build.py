@@ -140,6 +140,7 @@ def build(now=None):
            "favourites": config["favourites"]["teams"], "favourite_boost": config["favourites"]["boost"],
            "must_watch_threshold": config["must_watch"]["score_threshold"],
            "recommended_threshold": config["must_watch"]["recommended_threshold"],
+           "ring_bands": config.get("ring_bands"),
            "scale_reference": config["scale"]["reference"],
            "weights": {k: v for k, v in config["weights"].items() if v},
            "matches": ranked, "warnings": warnings,

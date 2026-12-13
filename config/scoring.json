@@ -1,239 +1,245 @@
 {
-  "window_days": 7,
-  "_about": "Proposed V1 defaults. Edit freely: the app reads every number from this file. Each signal is scored 0-1, then weighted into a 0-100 watchability score.",
-  "weights": {
-    "form": 25,
-    "stakes": 20,
-    "entertainment": 15,
-    "rivalry": 15,
-    "big_match": 20,
-    "revenge": 10,
-    "par": 10,
-    "closeness": 5
+ "window_days": 7,
+ "_about": "Proposed V1 defaults. Edit freely: the app reads every number from this file. Each signal is scored 0-1, then weighted into a 0-100 watchability score.",
+ "weights": {
+  "form": 25,
+  "stakes": 20,
+  "entertainment": 15,
+  "rivalry": 15,
+  "big_match": 20,
+  "revenge": 10,
+  "par": 10,
+  "closeness": 5
+ },
+ "signals": {
+  "form": {
+   "_how": "Points per game over each team's last N matches, both teams averaged. Two in-form teams beat one.",
+   "last_n_matches": 5,
+   "both_in_form_bonus": 0.15,
+   "in_form_ppg": 2.0,
+   "min_matches": 3,
+   "min_value_for_reason": 0.5
   },
-  "signals": {
-    "form": {
-      "_how": "Points per game over each team's last N matches, both teams averaged. Two in-form teams beat one.",
-      "last_n_matches": 5,
-      "both_in_form_bonus": 0.15,
-      "in_form_ppg": 2.0,
-      "min_matches": 3,
-      "min_value_for_reason": 0.5
+  "stakes": {
+   "_how": "League: the match matters for the title, Europe spots or relegation. Europe: league-phase cutoffs (top 8, top 24) or a knockout tie.",
+   "title_race_points_gap": 6,
+   "europe_race_points_gap": 4,
+   "relegation_points_gap": 4,
+   "knockout_match": 1.0,
+   "both_teams_in_race": 1.0,
+   "one_team_in_race": 0.5,
+   "_zones": "Approximate places per league. europe = all European spots (CL+EL+ECL), relegation = direct + playoff places.",
+   "league_zones": {
+    "Premier League": {
+     "europe": 7,
+     "relegation": 3
     },
-    "stakes": {
-      "_how": "League: the match matters for the title, Europe spots or relegation. Europe: league-phase cutoffs (top 8, top 24) or a knockout tie.",
-      "title_race_points_gap": 6,
-      "europe_race_points_gap": 4,
-      "relegation_points_gap": 4,
-      "knockout_match": 1.0,
-      "both_teams_in_race": 1.0,
-      "one_team_in_race": 0.5,
-      "_zones": "Approximate places per league. europe = all European spots (CL+EL+ECL), relegation = direct + playoff places.",
-      "league_zones": {
-        "Premier League": {
-          "europe": 7,
-          "relegation": 3
-        },
-        "La Liga": {
-          "europe": 7,
-          "relegation": 3
-        },
-        "Serie A": {
-          "europe": 7,
-          "relegation": 3
-        },
-        "Bundesliga": {
-          "europe": 7,
-          "relegation": 3
-        },
-        "Ligue 1": {
-          "europe": 6,
-          "relegation": 3
-        },
-        "Eredivisie": {
-          "europe": 5,
-          "relegation": 3
-        },
-        "Primeira Liga": {
-          "europe": 5,
-          "relegation": 3
-        }
-      },
-      "league_phase_cutoffs": [
-        8,
-        24
-      ],
-      "league_phase_points_gap": 3,
-      "_damping": "Early in the season every team is close to every cutoff. Stakes are scaled by share of season played / full_weight_from_share, never below min_factor.",
-      "full_weight_from_share": 0.5,
-      "min_factor": 0.25,
-      "race_places": 3,
-      "_race_places": "A team is in a race only if it is also within race_places places of the line (1st for the title, between the last Europe spot and the next, between safety and the drop)."
+    "La Liga": {
+     "europe": 7,
+     "relegation": 3
     },
-    "entertainment": {
-      "_how": "Average total goals (scored + conceded) per game across both teams' last N matches.",
-      "last_n_matches": 5,
-      "goals_per_game_for_max": 4.0
+    "Serie A": {
+     "europe": 7,
+     "relegation": 3
     },
-    "rivalry": {
-      "_how": "From data/rivalries.json.",
-      "tier_1": 1.0,
-      "tier_2": 0.6,
-      "tier_3": 0.3,
-      "european_classic": {
-        "_how": "Two clubs with at least min_meetings European matches since `since` count as a rivalry (football-data.org head-to-head, Champions League fixtures).",
-        "since": "2020-01-01",
-        "min_meetings": 5,
-        "value": 0.6
-      }
+    "Bundesliga": {
+     "europe": 7,
+     "relegation": 3
     },
-    "closeness": {
-      "_how": "Small table gap and similar form means a tight game.",
-      "table_position_weight": 0.6,
-      "form_gap_weight": 0.4,
-      "min_value_for_reason": 0.7
+    "Ligue 1": {
+     "europe": 6,
+     "relegation": 3
     },
-    "records": {
-      "_how": "Distance to a record in data/records.json, in the record's own unit (goals, matches, points...).",
-      "within_1": 1.0,
-      "within_3": 0.6,
-      "within_5": 0.3
+    "Eredivisie": {
+     "europe": 5,
+     "relegation": 3
     },
-    "revenge": {
-      "_how": "A player or manager faces a club he left within this window (Transfermarkt data).",
-      "transfer_window_months": 18,
-      "include_current_loans": false,
-      "player": 1.0,
-      "manager": 0.8,
-      "_club": "Club revenge: a club meets a side that beat it in a European match within club_window_months. Being knocked out counts more than losing a single game.",
-      "club_window_months": 12,
-      "club_knockout": 1.0,
-      "club_loss": 0.5
-    },
-    "big_match": {
-      "_how": "How big both clubs are: UEFA 5-year club coefficient. Stature = sqrt(points / points_for_full), capped at 1; the match value is home stature x away stature. European league phase: the current table counts too (see table); the bigger value wins.",
-      "points_for_full": 100,
-      "min_value_for_reason": 0.7,
-      "table": {
-        "_how": "Standing = 1 in 1st place, falling in a straight line to 0 at places_for_zero. Match value = home standing x away standing, scaled by games played / full_weight_from_games (positions mean little after one game).",
-        "places_for_zero": 24,
-        "full_weight_from_games": 4
-      }
-    },
-    "par": {
-      "_how": "Current league position against the team's usual place (average final position over the last 5 seasons, data/league_history.json). places_start places away scores 0, places_full or more scores 1, in either direction: under par, or punching above their weight. Teams that usually finish in the top title_contender_places also count by points off the top.",
-      "min_games": 5,
-      "min_seasons": 3,
-      "places_start": 2,
-      "places_full": 8,
-      "title_contender_places": 2.5,
-      "gap_start": 6,
-      "gap_full": 12,
-      "min_value_for_reason": 0.3
+    "Primeira Liga": {
+     "europe": 5,
+     "relegation": 3
     }
+   },
+   "league_phase_cutoffs": [
+    8,
+    24
+   ],
+   "league_phase_points_gap": 3,
+   "_damping": "Early in the season every team is close to every cutoff. Stakes are scaled by share of season played / full_weight_from_share, never below min_factor.",
+   "full_weight_from_share": 0.5,
+   "min_factor": 0.25,
+   "race_places": 3,
+   "_race_places": "A team is in a race only if it is also within race_places places of the line (1st for the title, between the last Europe spot and the next, between safety and the drop)."
   },
-  "competition_bonus": {
-    "_how": "Points added to the 0-100 score. Small nudge for Europa and Conference League nights, which you flagged as underrated.",
-    "Champions League": 5,
-    "Europa League": 5,
-    "Conference League": 5
+  "entertainment": {
+   "_how": "Average total goals (scored + conceded) per game across both teams' last N matches.",
+   "last_n_matches": 5,
+   "goals_per_game_for_max": 4.0
   },
-  "favourites": {
-    "_how": "Your teams are outlined in gold and sorted first within a day; they get no points (boost 0).",
-    "boost": 0,
-    "teams": []
+  "rivalry": {
+   "_how": "From data/rivalries.json.",
+   "tier_1": 1.0,
+   "tier_2": 0.6,
+   "tier_3": 0.3,
+   "european_classic": {
+    "_how": "Two clubs with at least min_meetings European matches since `since` count as a rivalry (football-data.org head-to-head, Champions League fixtures).",
+    "since": "2020-01-01",
+    "min_meetings": 5,
+    "value": 0.6
+   }
   },
-  "must_watch": {
-    "_how": "A match is must-watch if its score reaches the threshold OR it is a tier-1 rivalry. Must-watch matches rank above favourite-team matches.",
-    "score_threshold": 85,
-    "tier_1_rivalry_always": true,
-    "recommended_threshold": 75
+  "closeness": {
+   "_how": "Small table gap and similar form means a tight game.",
+   "table_position_weight": 0.6,
+   "form_gap_weight": 0.4,
+   "min_value_for_reason": 0.7
   },
-  "story": {
-    "_how": "The 'why watch' line: the top contributing signals, most important first, joined with a dot.",
-    "max_reasons": 3,
-    "separator": " · ",
-    "templates": {
-      "form": "Wins in last {n}: {home_wins} v {away_wins}",
-      "both_in_form": "Both teams in form",
-      "stakes_title": "Title race: {gap} pts between them",
-      "stakes_europe": "Fight for Europe",
-      "stakes_cutoff": "Fight for a top-{cutoff} spot",
-      "stakes_relegation": "Relegation battle",
-      "stakes_knockout": "Knockout: loser goes out",
-      "entertainment": "{goals_per_game} goals per game lately",
-      "rivalry": "{rivalry_name}",
-      "closeness": "Evenly matched",
-      "records": "{player} is {distance} {unit} from the {competition} record ({record})",
-      "revenge": "{person} faces his former club",
-      "revenge_knockout": "{loser} were knocked out by {winner} in the {competition} {stage} ({when})",
-      "revenge_loss": "{loser} lost {score} to {winner} in the {competition} ({when})",
-      "european_classic": "European classic: {n} meetings since {since}",
-      "big_match": "Heavyweights: #{home_rank} v #{away_rank} in the UEFA rankings",
-      "giant_gap": "{team} {gap} pts off the top: under par",
-      "par_under": "{team} usually finish {usual}: under par",
-      "par_over": "{team} usually finish {usual}: punching above their weight",
-      "big_match_table": "Top of the table: {home_pos} v {away_pos}"
-    },
-    "_side_templates": "The card splits reasons by team: 'pair' facts give each side its own line (home_x/away_x values become x), 'team' facts go to the side named by team_field. Reasons not listed stay in the middle. 'hidden' facts show no line: the card's form bar already says it.",
-    "side_templates": {
-      "form": {
-        "kind": "hidden"
-      },
-      "both_in_form": {
-        "kind": "hidden"
-      },
-      "entertainment": {
-        "kind": "pair",
-        "text": "{gpg} goals per game lately"
-      },
-      "big_match": {
-        "kind": "pair",
-        "text": "#{rank} in the UEFA rankings"
-      },
-      "par_under": {
-        "kind": "team",
-        "team_field": "team",
-        "text": "Usually finish {usual}: under par"
-      },
-      "par_over": {
-        "kind": "team",
-        "team_field": "team",
-        "text": "Usually finish {usual}: punching above their weight"
-      },
-      "giant_gap": {
-        "kind": "team",
-        "team_field": "team",
-        "text": "{gap} pts off the top: under par"
-      },
-      "revenge": {
-        "kind": "team",
-        "team_field": "team",
-        "text": "{person} faces his former club"
-      },
-      "revenge_knockout": {
-        "kind": "team",
-        "team_field": "loser",
-        "text": "Knocked out by them in the {competition} {stage} ({when})"
-      },
-      "revenge_loss": {
-        "kind": "team",
-        "team_field": "loser",
-        "text": "Lost {score} to them in the {competition} ({when})"
-      }
-    }
+  "records": {
+   "_how": "Distance to a record in data/records.json, in the record's own unit (goals, matches, points...).",
+   "within_1": 1.0,
+   "within_3": 0.6,
+   "within_5": 0.3
   },
-  "_weights": "Relative importance. Records are switched off (too rare); they come back by adding a weight. Scores are rescaled with `scale`.",
-  "knockout_bonus": {
-    "_how": "Raw points added for European knockout rounds (before rescaling). League-phase games get none.",
-    "playoffs": 3,
-    "round_of_16": 6,
-    "quarter_finals": 9,
-    "semi_finals": 12,
-    "final": 15
+  "revenge": {
+   "_how": "A player or manager faces a club he left within this window (Transfermarkt data).",
+   "transfer_window_months": 18,
+   "include_current_loans": false,
+   "player": 1.0,
+   "manager": 0.8,
+   "_club": "Club revenge: a club meets a side that beat it in a European match within club_window_months. Being knocked out counts more than losing a single game.",
+   "club_window_months": 12,
+   "club_knockout": 1.0,
+   "club_loss": 0.5
   },
-  "scale": {
-    "_how": "Raw points (signals + bonuses) that count as 100. Calibrated so a top fixture lands around 90.",
-    "reference": 92
+  "big_match": {
+   "_how": "How big both clubs are: UEFA 5-year club coefficient. Stature = sqrt(points / points_for_full), capped at 1; the match value is home stature x away stature. European league phase: the current table counts too (see table); the bigger value wins.",
+   "points_for_full": 100,
+   "min_value_for_reason": 0.7,
+   "table": {
+    "_how": "Standing = 1 in 1st place, falling in a straight line to 0 at places_for_zero. Match value = home standing x away standing, scaled by games played / full_weight_from_games (positions mean little after one game).",
+    "places_for_zero": 24,
+    "full_weight_from_games": 4
+   }
+  },
+  "par": {
+   "_how": "Current league position against the team's usual place (average final position over the last 5 seasons, data/league_history.json). places_start places away scores 0, places_full or more scores 1, in either direction: under par, or punching above their weight. Teams that usually finish in the top title_contender_places also count by points off the top.",
+   "min_games": 5,
+   "min_seasons": 3,
+   "places_start": 2,
+   "places_full": 8,
+   "title_contender_places": 2.5,
+   "gap_start": 6,
+   "gap_full": 12,
+   "min_value_for_reason": 0.3
   }
+ },
+ "competition_bonus": {
+  "_how": "Points added to the 0-100 score. Small nudge for Europa and Conference League nights, which you flagged as underrated.",
+  "Champions League": 5,
+  "Europa League": 5,
+  "Conference League": 5
+ },
+ "favourites": {
+  "_how": "Your teams are outlined in gold and sorted first within a day; they get no points (boost 0).",
+  "boost": 0,
+  "teams": []
+ },
+ "must_watch": {
+  "_how": "A match is must-watch if its score reaches the threshold OR it is a tier-1 rivalry. Must-watch matches rank above favourite-team matches.",
+  "score_threshold": 85,
+  "tier_1_rivalry_always": true,
+  "recommended_threshold": 75
+ },
+ "story": {
+  "_how": "The 'why watch' line: the top contributing signals, most important first, joined with a dot.",
+  "max_reasons": 3,
+  "separator": " · ",
+  "templates": {
+   "form": "Wins in last {n}: {home_wins} v {away_wins}",
+   "both_in_form": "Both teams in form",
+   "stakes_title": "Title race: {gap} pts between them",
+   "stakes_europe": "Fight for Europe",
+   "stakes_cutoff": "Fight for a top-{cutoff} spot",
+   "stakes_relegation": "Relegation battle",
+   "stakes_knockout": "Knockout: loser goes out",
+   "entertainment": "{goals_per_game} goals per game lately",
+   "rivalry": "{rivalry_name}",
+   "closeness": "Evenly matched",
+   "records": "{player} is {distance} {unit} from the {competition} record ({record})",
+   "revenge": "{person} faces his former club",
+   "revenge_knockout": "{loser} were knocked out by {winner} in the {competition} {stage} ({when})",
+   "revenge_loss": "{loser} lost {score} to {winner} in the {competition} ({when})",
+   "european_classic": "European classic: {n} meetings since {since}",
+   "big_match": "Heavyweights: #{home_rank} v #{away_rank} in the UEFA rankings",
+   "giant_gap": "{team} {gap} pts off the top: under par",
+   "par_under": "{team} usually finish {usual}: under par",
+   "par_over": "{team} usually finish {usual}: punching above their weight",
+   "big_match_table": "Top of the table: {home_pos} v {away_pos}"
+  },
+  "_side_templates": "The card splits reasons by team: 'pair' facts give each side its own line (home_x/away_x values become x), 'team' facts go to the side named by team_field. Reasons not listed stay in the middle. 'hidden' facts show no line: the card's form bar already says it.",
+  "side_templates": {
+   "form": {
+    "kind": "hidden"
+   },
+   "both_in_form": {
+    "kind": "hidden"
+   },
+   "entertainment": {
+    "kind": "pair",
+    "text": "{gpg} goals per game lately"
+   },
+   "big_match": {
+    "kind": "pair",
+    "text": "#{rank} in the UEFA rankings"
+   },
+   "par_under": {
+    "kind": "team",
+    "team_field": "team",
+    "text": "Usually finish {usual}: under par"
+   },
+   "par_over": {
+    "kind": "team",
+    "team_field": "team",
+    "text": "Usually finish {usual}: punching above their weight"
+   },
+   "giant_gap": {
+    "kind": "team",
+    "team_field": "team",
+    "text": "{gap} pts off the top: under par"
+   },
+   "revenge": {
+    "kind": "team",
+    "team_field": "team",
+    "text": "{person} faces his former club"
+   },
+   "revenge_knockout": {
+    "kind": "team",
+    "team_field": "loser",
+    "text": "Knocked out by them in the {competition} {stage} ({when})"
+   },
+   "revenge_loss": {
+    "kind": "team",
+    "team_field": "loser",
+    "text": "Lost {score} to them in the {competition} ({when})"
+   }
+  }
+ },
+ "_weights": "Relative importance. Records are switched off (too rare); they come back by adding a weight. Scores are rescaled with `scale`.",
+ "knockout_bonus": {
+  "_how": "Raw points added for European knockout rounds (before rescaling). League-phase games get none.",
+  "playoffs": 3,
+  "round_of_16": 6,
+  "quarter_finals": 9,
+  "semi_finals": 12,
+  "final": 15
+ },
+ "scale": {
+  "_how": "Raw points (signals + bonuses) that count as 100. Calibrated so a top fixture lands around 90.",
+  "reference": 92
+ },
+ "ring_bands": {
+  "_how": "Ring colour on a score. Must-watch and recommended use their own greens. Below that: yellow from yellow_from, orange from orange_from, dark orange from dark_orange_from, light red under that.",
+  "yellow_from": 65,
+  "orange_from": 55,
+  "dark_orange_from": 40
+ }
 }

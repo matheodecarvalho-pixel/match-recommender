@@ -85,5 +85,11 @@
  "favourites": {
   "teams": [],
   "boost": 10
+ },
+ "ring_bands": {
+  "_how": "Ring colour on a score. Must-watch and recommended use their own greens. Below that: yellow from yellow_from, orange from orange_from, dark orange from dark_orange_from, light red under that.",
+  "yellow_from": 65,
+  "orange_from": 55,
+  "dark_orange_from": 40
  }
 }

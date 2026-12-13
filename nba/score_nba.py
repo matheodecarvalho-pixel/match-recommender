@@ -308,6 +308,7 @@ def build(raw=None, cfg=None, now=None):
     recent.sort(key=lambda m: -m["score"])
     return {"generated_at": now.astimezone(PARIS).isoformat(), "window_days": cfg["window_days"],
             "must_watch_threshold": cfg["must_watch"]["threshold"], "recommended_threshold": cfg["recommended_threshold"],
+            "ring_bands": cfg.get("ring_bands"),
             "favourite_boost": cfg["favourites"]["boost"], "scale_reference": cfg["scale"]["reference"],
             "weights": cfg["profiles"], "teams": [t["name"] for t in reg["id"].values()],
             "matches": upcoming, "recent": recent,

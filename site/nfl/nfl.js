@@ -150,6 +150,7 @@ document.querySelectorAll(".sort button").forEach(b => b.addEventListener("click
 
 fetch(DATA, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(j => {
   data = j;
+  window.RING_BANDS = j.ring_bands || null;
   const t = new Date(j.generated_at);
   document.getElementById("updated").textContent = `Updated ${dayFmt.format(t)}, ${timeFmt.format(t)} Paris time`;
   render(); renderRecent(); renderFavs();

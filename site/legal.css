@@ -1,0 +1,14 @@
+/* Legal pages: privacy, terms, cookies and storage, legal notice */
+.legal { max-width: 680px; padding-block: 32px 48px; }
+.legal h1 { font-family: var(--display); font-weight: 800; letter-spacing: -0.03em; font-size: 2rem; margin: 16px 0 4px; }
+.legal h2 { font-size: 1.05rem; margin: 28px 0 6px; }
+.legal p, .legal li { color: var(--ink); }
+.legal .sub { margin-bottom: 8px; }
+.legal a { color: inherit; text-underline-offset: 2px; }
+.legal table { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin: 8px 0; }
+.legal th, .legal td { text-align: left; vertical-align: top; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); }
+.legal th { color: var(--muted); font-weight: 600; }
+.legal td code { display: block; font-size: 0.82em; overflow-wrap: break-word; margin-bottom: 2px; }
+.legal-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.9rem; }
+.legal .switch { display: flex; align-items: center; gap: 10px; margin: 12px 0; min-height: 44px; }
+.legal .switch input { width: 22px; height: 22px; }

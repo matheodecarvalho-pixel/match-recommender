@@ -16,6 +16,7 @@
 <meta property="og:image" content="https://www.eyeball.observer/brand/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="eyeball: a football with an eye at its centre, and the line Keep your eye on the ball">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="eyeball: which game is worth watching?">
 <meta name="twitter:description" content="Every football, NBA and NFL game of the week scored 0 to 100, with the reasons in one line.">
@@ -57,6 +58,7 @@
 </section>
 
 <div id="app">
+<a class="skip" href="#days">Skip to the matches</a>
 <header class="appbar">
   <div class="wrap appbar-inner">
     <button type="button" class="brand-link" id="home" aria-label="eyeball home">
@@ -76,6 +78,7 @@
 </header>
 
 <div class="wrap controls-area">
+  <h1 class="sr-only">Football matches worth watching this week</h1>
   <p class="sub" id="updated">Loading…</p>
   <div class="tabs" role="tablist" aria-label="View">
     <button type="button" role="tab" data-view="week" aria-selected="true">This week</button>
@@ -213,12 +216,13 @@
       </div>
     </div>
     <p class="hint" id="acct-status" role="status"></p>
-    <p class="hint"><a href="privacy.html">Privacy: what we keep and why</a></p>
+    <p class="hint">We only use your email to send sign-in links. By signing in you accept the <a href="terms.html">terms</a>. <a href="privacy.html">Privacy: what we keep and why</a></p>
   </div>
 </dialog>
 
 <footer class="wrap foot">
-  <span class="wordmark small">eyeball</span> scores every match 0–100 from form, what's on the line, goals, big clubs, rivalries, revenge, surprise teams and close games. Tap a match to see why. <a href="privacy.html">Privacy</a>
+  <span class="wordmark small">eyeball</span> scores every match 0–100 from form, what's on the line, goals, big clubs, rivalries, revenge, surprise teams and close games. Tap a match to see why. Not affiliated with any club, league or broadcaster.
+  <nav class="legal-links" aria-label="Legal"><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="cookies.html">Cookies and storage</a> · <a href="legal.html">Legal notice</a></nav>
   <p class="socials">Follow @eyeball.observer
     <a href="https://www.instagram.com/eyeball.observer/" target="_blank" rel="noopener"><span class="icon i-instagram" aria-hidden="true"></span> Instagram</a>
     <a href="https://www.tiktok.com/@eyeball.observer" target="_blank" rel="noopener"><span class="icon i-tiktok" aria-hidden="true"></span> TikTok</a>
@@ -230,6 +234,7 @@
 <script src="icons.js"></script>
 <script src="app.js"></script>
 <script src="account.js"></script>
+<script src="ring.js"></script>
 <script src="swipe.js"></script>
 <!-- Analytics: Cloudflare Web Analytics (free, no cookies, no fingerprinting, no personal data
      stored). Token from Cloudflare dashboard > Web Analytics > www.eyeball.observer. It is public
@@ -239,6 +244,9 @@
 (function () {
   var CF_WEB_ANALYTICS_TOKEN = "2a2d5d24e25948dca81eacf234665747";
   if (!CF_WEB_ANALYTICS_TOKEN || location.hostname !== "www.eyeball.observer") return;
+  // Respect Do Not Track, Global Privacy Control and the choice on the cookies and storage page.
+  if (navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true) return;
+  try { if (localStorage.getItem("eyeball.noAnalytics") === "1") return; } catch (e) { /* storage blocked: count nothing extra, keep going */ }
   var s = document.createElement("script");
   s.defer = true;
   s.src = "https://static.cloudflareinsights.com/beacon.min.js";
