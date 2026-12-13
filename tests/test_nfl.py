@@ -131,19 +131,57 @@ def test_parse_standings_nested_with_ties_and_totals():
     assert abs(r["points_for"] - 30.0) < 1e-9 and abs(r["win_pct"] - 10.5 / 13) < 1e-9
 
 
-def test_recent_form_keeps_last_five_oldest_first_and_handles_ties(monkeypatch):
-    import fetch_nba
+def _form_games():
     fin = lambda i, day, hs, as_: {"id": i, "kickoff_utc": f"2026-12-{day:02d}T18:00:00Z", "status": "STATUS_FINAL",
                                    "home": {"id": "1", "abbr": "AAA", "score": hs}, "away": {"id": "2", "abbr": "BBB", "score": as_}}
-    games = [fin(str(d), d, 20 + d % 3, 20) for d in range(1, 8)] + [fin("x", 9, 17, 17),
-             {"id": "y", "kickoff_utc": "2026-12-10T18:00:00Z", "status": "STATUS_SCHEDULED", "home": {"id": "1", "score": None}, "away": {"id": "2", "score": None}}]
-    monkeypatch.setattr(fetch_nba, "parse_scoreboard", lambda payload: games)
+    return [fin(str(d), d, 20 + d % 3, 20) for d in range(1, 8)] + [fin("x", 9, 17, 17),
+            {"id": "y", "kickoff_utc": "2026-12-10T18:00:00Z", "status": "STATUS_SCHEDULED", "home": {"id": "1", "score": None}, "away": {"id": "2", "score": None}}]
+
+
+def test_recent_form_keeps_last_five_oldest_first_and_handles_ties(monkeypatch):
+    import fetch_nba
+    games = _form_games()
+    monkeypatch.setattr(fetch_nba, "parse_scoreboard", lambda payload: games if payload.get("first") else [])
+    calls = []
     class F:
-        def get(self, *a, **k): return {}
+        def get(self, url, tag, **p):
+            calls.append(p["dates"]); return {"first": len(calls) == 1}
     w = []
-    out = fetch_nba.recent_form(F(), "x", 30, "t", w)
+    out = fetch_nba.recent_form(F(), "x", 6, "t", w)
+    assert len(calls) == 7 and all(len(d) == 8 for d in calls)  # one request per day, today included
     assert len(out["1"]) == 5 and out["1"][-1] == ["D", "17-17", "BBB"] and out["2"][-1][0] == "D"
     assert w == []
+
+
+def test_recent_form_skips_weekdays_and_gives_nothing_if_a_day_fails(monkeypatch, tmp_path):
+    import fetch_nba
+    monkeypatch.setattr(fetch_nba, "parse_scoreboard", lambda payload: _form_games())
+    calls = []
+    class Ok:
+        def get(self, url, tag, **p): calls.append(p["dates"]); return {}
+    fetch_nba.recent_form(Ok(), "x", 13, "t", [], skip_weekdays=(1, 2))
+    assert len(calls) == 14 - 4  # two weeks, no Tuesdays or Wednesdays
+    class Bad:
+        n = 0
+        def get(self, url, tag, **p):
+            Bad.n += 1
+            if Bad.n == 3: raise RuntimeError("400")
+            return {}
+    w = []
+    assert fetch_nba.recent_form(Bad(), "x", 6, "t", w, cache=tmp_path / "c.json") == {} and "400" in w[0]
+    assert not (tmp_path / "c.json").exists()
+
+
+def test_recent_form_is_cached_between_runs(monkeypatch, tmp_path):
+    import fetch_nba
+    monkeypatch.setattr(fetch_nba, "parse_scoreboard", lambda payload: _form_games())
+    calls = []
+    class F:
+        def get(self, url, tag, **p): calls.append(1); return {}
+    cache = tmp_path / "form" / "t.json"
+    first = fetch_nba.recent_form(F(), "x", 3, "t", [], cache=cache)
+    n = len(calls)
+    assert first and cache.exists() and fetch_nba.recent_form(F(), "x", 3, "t", [], cache=cache) == first and len(calls) == n
 
 
 def test_scored_games_carry_both_teams_form():

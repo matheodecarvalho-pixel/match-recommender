@@ -83,7 +83,7 @@ def main():
         injuries = base.parse_injuries(f.get(f"{SITE}/injuries", "injuries"))
     except Exception as e:
         warnings.append(f"injuries: {e}")
-    form = base.recent_form(f, SITE, 49, "form", warnings)
+    form = base.recent_form(f, SITE, 42, "form", warnings, cache=ROOT / ".cache" / "form" / "nfl.json", skip_weekdays=(1, 2))
     seen, uniq = set(), []
     for g in games:
         if g["id"] not in seen:
