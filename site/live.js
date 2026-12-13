@@ -60,7 +60,7 @@
 
   // Which games are on now, for the Live now button and list.
   let sig = "";
-  window.EyeballLive = { isLive: id => info.get(String(id))?.state === "in" };
+  window.EyeballLive = { isLive: id => info.get(String(id))?.state === "in", isOver: id => info.get(String(id))?.state === "post" };
   function announce() {
     const ids = [...info].filter(([, v]) => v.state === "in").map(([k]) => k).sort();
     if (ids.join() === sig) return;

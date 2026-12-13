@@ -78,7 +78,10 @@
 
 <div class="wrap controls-area">
   <h1 class="sr-only">Football matches worth watching this week</h1>
-  <p class="sub" id="updated">Loading…</p>
+  <div class="sub-row">
+    <p class="sub" id="updated">Loading…</p>
+    <button type="button" class="best-btn" id="best-btn" hidden>Best match today</button>
+  </div>
   <div class="tabs" role="tablist" aria-label="View">
     <button type="button" role="tab" data-view="week" aria-selected="true">This week</button>
     <button type="button" role="tab" data-view="results" aria-selected="false">Results</button>
@@ -110,6 +113,12 @@
   <div id="results-list"></div>
 </main>
 
+<dialog id="best" aria-labelledby="best-title">
+  <form method="dialog" class="fav-panel">
+    <div class="fav-head"><h2 id="best-title">Best match today</h2><button class="close" value="close" aria-label="Close">×</button></div>
+    <div id="best-body"></div>
+  </form>
+</dialog>
 <dialog id="feed">
   <form method="dialog" class="fav-panel">
     <div class="fav-head">
