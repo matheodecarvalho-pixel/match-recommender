@@ -31,7 +31,10 @@
 </header>
 <div class="wrap controls-area">
   <h1 class="sr-only">NFL games worth watching this week</h1>
-  <p class="sub" id="updated">Loading…</p>
+  <div class="sub-row">
+    <p class="sub" id="updated">Loading…</p>
+    <button type="button" class="best-btn" id="best-btn" hidden>Best game today</button>
+  </div>
   <div class="sort" role="group" aria-label="Order of games in each day">
     <button type="button" data-sort="score" aria-pressed="true">Best first</button>
     <button type="button" data-sort="time" aria-pressed="false">By kickoff</button>
@@ -53,6 +56,12 @@
     <a href="https://www.tiktok.com/@eyeball.observer" target="_blank" rel="noopener"><span class="icon i-tiktok" aria-hidden="true"></span> TikTok</a>
   </div>
 </div>
+<dialog id="best" aria-labelledby="best-title">
+  <form method="dialog" class="fav-panel">
+    <div class="fav-head"><h2 id="best-title">Best game today</h2><button class="close" value="close" aria-label="Close">×</button></div>
+    <div id="best-body"></div>
+  </form>
+</dialog>
 <dialog id="favs">
   <form method="dialog" class="fav-panel">
     <div class="fav-head"><h2>Favourite teams</h2><button class="close" value="close" aria-label="Close">×</button></div>

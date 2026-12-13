@@ -577,6 +577,7 @@ function render() {
   document.getElementById("team").hidden = view !== "team";
   document.getElementById("filter-row").hidden = view === "team";
   syncLiveButton();
+  syncBest();
   document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.view === view)));
   if (view === "results") return renderResults();
   if (view === "team") return renderTeam();
@@ -618,6 +619,21 @@ const SPOILER_KEY = "mr.hideScores";
 const PAGE = 60;
 let view = load(VIEW_KEY, "week");
 const SORT_KEY = "mr.sort";
+// Best match today: the top-ranked match still to play today (or on the next day with matches), under the same filters as the list.
+function bestMatch() {
+  if (!data) return null;
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date());
+  const open = data.matches.map(rescore).filter(m => m.day >= today && !hidden.has(m.competition) && !(m.espn && live.get(m.espn.id)?.state === "post"));
+  if (!open.length) return null;
+  const day = open.map(m => m.day).sort()[0];
+  const best = open.filter(m => m.day === day).sort((a, b) => (b.must - a.must) || (b.fav - a.fav) || (b.score - a.score))[0];
+  return { m: best, when: day === today ? "today" : dayLabel(day) === "Tomorrow" ? "tomorrow" : "on " + new Date(day + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", timeZone: "UTC" }) };
+}
+function syncBest() {
+  const b = bestMatch(), btn = document.getElementById("best-btn");
+  btn.hidden = !b || view !== "week";
+  if (b) btn.textContent = `Best match ${b.when}`;
+}
 const isLiveNow = m => !!m.espn && live.get(m.espn.id)?.state === "in";
 let sortBy = load(SORT_KEY, "score");  // "score" (best first) or "time" (kickoff order)
 let results = null;
@@ -742,6 +758,16 @@ function showLanding(show) {
   document.getElementById("landing").hidden = !show;
   document.getElementById("app").hidden = show;
   window.scrollTo(0, 0);
+}
+
+function setupBest() {
+  document.getElementById("best-btn").addEventListener("click", () => {
+    const b = bestMatch();
+    if (!b) return;
+    document.getElementById("best-title").textContent = `Best match ${b.when}`;
+    document.getElementById("best-body").replaceChildren(card(b.m));
+    document.getElementById("best").showModal();
+  });
 }
 
 function setupShell() {
@@ -1253,6 +1279,7 @@ Promise.all([fetchData(), fetchJson(TV_SOURCES)]).then(([d, t]) => {
   setupTabs();
   setupShell();
   render();
+  setupBest();
   pollLive();
   watchForUpdates(d.generated_at);
 }).catch(() => {

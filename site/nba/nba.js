@@ -137,7 +137,7 @@ function renderFavs() {
   for (const t of (data.teams || []).slice().sort()) {
     const cb = el("input", { type: "checkbox" });
     cb.checked = favs.includes(t);
-    cb.addEventListener("change", () => { favs = cb.checked ? [...favs, t] : favs.filter(x => x !== t); saveFavs(); renderFavs(); render(); renderRecent(); });
+    cb.addEventListener("change", () => { favs = cb.checked ? [...favs, t] : favs.filter(x => x !== t); saveFavs(); renderFavs(); render(); renderRecent(); syncBest(); });
     list.append(el("label", {}, cb, t));
   }
 }
@@ -154,7 +154,7 @@ fetch(DATA, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.stat
   window.RING_BANDS = j.ring_bands || null;
   const t = new Date(j.generated_at);
   document.getElementById("updated").textContent = `Updated ${dayFmt.format(t)}, ${timeFmt.format(t)} Paris time`;
-  render(); renderRecent(); renderFavs();
+  render(); renderRecent(); renderFavs(); syncBest();
 }).catch(() => {
   document.getElementById("updated").textContent = "";
   document.getElementById("days").append(el("p", { class: "empty" }, "NBA games are not available yet. Check back after the next refresh."));
@@ -167,4 +167,28 @@ document.addEventListener("eyeball:live", e => {
   btn.classList.toggle("has-live", n > 0);
   btn.setAttribute("aria-label", n ? `Live now, ${n} ${n === 1 ? "game" : "games"}` : "Live now, none at the moment");
   if (data && sortBy === "live") render();
+  if (data) syncBest();
+});
+
+// Best game today: one tap shows the top-ranked game still to play today (or on the next day with games).
+function bestGame() {
+  const today = ymd.format(new Date());
+  const open = data.matches.filter(m => m.day >= today && !(window.EyeballLive && window.EyeballLive.isOver(m.id)));
+  if (!open.length) return null;
+  const day = open.map(m => m.day).sort()[0];
+  const rank = m => (m.must_watch ? 1000 : 0) + shown(m);
+  const best = open.filter(m => m.day === day).reduce((a, b) => rank(b) > rank(a) ? b : a);
+  return { m: best, when: day === today ? "today" : dayLabel(day) === "Tomorrow" ? "tomorrow" : "on " + new Date(day + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", timeZone: "UTC" }) };
+}
+function syncBest() {
+  const b = bestGame(), btn = document.getElementById("best-btn");
+  btn.hidden = !b;
+  if (b) btn.textContent = `Best game ${b.when}`;
+}
+document.getElementById("best-btn").addEventListener("click", () => {
+  const b = bestGame();
+  if (!b) return;
+  document.getElementById("best-title").textContent = `Best game ${b.when}`;
+  document.getElementById("best-body").replaceChildren(card(b.m));
+  document.getElementById("best").showModal();
 });
