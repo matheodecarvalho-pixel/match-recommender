@@ -651,3 +651,7 @@ body { scrollbar-color: var(--line) var(--bg); }
 .skip:focus { top: 12px; }
 .legal-links { margin: 10px 0 0; line-height: 2; }
 .legal-links a { color: inherit; text-underline-offset: 2px; padding: 4px 0; }
+
+/* Live scores on NBA and NFL cards */
+.live-sit { color: var(--muted); font-size: 0.78rem; }
+.live { flex-wrap: wrap; }
