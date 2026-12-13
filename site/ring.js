@@ -16,7 +16,7 @@
     if (!b || !Number.isFinite(score)) return "";
     return score >= b.yellow_from ? "yellow" : score >= b.orange_from ? "orange" : score >= b.dark_orange_from ? "dark" : "low";
   }
-  const keyOf = el => { const c = el.closest(".card, .toppick"); return c ? c.textContent.slice(0, 90) : null; };
+  const keyOf = el => { const c = el.closest(".card"); return c ? c.textContent.slice(0, 90) : null; };
 
   function paint(el) {
     if (el.dataset.ringReady) return;

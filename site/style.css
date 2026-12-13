@@ -556,19 +556,6 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .track { border-radius: 8px; }
 
 /* Landing */
-.toppick {
-  --ring: color-mix(in srgb, var(--ink) 55%, transparent);
-  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 16px; width: 100%; text-align: left;
-  padding: 16px 18px; border-radius: 20px; color: var(--ink); text-decoration: none;
-  background: var(--card); border: 1px solid var(--line);
-}
-.toppick.must { border-color: color-mix(in srgb, var(--must) 70%, transparent);
-  background: radial-gradient(120% 90% at 50% -30%, color-mix(in srgb, var(--must) 28%, var(--card)), var(--card) 65%); }
-.toppick .tp-text { display: grid; gap: 2px; min-width: 0; }
-.toppick .tp-when { color: var(--muted); font-size: 0.82rem; }
-.toppick .tp-teams { font-family: var(--display); font-weight: 800; font-size: 1.35rem; letter-spacing: -0.03em; line-height: 1.15; text-wrap: balance; }
-.toppick .score { grid-row: auto; grid-column: auto; }
-.toppick:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .facts { grid-template-columns: 1fr; gap: 10px; }
 .facts li:has(a) { display: block; }
 .facts a {
@@ -599,7 +586,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 @media (hover: hover) and (pointer: fine) {
   .card:hover { border-color: color-mix(in srgb, var(--ink) 28%, var(--line)); }
   .card.must:hover { border-color: var(--must); }
-  .facts a:hover, .toppick:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--edge, var(--ink)) 80%, var(--line)); }
+  .facts a:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--edge, var(--ink)) 80%, var(--line)); }
 }
 
 
@@ -615,7 +602,7 @@ body { scrollbar-color: var(--line) var(--bg); }
   .score::before { transition: none; }
   .breakdown .fill, .breakdown .pts.on-fill { animation: none; }
   .breakdown, .centre, .watch-detail { animation: fade 0.2s ease both; }
-  .card, .facts a, .toppick, .primary, .secondary, .tool, .chip, .sort button, .filter-btn, .feed-btn, .answer, .tabs button, .socials a, .more { transition: none; }
+  .card, .facts a, .primary, .secondary, .tool, .chip, .sort button, .filter-btn, .feed-btn, .answer, .tabs button, .socials a, .more { transition: none; }
   .card:has(> button:active), .primary:active, .secondary:active, .tool:active, .chip:active, .sort button:active, .filter-btn:active, .feed-btn:active, .answer:active, .tabs button:active, .socials a:active, .more:active, .facts a:active { transform: none; }
 }
 .day h2 .count { white-space: nowrap; flex: none; }
