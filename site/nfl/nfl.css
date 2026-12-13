@@ -2,8 +2,8 @@
 body.nfl {
   --night: #0A1626; --bg: #0A1626; --card: #11233A; --raised: #1A3252; --line: #22406A; --bar: #2A4C7C;
   --ink: #F4F1EA; --muted: #9FB0C6;
-  --accent: #D62839; --accent-soft: #3A1620; --must: #D62839; --must-soft: #3A1620;
-  --gold: #6C9BEA; --fav: #6C9BEA; --rec: #6C9BEA;
+  --accent: #D62839; --accent-soft: #3A1620; --must: #22C55E; --must-soft: #12301E;
+  --gold: #6C9BEA; --fav: #6C9BEA; --rec: #86C96B;
 }
 .nfl .badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
 .brand-link { text-decoration: none; color: inherit; }
@@ -17,4 +17,4 @@ body.nfl {
 .recent-title { font-family: var(--display); font-size: 1.1rem; margin: 28px 0 6px; }
 .spoiler { display: flex; gap: 8px; align-items: center; color: var(--muted); font-size: 0.85rem; margin-bottom: 10px; }
 .final { font-variant-numeric: tabular-nums; font-weight: 650; color: var(--ink); }
-.nfl .badge { color: #fff; }
+.nfl .badge { color: var(--night, #06130B); }

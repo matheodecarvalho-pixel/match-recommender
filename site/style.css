@@ -48,11 +48,11 @@
   --line: #2A3D31;
   --accent: #129A55;
   --accent-soft: #123826;
-  --must: #129A55;
+  --must: #22C55E;
   --must-soft: #123826;
   --fav: #E8B931;
   --gold: #E8B931;
-  --rec: #E0A33B;
+  --rec: #86C96B;
   --bar: #2A3D31;
   --live: #FF6B5E;
   --display: "Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
@@ -345,7 +345,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 .interest { margin-left: auto; font-weight: 750; font-variant-numeric: tabular-nums; font-size: 0.8rem;
   padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: #2FBF71; }
 .interest.must { background: var(--must-soft); color: #2FBF71; }
-.interest.rec { background: #3a2c12; color: var(--rec); }
+.interest.rec { background: #1B2E1A; color: var(--rec); }
 .before { margin: 0 0 10px; font-size: 0.86rem; }
 .quiet.block { display: block; margin-top: 2px; }
 .card.result .meta { width: 100%; }
@@ -521,12 +521,22 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
   background: conic-gradient(var(--ring) calc(var(--p) * 1%), color-mix(in srgb, var(--ink) 12%, transparent) 0);
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
   mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
-  animation: sweep 0.6s var(--ease-out) both;
+  transition: --p 0.9s var(--ease-out) var(--delay, 0ms);
 }
-@keyframes sweep { from { --p: 0; } }
-.settled .score::before { animation: none; }
-.rec .score, .card.rec .score { --ring: var(--rec); }
-.must .score { --ring: var(--must); }
+/* With JavaScript a ring waits empty until it is on screen (ring.js adds .lit), then fills to the score. */
+.rings-js .score:not(.lit)::before { --p: 0; transition: none; }
+.score.now::before { transition: none; }
+/* Heat scale: the same colours in every sport so a ring reads at a glance. */
+:root {
+  --heat-must: #22C55E; --heat-rec: #86C96B; --heat-yellow: #E9C73E;
+  --heat-orange: #F29A2E; --heat-dark: #D9661F; --heat-low: #E88A8A;
+}
+.score[data-band="must"] { --ring: var(--heat-must); }
+.score[data-band="rec"] { --ring: var(--heat-rec); }
+.score[data-band="yellow"] { --ring: var(--heat-yellow); }
+.score[data-band="orange"] { --ring: var(--heat-orange); }
+.score[data-band="dark"] { --ring: var(--heat-dark); }
+.score[data-band="low"] { --ring: var(--heat-low); }
 
 /* Teams */
 .vs-name { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; font-size: 1.08rem; line-height: 1.15; }
@@ -592,11 +602,6 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
   .facts a:hover, .toppick:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--edge, var(--ink)) 80%, var(--line)); }
 }
 
-/* First six cards of a day: rings start one after another, short and uneven */
-.day > .card:nth-child(3) .score::before { animation-delay: 40ms; }
-.day > .card:nth-child(4) .score::before { animation-delay: 80ms; }
-.day > .card:nth-child(5) .score::before { animation-delay: 110ms; }
-.day > .card:nth-child(n+6) .score::before { animation-delay: 130ms; }
 
 /* The browser's own surfaces take the section colours */
 ::selection { background: color-mix(in srgb, var(--accent) 45%, transparent); color: var(--ink); }
@@ -607,7 +612,8 @@ body { scrollbar-color: var(--line) var(--bg); }
 /* Reduced motion: fewer and gentler, not zero. Movement goes; fades that explain a change stay. */
 @keyframes fade { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
-  .score::before, .breakdown .fill, .breakdown .pts.on-fill { animation: none; }
+  .score::before { transition: none; }
+  .breakdown .fill, .breakdown .pts.on-fill { animation: none; }
   .breakdown, .centre, .watch-detail { animation: fade 0.2s ease both; }
   .card, .facts a, .toppick, .primary, .secondary, .tool, .chip, .sort button, .filter-btn, .feed-btn, .answer, .tabs button, .socials a, .more { transition: none; }
   .card:has(> button:active), .primary:active, .secondary:active, .tool:active, .chip:active, .sort button:active, .filter-btn:active, .feed-btn:active, .answer:active, .tabs button:active, .socials a:active, .more:active, .facts a:active { transform: none; }
@@ -638,3 +644,10 @@ body { scrollbar-color: var(--line) var(--bg); }
   .facts a img { grid-row: auto; margin-bottom: 4px; }
   .facts a strong { align-self: auto; }
 }
+
+/* Accessibility helpers */
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.skip { position: absolute; left: 12px; top: -64px; z-index: 100; padding: 10px 16px; border-radius: 12px; background: var(--ink); color: var(--night); font-weight: 650; text-decoration: none; transition: top 0.15s var(--ease-out); }
+.skip:focus { top: 12px; }
+.legal-links { margin: 10px 0 0; line-height: 2; }
+.legal-links a { color: inherit; text-underline-offset: 2px; padding: 4px 0; }

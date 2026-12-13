@@ -8,45 +8,50 @@
 <meta name="theme-color" content="#0F1A14">
 <link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<style>
-  .privacy { max-width: 680px; padding-block: 32px 48px; }
-  .privacy h1 { font-family: var(--display); font-weight: 800; letter-spacing: -0.03em; font-size: 2rem; margin: 16px 0 4px; }
-  .privacy h2 { font-size: 1.05rem; margin: 28px 0 6px; }
-  .privacy p, .privacy li { color: var(--ink); }
-  .privacy .sub { margin-bottom: 8px; }
-  .privacy a { color: inherit; }
-</style>
+<link rel="stylesheet" href="legal.css">
 </head>
 <body>
-<main class="wrap privacy">
+<main class="wrap legal">
   <a href="./" class="brand-link" style="text-decoration:none"><img src="brand/logo.svg" alt="" width="34" height="34"> <span class="wordmark">eyeball</span></a>
   <h1>Privacy</h1>
-  <p class="sub">Last updated 7 December 2026</p>
+  <p class="sub">Last updated 13 December 2026</p>
 
-  <p>eyeball is a free personal project that ranks football matches. You can use it fully without an account, and we try to know as little about you as possible.</p>
+  <p>eyeball is a free personal project that ranks football, NBA and NFL games. You can use all of it without an account, and it is built to know as little about you as possible.</p>
 
-  <h2>Who runs it</h2>
-  <p>Matheo, the owner of eyeball.observer. Contact: <a href="mailto:eyeball.observer@gmail.com">eyeball.observer@gmail.com</a>.</p>
+  <h2>Who is responsible</h2>
+  <p>Matheo, who runs eyeball.observer as a private individual. Contact: <a href="mailto:eyeball.observer@gmail.com">eyeball.observer@gmail.com</a>. More in the <a href="legal.html">legal notice</a>.</p>
 
   <h2>Without an account</h2>
   <ul>
-    <li>Your feed, style, favourite teams, filters and country are kept in your browser's storage on your device. They are never sent to us. There are no cookies.</li>
-    <li>The site is hosted by GitHub Pages, which, like any web host, receives your IP address when you load a page.</li>
-    <li>During matches your browser asks ESPN's public scores feed for live scores (site.api.espn.com), and club badges load from football-data.org and ESPN. Those services receive your IP address.</li>
-    <li>We count visits with Cloudflare Web Analytics: pages viewed, the site you came from, country, and browser and device type, as anonymous totals. It sets no cookies, does not fingerprint you and does not follow you across sites. Cloudflare receives your IP address to do this but does not keep it in the analytics. See the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>.</li>
-    <li>There is no advertising.</li>
+    <li>Your feed, style, favourite teams, filters, sort order, country and spoiler setting are saved in your browser's storage on your own device. They are never sent to us. eyeball sets no cookies. The list is on the <a href="cookies.html">cookies and storage</a> page.</li>
+    <li>Every website you load receives your IP address and browser details. For eyeball that means: GitHub, which hosts the site (GitHub Pages); ESPN, which supplies live scores, and the NBA and NFL team logos and many club badges; football-data.org, which supplies other club badges. Each of them sees the request your browser makes to them.</li>
+    <li>Visit counting runs on the football page only. It uses Cloudflare Web Analytics: pages viewed, the site you came from, country, and browser and device type, as anonymous totals. Cloudflare states that it sets no cookies or localStorage for this and does not fingerprint you. Cloudflare receives your IP address to deliver the script; see the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare privacy policy</a>. Legal basis: our legitimate interest in knowing whether the site is used (GDPR article 6(1)(f)). You can switch it off on the <a href="cookies.html#analytics">cookies and storage</a> page, and it is already off if your browser sends a Do Not Track or Global Privacy Control signal.</li>
+    <li>Links to Google Calendar, Outlook, Instagram and TikTok take you to those services only when you click them. Their own privacy policies apply from then on.</li>
+    <li>There is no advertising and no tracking for advertising.</li>
   </ul>
 
   <h2>With an account (optional)</h2>
   <ul>
     <li><strong>What we keep:</strong> your email address, your saved settings (feed, style, favourite teams, competition filters, country, sort order, spoiler setting, my team) and when they were last changed. The sign-in service also keeps technical sign-in records (time and IP address of sign-ins) to protect accounts against abuse.</li>
-    <li><strong>Why:</strong> so your settings follow you to every device you sign in on. That is the only use. Your email address only ever receives sign-in emails: no newsletters, nothing shared or sold.</li>
-    <li><strong>Where:</strong> with Supabase, our sign-in and database provider, on servers in the European Union (Ireland). Legal basis: providing the service you asked for (GDPR article 6(1)(b)).</li>
+    <li><strong>Why:</strong> so your settings follow you to every device you sign in on. That is the only use. Your email address only ever receives sign-in emails: no newsletters, nothing shared or sold. Legal basis: providing the service you asked for (GDPR article 6(1)(b)).</li>
+    <li><strong>Who:</strong> Supabase, our sign-in and database provider, on servers in the European Union (Ireland). When you open the account panel, your browser also downloads the Supabase code library from jsDelivr, a public code delivery network, which sees your IP address. People who never open the account panel make no request to either.</li>
     <li><strong>How long:</strong> until you delete your account.</li>
   </ul>
 
+  <h2>Transfers outside the EU</h2>
+  <p>GitHub, Cloudflare, jsDelivr and ESPN are not EU-only services, so loading eyeball can send your IP address to servers outside the EU. We do not control where those services process it; their own policies say more.</p>
+
   <h2>Your rights</h2>
-  <p>You can delete your account and everything saved with it at any time: open the account panel (the person button at the top right), then <em>Delete my account</em>. It takes effect immediately. For a copy of your data, a correction or any question, write to the contact above. You can also complain to the CNIL (cnil.fr) or your own data protection authority.</p>
+  <p>You can ask for access to your data, a correction, deletion, restriction, a copy you can move elsewhere, or object to how it is used. You can delete your account and everything saved with it yourself, at any time: open the account panel (the person button at the top right), then Delete my account. It takes effect immediately. For anything else, write to the contact above. You can also complain to the CNIL (cnil.fr) or to your own data protection authority.</p>
+
+  <h2>Age</h2>
+  <p>Accounts are for people aged 15 or over. The site itself needs no account and collects no personal details from anyone.</p>
+
+  <h2>Changes</h2>
+  <p>If this page changes in a way that matters, the date at the top changes with it.</p>
+  <nav class="legal-nav" aria-label="Legal pages">
+    <a href="./">Back to eyeball</a> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="cookies.html">Cookies and storage</a> <a href="legal.html">Legal notice</a>
+  </nav>
 </main>
 </body>
 </html>

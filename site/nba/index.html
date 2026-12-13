@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="nba.css">
 </head>
 <body class="nba">
+<a class="skip" href="#days">Skip to the games</a>
 <header class="appbar">
   <div class="wrap appbar-inner">
     <a class="brand-link" href="./" aria-label="eyeball NBA home">
@@ -29,6 +30,7 @@
   </div>
 </header>
 <div class="wrap controls-area">
+  <h1 class="sr-only">NBA games worth watching this week</h1>
   <p class="sub" id="updated">Loading…</p>
   <div class="sort" role="group" aria-label="Order of games in each day">
     <button type="button" data-sort="score" aria-pressed="true">Best first</button>
@@ -42,6 +44,7 @@
   <div id="recent-list"></div>
 </main>
 <p class="wrap foot">Times are Paris time. Games tip off overnight, so each day below starts the night before in the US. Scores come from ESPN data (records, injuries, team stats) and a public scoring recipe: tap a game to see every signal.</p>
+<nav class="wrap legal-links" aria-label="Legal"><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../cookies.html">Cookies and storage</a> · <a href="../legal.html">Legal notice</a></nav>
 <div class="socials wrap">
   <p class="follow">Follow @eyeball.observer</p>
   <div class="socials-row">
@@ -59,6 +62,7 @@
 <script src="../icons.js"></script>
 <script src="nba.js"></script>
 <script src="../account.js"></script>
+<script src="../ring.js"></script>
 <script src="../swipe.js"></script>
 </body>
 </html>

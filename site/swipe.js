@@ -1,6 +1,4 @@
 "use strict";
-// After the first moment on the page the score rings stop sweeping on every re-sort or filter.
-setTimeout(() => document.body && document.body.classList.add("settled"), 1600);
 // Swipe left or right to move between the sports: football, NBA, NFL. Touch screens only; no effect on desktop.
 (function () {
   const path = location.pathname;

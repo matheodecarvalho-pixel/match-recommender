@@ -3,8 +3,8 @@
 body.nba {
   --night: #24150A; --bg: #24150A; --card: #34200F; --raised: #432A15; --line: #4A2F1B; --bar: #55361F;
   --ink: #F2EFE6; --muted: #B8AB9C;
-  --accent: #DB6A27; --accent-soft: #3F2412; --must: #DB6A27; --must-soft: #3F2412;
-  --gold: #EDBC4F; --fav: #EDBC4F; --rec: #EDBC4F;
+  --accent: #DB6A27; --accent-soft: #3F2412; --must: #22C55E; --must-soft: #12301E;
+  --gold: #EDBC4F; --fav: #EDBC4F; --rec: #86C96B;
 }
 .nba .badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
 .brand-link { text-decoration: none; color: inherit; }

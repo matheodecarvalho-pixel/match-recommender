@@ -1234,6 +1234,7 @@ showLanding(!load(LANDING_KEY, false));  // before the data arrives, so nothing 
 
 Promise.all([fetchData(), fetchJson(TV_SOURCES)]).then(([d, t]) => {
   data = d;
+  window.RING_BANDS = d.ring_bands || null;
   tv = t;
   Object.assign(crests, d.crests || {});
   Object.assign(teamStyles, d.styles || {});
