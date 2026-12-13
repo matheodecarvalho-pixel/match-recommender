@@ -102,14 +102,15 @@ function card(m) {
 function render() {
   const root = document.getElementById("days");
   root.replaceChildren();
-  const list = data.matches.slice();
-  if (!list.length) { root.append(el("p", { class: "empty" }, "No NBA games in the next 7 days.")); return; }
-  const days = [...new Set(list.map(m => m.day))].sort();
+  const liveMode = sortBy === "live";
+  const list = data.matches.filter(m => !liveMode || (window.EyeballLive && window.EyeballLive.isLive(m.id)));
+  if (!list.length) { root.append(el("p", { class: "empty" }, liveMode ? "No games are live right now. Games show up here from tip-off." : "No NBA games in the next 7 days.")); return; }
+  const days = liveMode ? ["live"] : [...new Set(list.map(m => m.day))].sort();
   for (const d of days) {
-    const ms = list.filter(m => m.day === d);
+    const ms = liveMode ? list : list.filter(m => m.day === d);
     ms.sort(sortBy === "time" ? (a, b) => a.kickoff_paris.localeCompare(b.kickoff_paris)
       : (a, b) => (b.must_watch - a.must_watch) || (shown(b) - shown(a)) || a.kickoff_paris.localeCompare(b.kickoff_paris));
-    root.append(el("div", { class: "day" }, el("h2", {}, dayLabel(d), el("span", { class: "count" }, dayNote(d, ms.length))), ms.map(card)));
+    root.append(el("div", { class: "day" }, el("h2", {}, liveMode ? "Live now" : dayLabel(d), el("span", { class: "count" }, liveMode ? `${ms.length} ${ms.length === 1 ? "game" : "games"}` : dayNote(d, ms.length))), ms.map(card)));
   }
 }
 
@@ -157,4 +158,13 @@ fetch(DATA, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.stat
 }).catch(() => {
   document.getElementById("updated").textContent = "";
   document.getElementById("days").append(el("p", { class: "empty" }, "NBA games are not available yet. Check back after the next refresh."));
+});
+
+// Live now: the button shows how many games are on, and the list follows when one starts or ends (live.js sends the event).
+document.addEventListener("eyeball:live", e => {
+  const n = e.detail.count, btn = document.getElementById("live-btn"), badge = btn.querySelector(".live-n");
+  badge.hidden = !n; badge.textContent = n ? String(n) : "";
+  btn.classList.toggle("has-live", n > 0);
+  btn.setAttribute("aria-label", n ? `Live now, ${n} ${n === 1 ? "game" : "games"}` : "Live now, none at the moment");
+  if (data && sortBy === "live") render();
 });
