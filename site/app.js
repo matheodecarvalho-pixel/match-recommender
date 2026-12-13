@@ -354,6 +354,21 @@ function readEvent(e) {
 // Runs for as long as the page is open: every 30 s it asks ESPN about the games around kickoff.
 // When none is near (or the tab is hidden) it asks nothing and just checks again later, so a page
 // opened at 18:00 still picks up the 21:00 games.
+// The Live now button shows how many matches are on, and the list follows when one starts or ends.
+let liveSig = "";
+function syncLiveButton() {
+  const btn = document.getElementById("live-btn");
+  if (!btn || !data) return;
+  const n = data.matches.filter(isLiveNow).length;
+  const badge = btn.querySelector(".live-n");
+  badge.hidden = !n; badge.textContent = n ? String(n) : "";
+  btn.classList.toggle("has-live", n > 0);
+  btn.setAttribute("aria-label", n ? `Live now, ${n} ${n === 1 ? "match" : "matches"}` : "Live now, none at the moment");
+  btn.hidden = view !== "week";
+  const sig = data.matches.filter(isLiveNow).map(m => m.id).join();
+  if (sig !== liveSig) { liveSig = sig; if (sortBy === "live" && view === "week") render(); }
+}
+
 async function pollLive() {
   const wanted = document.hidden ? []
     : liveCandidates().filter(m => live.get(m.espn.id)?.state !== "post");
@@ -367,6 +382,7 @@ async function pollLive() {
     } catch { /* offline or feed down: keep the last known state */ }
   }));
   if (wanted.length) document.querySelectorAll("[data-espn]").forEach(paintLive);
+  syncLiveButton();
   setTimeout(pollLive, LIVE_POLL_MS);
 }
 
@@ -560,22 +576,25 @@ function render() {
   document.getElementById("results").hidden = view !== "results";
   document.getElementById("team").hidden = view !== "team";
   document.getElementById("filter-row").hidden = view === "team";
+  syncLiveButton();
   document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.view === view)));
   if (view === "results") return renderResults();
   if (view === "team") return renderTeam();
   // Days already over drop off even if the last update is older (scheduled runs can be hours late):
   // finished games live in the Results tab.
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date());
-  const matches = data.matches.map(rescore).filter(m => !hidden.has(m.competition) && m.day >= today);
+  const liveMode = sortBy === "live";
+  const matches = data.matches.map(rescore).filter(m => !hidden.has(m.competition) && m.day >= today && (!liveMode || isLiveNow(m)));
   const byDay = new Map();
   for (const m of matches) {
-    if (!byDay.has(m.day)) byDay.set(m.day, []);
-    byDay.get(m.day).push(m);
+    const key = liveMode ? "live" : m.day;   // Live now is one list, whatever the day
+    if (!byDay.has(key)) byDay.set(key, []);
+    byDay.get(key).push(m);
   }
   const root = document.getElementById("days");
   root.replaceChildren();
   if (!matches.length) {
-    root.append(el("p", { class: "empty" }, data.matches.some(m => m.day >= today)
+    root.append(el("p", { class: "empty" }, liveMode ? "No matches are live right now. Matches show up here from kickoff." : data.matches.some(m => m.day >= today)
       ? "No matches for these filters this week."
       : `No matches in the next ${data.window_days} days in these competitions.`));
     return;
@@ -585,7 +604,7 @@ function render() {
     const list = byDay.get(day).sort(sortBy === "time"
       ? (a, b) => a.kickoff_paris.localeCompare(b.kickoff_paris) || (b.score - a.score)
       : (a, b) => (b.must - a.must) || (b.fav - a.fav) || (b.score - a.score) || a.kickoff_paris.localeCompare(b.kickoff_paris));
-    root.append(el("section", { class: "day" }, el("h2", {}, dayLabel(day), el("span", { class: "count" }, dayNote(day, list.length))), list.map(card)));
+    root.append(el("section", { class: "day" }, el("h2", {}, liveMode ? "Live now" : dayLabel(day), el("span", { class: "count" }, liveMode ? `${list.length} ${list.length === 1 ? "match" : "matches"}` : dayNote(day, list.length))), list.map(card)));
   }
   const n = favourites.size + data.favourites.length;
   document.getElementById("fav-count").textContent = n ? `(${n})` : "";
@@ -599,6 +618,7 @@ const SPOILER_KEY = "mr.hideScores";
 const PAGE = 60;
 let view = load(VIEW_KEY, "week");
 const SORT_KEY = "mr.sort";
+const isLiveNow = m => !!m.espn && live.get(m.espn.id)?.state === "in";
 let sortBy = load(SORT_KEY, "score");  // "score" (best first) or "time" (kickoff order)
 let results = null;
 let shown = PAGE;
@@ -705,7 +725,8 @@ function setupTabs() {
   const sorts = document.querySelectorAll(".sort button");
   const paintSort = () => sorts.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.sort === sortBy)));
   paintSort();
-  sorts.forEach(b => b.addEventListener("click", () => { sortBy = b.dataset.sort; save(SORT_KEY, sortBy); paintSort(); render(); }));
+  // "Live now" is a view of the moment, so it is not remembered for the next visit.
+  sorts.forEach(b => b.addEventListener("click", () => { sortBy = b.dataset.sort; if (sortBy !== "live") save(SORT_KEY, sortBy); paintSort(); render(); }));
   const search = document.getElementById("search");
   search.addEventListener("input", () => { shown = PAGE; renderResults(); });
   const spoiler = document.getElementById("hide-scores");

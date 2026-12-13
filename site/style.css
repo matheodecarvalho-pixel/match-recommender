@@ -655,3 +655,11 @@ body { scrollbar-color: var(--line) var(--bg); }
 /* Live scores on NBA and NFL cards */
 .live-sit { color: var(--muted); font-size: 0.78rem; }
 .live { flex-wrap: wrap; }
+
+/* Live now segment in the sort pill */
+.sort button[data-sort="live"] { display: inline-flex; align-items: center; gap: 6px; }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); flex: none; }
+.has-live .live-dot { background: var(--live); animation: pulse 2s ease-in-out infinite; }
+.live-n { min-width: 1.3em; padding: 0 5px; border-radius: 999px; background: var(--live); color: var(--night); font-size: 0.72rem; font-weight: 700; line-height: 1.5; text-align: center; }
+.sort button[aria-pressed="true"] .live-dot { background: var(--live); }
+@media (prefers-reduced-motion: reduce) { .has-live .live-dot { animation: none; } }

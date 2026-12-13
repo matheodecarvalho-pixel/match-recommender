@@ -58,6 +58,16 @@
   }
   const paintAll = () => cards().forEach(paint);
 
+  // Which games are on now, for the Live now button and list.
+  let sig = "";
+  window.EyeballLive = { isLive: id => info.get(String(id))?.state === "in" };
+  function announce() {
+    const ids = [...info].filter(([, v]) => v.state === "in").map(([k]) => k).sort();
+    if (ids.join() === sig) return;
+    sig = ids.join();
+    document.dispatchEvent(new CustomEvent("eyeball:live", { detail: { count: ids.length } }));
+  }
+
   let timer = null, started = false;
   const later = ms => { clearTimeout(timer); timer = setTimeout(poll, ms); };
 
@@ -72,6 +82,7 @@
       } catch { /* offline or feed down: keep what we last saw */ }
     }));
     if (asked.length) paintAll();
+    announce();
     later(POLL_MS);
   }
 
