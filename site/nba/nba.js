@@ -106,6 +106,10 @@ function render() {
   const list = data.matches.filter(m => !liveMode || (window.EyeballLive && window.EyeballLive.isLive(m.id)));
   if (!list.length) { root.append(el("p", { class: "empty" }, liveMode ? "No games are live right now. Games show up here from tip-off." : "No NBA games in the next 7 days.")); return; }
   const days = liveMode ? ["live"] : [...new Set(list.map(m => m.day))].sort();
+  if (!liveMode && window.eyeballReel) {
+    const top = list.filter(m => m.must_watch).sort((a, b) => shown(b) - shown(a)).slice(0, 8);
+    if (top.length >= 2) root.append(window.eyeballReel("Must-watch this week", `${top.length} games`, top.map(card)));
+  }
   for (const d of days) {
     const ms = liveMode ? list : list.filter(m => m.day === d);
     ms.sort(sortBy === "time" ? (a, b) => a.kickoff_paris.localeCompare(b.kickoff_paris)
