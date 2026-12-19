@@ -661,3 +661,8 @@ body { scrollbar-color: var(--line) var(--bg); }
 #best { width: min(480px, calc(100vw - 24px)); }
 #best-body .card { margin: 0; }
 @media (hover: hover) and (pointer: fine) { .best-btn:hover { border-color: var(--ink); } }
+
+/* Genie scroll (genie.js): cards pinch slightly while the page moves. Only the `scale` property, only while scrolling. */
+.genie-on .card { scale: calc(1 - var(--gp, 0) * 0.05) calc(1 + var(--gp, 0) * 0.025); transform-origin: 50% var(--gy, 50%); }
+.genie-on dialog .card { scale: none; }
+@media (prefers-reduced-motion: reduce) { .genie-on .card { scale: none; } }
