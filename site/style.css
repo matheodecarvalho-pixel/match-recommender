@@ -490,7 +490,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
   border-radius: 20px; margin-bottom: 12px;
   transition: transform 0.16s var(--ease-out), border-color 0.2s;
 }
-.card:has(> button:active) { transform: scale(0.985); }
+.card:has(> button:active) { scale: 0.985; }
 .card > button { padding: 16px 16px 18px; gap: 6px 12px; transition: background-color 0.15s; }
 .card > button:active { background: color-mix(in srgb, var(--ink) 4%, transparent); }
 .card > button:focus-visible { border-radius: 20px; }
@@ -603,7 +603,8 @@ body { scrollbar-color: var(--line) var(--bg); }
   .breakdown .fill, .breakdown .pts.on-fill { animation: none; }
   .breakdown, .centre, .watch-detail { animation: fade 0.2s ease both; }
   .card, .facts a, .primary, .secondary, .tool, .chip, .sort button, .filter-btn, .feed-btn, .answer, .tabs button, .socials a, .more { transition: none; }
-  .card:has(> button:active), .primary:active, .secondary:active, .tool:active, .chip:active, .sort button:active, .filter-btn:active, .feed-btn:active, .answer:active, .tabs button:active, .socials a:active, .more:active, .facts a:active { transform: none; }
+  .card:has(> button:active) { scale: none; }
+  .primary:active, .secondary:active, .tool:active, .chip:active, .sort button:active, .filter-btn:active, .feed-btn:active, .answer:active, .tabs button:active, .socials a:active, .more:active, .facts a:active { transform: none; }
 }
 .day h2 .count { white-space: nowrap; flex: none; }
 
@@ -663,6 +664,46 @@ body { scrollbar-color: var(--line) var(--bg); }
 @media (hover: hover) and (pointer: fine) { .best-btn:hover { border-color: var(--ink); } }
 
 /* Genie scroll (genie.js): cards pinch slightly while the page moves. Only the `scale` property, only while scrolling. */
-.genie-on .card { scale: calc(1 - var(--gp, 0) * 0.05) calc(1 + var(--gp, 0) * 0.025); transform-origin: 50% var(--gy, 50%); }
+.genie-on .card { scale: calc(1 - var(--gp, 0) * 0.09) calc(1 + var(--gp, 0) * 0.045); transform-origin: 50% var(--gy, 50%); }
 .genie-on dialog .card { scale: none; }
 @media (prefers-reduced-motion: reduce) { .genie-on .card { scale: none; } }
+
+/* 3D tilt on scroll: a card leans back as it enters and leaves the screen, flat in between. Needs scroll-driven animations;
+   without them the cards simply stay flat. Uses `transform`, so the press effect above uses `scale` instead. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .day > .card { animation: tilt linear both; animation-timeline: view(); }
+    dialog .card { animation: none; }
+  }
+}
+@keyframes tilt {
+  0%   { transform: perspective(700px) rotateX(20deg) translateY(8px); opacity: 0.35; }
+  16%  { transform: perspective(700px) rotateX(0deg); opacity: 1; }
+  84%  { transform: perspective(700px) rotateX(0deg); opacity: 1; }
+  100% { transform: perspective(700px) rotateX(-20deg) translateY(-8px); opacity: 0.35; }
+}
+
+/* Must-watch reel: swipe sideways; cards curve around a drum where scroll-driven animations exist. */
+.reel-track {
+  display: flex; gap: 12px; overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scrollbar-width: none;
+  padding: 14px calc((100% - min(78vw, 340px)) / 2) 18px; margin: 0 -2px;
+  perspective: 900px;
+}
+.reel-track::-webkit-scrollbar { display: none; }
+.reel-track:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 14px; }
+.reel-item { flex: 0 0 min(78vw, 340px); scroll-snap-align: center; align-self: flex-start; }
+.reel-item .card { margin-bottom: 0; }
+@supports (animation-timeline: view(inline)) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reel-item { animation: drum linear both; animation-timeline: view(inline); }
+  }
+}
+@keyframes drum {
+  0%   { transform: translateZ(-160px) rotateY(-48deg) scale(0.9); opacity: 0.45; }
+  50%  { transform: none; opacity: 1; }
+  100% { transform: translateZ(-160px) rotateY(48deg) scale(0.9); opacity: 0.45; }
+}
+
+/* The tilt and the drum can reach a few pixels past the screen edge: never let that make the page scroll sideways. */
+main.wrap { overflow-x: clip; }
