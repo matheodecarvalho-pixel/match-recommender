@@ -600,10 +600,12 @@ function render() {
       : `No matches in the next ${data.window_days} days in these competitions.`));
     return;
   }
-  // Must-watch reel above the days: the week's best cards in one swipeable row (needs 2 or more).
+  // Reel above the days: the week's must-watch cards in one swipeable row; with fewer than 2, the 5 best-scoring matches instead.
   if (!liveMode && window.eyeballReel) {
-    const top = matches.filter(m => m.must).sort((a, b) => b.score - a.score).slice(0, 8);
-    if (top.length >= 2) root.append(window.eyeballReel("Must-watch this week", `${top.length} matches`, top.map(card)));
+    const byScore = [...matches].sort((a, b) => b.score - a.score);
+    const must = byScore.filter(m => m.must).slice(0, 8);
+    const top = must.length >= 2 ? must : byScore.slice(0, 5);
+    if (top.length >= 2) root.append(window.eyeballReel(must.length >= 2 ? "Must-watch this week" : "Best this week", `${top.length} matches`, top.map(card)));
   }
   for (const day of [...byDay.keys()].sort()) {
     // Best first: must-watch, then favourites, then score. By kickoff: the day in time order.

@@ -106,9 +106,12 @@ function render() {
   const list = data.matches.filter(m => !liveMode || (window.EyeballLive && window.EyeballLive.isLive(m.id)));
   if (!list.length) { root.append(el("p", { class: "empty" }, liveMode ? "No games are live right now. Games show up here from tip-off." : "No NBA games in the next 7 days.")); return; }
   const days = liveMode ? ["live"] : [...new Set(list.map(m => m.day))].sort();
+  // Reel above the days: the week's must-watch games in one swipeable row; with fewer than 2, the 5 best-scoring games instead.
   if (!liveMode && window.eyeballReel) {
-    const top = list.filter(m => m.must_watch).sort((a, b) => shown(b) - shown(a)).slice(0, 8);
-    if (top.length >= 2) root.append(window.eyeballReel("Must-watch this week", `${top.length} games`, top.map(card)));
+    const byScore = [...list].sort((a, b) => shown(b) - shown(a));
+    const must = byScore.filter(m => m.must_watch).slice(0, 8);
+    const top = must.length >= 2 ? must : byScore.slice(0, 5);
+    if (top.length >= 2) root.append(window.eyeballReel(must.length >= 2 ? "Must-watch this week" : "Best this week", `${top.length} games`, top.map(card)));
   }
   for (const d of days) {
     const ms = liveMode ? list : list.filter(m => m.day === d);
