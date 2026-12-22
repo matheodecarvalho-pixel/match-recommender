@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:42:25.512537+01:00",
+ "generated_at": "2026-12-22T11:33:19.104647+01:00",
  "window_days": 7,
  "favourites": [],
  "favourite_boost": 0,
@@ -23,156 +23,6 @@
   "closeness": 5
  },
  "matches": [
-  {
-   "id": "fd-560701",
-   "competition": "Premier League",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-21T21:00:00+01:00",
-   "day": "2026-12-21",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "score": 78,
-   "base": 71.3,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": true,
-   "story": "Heavyweights: #22 v #12 in the UEFA rankings · 4.3 goals per game lately · Wins in last 5: 2 v 2",
-   "story_sides": {
-    "home": [
-     "#22 in the UEFA rankings",
-     "4.4 goals per game lately",
-     "Emiliano Martínez faces his former club"
-    ],
-    "away": [
-     "#12 in the UEFA rankings",
-     "4.2 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.533,
-     "points": 13.3,
-     "kind": "form",
-     "reason": "Wins in last 5: 2 v 2"
-    },
-    "stakes": {
-     "value": 0.418,
-     "points": 8.4,
-     "kind": "stakes_europe"
-    },
-    "entertainment": {
-     "value": 1.0,
-     "points": 15.0,
-     "kind": "entertainment",
-     "reason": "4.3 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.884,
-     "points": 4.4,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 1.0,
-     "points": 10.0,
-     "kind": "revenge",
-     "reason": "Emiliano Martínez faces his former club"
-    },
-    "big_match": {
-     "value": 0.844,
-     "points": 16.9,
-     "kind": "big_match",
-     "reason": "Heavyweights: #22 v #12 in the UEFA rankings"
-    },
-    "par": {
-     "value": 0.333,
-     "points": 3.3,
-     "kind": "par_under",
-     "reason": "Aston Villa usually finish 7th: under par"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Chelsea": 9,
-    "Aston Villa": 11
-   },
-   "forms": {
-    "Chelsea": [
-     [
-      "L",
-      "1-4",
-      "Leeds United"
-     ],
-     [
-      "L",
-      "2-3",
-      "Nottingham Forest"
-     ],
-     [
-      "W",
-      "2-1",
-      "Crystal Palace"
-     ],
-     [
-      "W",
-      "3-0",
-      "Liverpool"
-     ],
-     [
-      "D",
-      "3-3",
-      "Manchester City"
-     ]
-    ],
-    "Aston Villa": [
-     [
-      "D",
-      "2-2",
-      "Ipswich Town"
-     ],
-     [
-      "W",
-      "2-1",
-      "Everton"
-     ],
-     [
-      "D",
-      "3-3",
-      "Crystal Palace"
-     ],
-     [
-      "D",
-      "1-1",
-      "Paris Saint-Germain"
-     ],
-     [
-      "W",
-      "6-0",
-      "Coventry City"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401879202",
-    "league": "eng.1",
-    "teams": [
-     "363",
-     "362"
-    ],
-    "us_tv": [
-     "USA Net",
-     "Universo"
-    ]
-   }
-  },
   {
    "id": "fd-560704",
    "competition": "Premier League",
@@ -207,7 +57,7 @@
      "points": 11.7
     },
     "stakes": {
-     "value": 0.418,
+     "value": 0.421,
      "points": 8.4,
      "kind": "stakes_title"
     },
@@ -314,6 +164,150 @@
    }
   },
   {
+   "id": "fd-560702",
+   "competition": "Premier League",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-26T13:30:00+01:00",
+   "day": "2026-12-26",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "score": 69,
+   "base": 63.9,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Both teams in form · Fight for Europe · 3.0 goals per game lately",
+   "story_sides": {
+    "home": [
+     "3.8 goals per game lately"
+    ],
+    "away": [
+     "2.2 goals per game lately",
+     "Usually finish 17th: punching above their weight"
+    ],
+    "both": [
+     "Fight for Europe"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.85,
+     "points": 21.3,
+     "kind": "both_in_form",
+     "reason": "Both teams in form"
+    },
+    "stakes": {
+     "value": 0.842,
+     "points": 16.8,
+     "kind": "stakes_europe",
+     "reason": "Fight for Europe"
+    },
+    "entertainment": {
+     "value": 0.75,
+     "points": 11.2,
+     "kind": "entertainment",
+     "reason": "3.0 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.91,
+     "points": 4.6,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "par_over",
+     "reason": "Leeds United usually finish 17th: punching above their weight"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Aston Villa": 7,
+    "Leeds United": 5
+   },
+   "forms": {
+    "Aston Villa": [
+     [
+      "W",
+      "2-1",
+      "Everton"
+     ],
+     [
+      "D",
+      "3-3",
+      "Crystal Palace"
+     ],
+     [
+      "D",
+      "1-1",
+      "Paris Saint-Germain"
+     ],
+     [
+      "W",
+      "6-0",
+      "Coventry City"
+     ],
+     [
+      "W",
+      "2-0",
+      "Chelsea"
+     ]
+    ],
+    "Leeds United": [
+     [
+      "W",
+      "3-0",
+      "Coventry City"
+     ],
+     [
+      "L",
+      "0-2",
+      "Manchester City"
+     ],
+     [
+      "W",
+      "2-1",
+      "Ipswich Town"
+     ],
+     [
+      "D",
+      "0-0",
+      "Liverpool"
+     ],
+     [
+      "W",
+      "3-0",
+      "Fulham"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401878737",
+    "league": "eng.1",
+    "teams": [
+     "362",
+     "357"
+    ],
+    "us_tv": []
+   }
+  },
+  {
    "id": "fd-560707",
    "competition": "Premier League",
    "stage": "REGULAR_SEASON",
@@ -322,7 +316,7 @@
    "home": "Newcastle United",
    "away": "Manchester City",
    "score": 66,
-   "base": 60.6,
+   "base": 60.4,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -350,7 +344,7 @@
      "reason": "Wins in last 5: 4 v 2"
     },
     "stakes": {
-     "value": 0.418,
+     "value": 0.421,
      "points": 8.4,
      "kind": "stakes_title"
     },
@@ -365,8 +359,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.735,
-     "points": 3.7,
+     "value": 0.704,
+     "points": 3.5,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -387,7 +381,7 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Newcastle United": 7,
+    "Newcastle United": 8,
     "Manchester City": 2
    },
    "forms": {
@@ -489,7 +483,7 @@
      "points": 10.8
     },
     "stakes": {
-     "value": 0.418,
+     "value": 0.421,
      "points": 8.4,
      "kind": "stakes_relegation"
     },
@@ -594,187 +588,42 @@
    }
   },
   {
-   "id": "fd-564788",
-   "competition": "La Liga",
+   "id": "fd-567394",
+   "competition": "Primeira Liga",
    "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-21T21:00:00+01:00",
-   "day": "2026-12-21",
-   "home": "Athletic Club",
-   "away": "Real Betis",
-   "score": 54,
-   "base": 50.1,
+   "kickoff_paris": "2026-12-28T21:45:00+01:00",
+   "day": "2026-12-28",
+   "home": "Porto",
+   "away": "Nacional",
+   "score": 50,
+   "base": 46.3,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Wins in last 5: 2 v 2 · 3.3 goals per game lately · Evenly matched",
-   "story_sides": {
-    "home": [
-     "3.4 goals per game lately"
-    ],
-    "away": [
-     "3.2 goals per game lately"
-    ],
-    "both": [
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.533,
-     "points": 13.3,
-     "kind": "form",
-     "reason": "Wins in last 5: 2 v 2"
-    },
-    "stakes": {
-     "value": 0.45,
-     "points": 9.0,
-     "kind": "stakes_europe"
-    },
-    "entertainment": {
-     "value": 0.825,
-     "points": 12.4,
-     "kind": "entertainment",
-     "reason": "3.3 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.874,
-     "points": 4.4,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.552,
-     "points": 11.0
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Athletic Club": 8,
-    "Real Betis": 4
-   },
-   "forms": {
-    "Athletic Club": [
-     [
-      "L",
-      "0-1",
-      "Espanyol"
-     ],
-     [
-      "W",
-      "4-3",
-      "Málaga"
-     ],
-     [
-      "D",
-      "1-1",
-      "Real Madrid"
-     ],
-     [
-      "W",
-      "5-0",
-      "Rayo Vallecano"
-     ],
-     [
-      "D",
-      "1-1",
-      "Deportivo La Coruña"
-     ]
-    ],
-    "Real Betis": [
-     [
-      "W",
-      "2-0",
-      "Sl. Bratislava"
-     ],
-     [
-      "L",
-      "0-1",
-      "Rayo Vallecano"
-     ],
-     [
-      "W",
-      "6-5",
-      "Atlético Madrid"
-     ],
-     [
-      "D",
-      "0-0",
-      "Como"
-     ],
-     [
-      "D",
-      "1-1",
-      "Racing Santander"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401882765",
-    "league": "esp.1",
-    "teams": [
-     "93",
-     "244"
-    ],
-    "us_tv": [
-     "ESPN+"
-    ]
-   }
-  },
-  {
-   "id": "fd-560702",
-   "competition": "Premier League",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-26T13:30:00+01:00",
-   "day": "2026-12-26",
-   "home": "Aston Villa",
-   "away": "Leeds United",
-   "score": 54,
-   "base": 50.1,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Wins in last 5: 2 v 3 · 3.2 goals per game lately · Leeds United usually finish 17th: punching above their weight",
+   "story": "Both teams in form · 3.2 goals per game lately",
    "story_sides": {
     "home": [
      "4.2 goals per game lately"
     ],
     "away": [
-     "2.2 goals per game lately",
-     "Usually finish 17th: punching above their weight"
+     "2.2 goals per game lately"
     ],
-    "both": [
-     "Evenly matched"
-    ]
+    "both": []
    },
    "breakdown": {
     "form": {
-     "value": 0.633,
-     "points": 15.8,
-     "kind": "form",
-     "reason": "Wins in last 5: 2 v 3"
+     "value": 0.917,
+     "points": 22.9,
+     "kind": "both_in_form",
+     "reason": "Both teams in form"
     },
     "stakes": {
-     "value": 0.418,
-     "points": 8.4,
-     "kind": "stakes_europe"
+     "value": 0.431,
+     "points": 8.6,
+     "kind": "stakes_title"
     },
     "entertainment": {
      "value": 0.8,
@@ -787,10 +636,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.784,
-     "points": 3.9,
-     "kind": "closeness",
-     "reason": "Evenly matched"
+     "value": 0.567,
+     "points": 2.8
     },
     "revenge": {
      "value": 0.0,
@@ -801,79 +648,77 @@
      "points": 0.0
     },
     "par": {
-     "value": 1.0,
-     "points": 10.0,
-     "kind": "par_over",
-     "reason": "Leeds United usually finish 17th: punching above their weight"
+     "value": 0.0,
+     "points": 0.0
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Aston Villa": 11,
-    "Leeds United": 5
+    "Porto": 1,
+    "Nacional": 11
    },
    "forms": {
-    "Aston Villa": [
+    "Porto": [
+     [
+      "W",
+      "2-0",
+      "Sporting CP"
+     ],
      [
       "D",
       "2-2",
-      "Ipswich Town"
+      "Santa Clara"
      ],
      [
       "W",
       "2-1",
-      "Everton"
-     ],
-     [
-      "D",
-      "3-3",
-      "Crystal Palace"
-     ],
-     [
-      "D",
-      "1-1",
-      "Paris Saint-Germain"
-     ],
-     [
-      "W",
-      "6-0",
-      "Coventry City"
-     ]
-    ],
-    "Leeds United": [
-     [
-      "W",
-      "3-0",
-      "Coventry City"
-     ],
-     [
-      "L",
-      "0-2",
-      "Manchester City"
-     ],
-     [
-      "W",
-      "2-1",
-      "Ipswich Town"
-     ],
-     [
-      "D",
-      "0-0",
       "Liverpool"
      ],
      [
       "W",
-      "3-0",
-      "Fulham"
+      "3-2",
+      "Amadora"
+     ],
+     [
+      "W",
+      "4-3",
+      "Famalicão"
+     ]
+    ],
+    "Nacional": [
+     [
+      "W",
+      "1-0",
+      "Acad. Viseu"
+     ],
+     [
+      "W",
+      "2-1",
+      "Marítimo"
+     ],
+     [
+      "L",
+      "0-4",
+      "Benfica"
+     ],
+     [
+      "W",
+      "1-0",
+      "Casa Pia"
+     ],
+     [
+      "D",
+      "1-1",
+      "Moreirense"
      ]
     ]
    },
    "espn": {
-    "id": "401878737",
-    "league": "eng.1",
+    "id": "401885352",
+    "league": "por.1",
     "teams": [
-     "362",
-     "357"
+     "437",
+     "3472"
     ],
     "us_tv": []
    }
@@ -886,8 +731,8 @@
    "day": "2026-12-22",
    "home": "Braga",
    "away": "Acad. Viseu",
-   "score": 48,
-   "base": 44.6,
+   "score": 49,
+   "base": 44.9,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -913,8 +758,8 @@
      "points": 9.2
     },
     "stakes": {
-     "value": 0.85,
-     "points": 17.0,
+     "value": 0.863,
+     "points": 17.3,
      "kind": "stakes_europe",
      "reason": "Fight for Europe"
     },
@@ -1020,416 +865,143 @@
    }
   },
   {
-   "id": "fd-560709",
-   "competition": "Premier League",
+   "id": "fd-567398",
+   "competition": "Primeira Liga",
    "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-26T16:00:00+01:00",
-   "day": "2026-12-26",
-   "home": "Tottenham Hotspur",
-   "away": "AFC Bournemouth",
-   "score": 47,
-   "base": 43.4,
+   "kickoff_paris": "2026-12-28T19:45:00+01:00",
+   "day": "2026-12-28",
+   "home": "Gil Vicente",
+   "away": "Arouca",
+   "score": 49,
+   "base": 45.4,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Marcos Senesi faces his former club · 2.5 goals per game lately · Evenly matched",
+   "story": "Fight for Europe · 2.4 goals per game lately · Gil Vicente usually finish 10th: punching above their weight",
    "story_sides": {
     "home": [
-     "Marcos Senesi faces his former club",
-     "2.2 goals per game lately"
+     "2.8 goals per game lately",
+     "Usually finish 10th: punching above their weight"
     ],
     "away": [
-     "2.8 goals per game lately"
+     "2.0 goals per game lately"
     ],
     "both": [
-     "Evenly matched"
+     "Fight for Europe"
     ]
    },
    "breakdown": {
     "form": {
-     "value": 0.233,
-     "points": 5.8
+     "value": 0.4,
+     "points": 10.0
     },
     "stakes": {
-     "value": 0.418,
-     "points": 8.4,
-     "kind": "stakes_europe"
+     "value": 0.863,
+     "points": 17.3,
+     "kind": "stakes_europe",
+     "reason": "Fight for Europe"
     },
     "entertainment": {
-     "value": 0.625,
-     "points": 9.4,
+     "value": 0.6,
+     "points": 9.0,
      "kind": "entertainment",
-     "reason": "2.5 goals per game lately"
+     "reason": "2.4 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.857,
-     "points": 4.3,
+     "value": 0.805,
+     "points": 4.0,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
     "revenge": {
-     "value": 1.0,
-     "points": 10.0,
-     "kind": "revenge",
-     "reason": "Marcos Senesi faces his former club"
-    },
-    "big_match": {
-     "value": 0.277,
-     "points": 5.5
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Tottenham Hotspur": 12,
-    "AFC Bournemouth": 10
-   },
-   "forms": {
-    "Tottenham Hotspur": [
-     [
-      "W",
-      "2-0",
-      "Sunderland"
-     ],
-     [
-      "D",
-      "1-1",
-      "Fulham"
-     ],
-     [
-      "D",
-      "1-1",
-      "Arsenal"
-     ],
-     [
-      "L",
-      "0-2",
-      "Hull City"
-     ],
-     [
-      "L",
-      "1-2",
-      "Liverpool"
-     ]
-    ],
-    "AFC Bournemouth": [
-     [
-      "D",
-      "0-0",
-      "Brighton & Hove Albion"
-     ],
-     [
-      "L",
-      "0-2",
-      "Hull City"
-     ],
-     [
-      "L",
-      "2-3",
-      "Viktoria Plzen"
-     ],
-     [
-      "L",
-      "1-4",
-      "Arsenal"
-     ],
-     [
-      "D",
-      "1-1",
-      "Coventry City"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401878731",
-    "league": "eng.1",
-    "teams": [
-     "367",
-     "349"
-    ],
-    "us_tv": []
-   }
-  },
-  {
-   "id": "fd-567383",
-   "competition": "Primeira Liga",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-21T19:45:00+01:00",
-   "day": "2026-12-21",
-   "home": "Rio Ave",
-   "away": "Benfica",
-   "score": 44,
-   "base": 40.1,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Wins in last 5: 1 v 4 · 3.5 goals per game lately",
-   "story_sides": {
-    "home": [
-     "2.2 goals per game lately"
-    ],
-    "away": [
-     "4.8 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.567,
-     "points": 14.2,
-     "kind": "form",
-     "reason": "Wins in last 5: 1 v 4"
-    },
-    "stakes": {
-     "value": 0.425,
-     "points": 8.5,
-     "kind": "stakes_title"
-    },
-    "entertainment": {
-     "value": 0.875,
-     "points": 13.1,
-     "kind": "entertainment",
-     "reason": "3.5 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.355,
-     "points": 1.8
-    },
-    "revenge": {
      "value": 0.0,
      "points": 0.0
     },
     "big_match": {
-     "value": 0.0,
-     "points": 0.0
+     "value": 0.022,
+     "points": 0.4
     },
     "par": {
-     "value": 0.25,
-     "points": 2.5,
-     "kind": "par_under"
+     "value": 0.467,
+     "points": 4.7,
+     "kind": "par_over",
+     "reason": "Gil Vicente usually finish 10th: punching above their weight"
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Rio Ave": 15,
-    "Benfica": 2
+    "Gil Vicente": 5,
+    "Arouca": 6
    },
    "forms": {
-    "Rio Ave": [
-     [
-      "L",
-      "1-2",
-      "Acad. Viseu"
-     ],
-     [
-      "L",
-      "0-1",
-      "Braga"
-     ],
-     [
-      "D",
-      "0-0",
-      "Arouca"
-     ],
-     [
-      "D",
-      "2-2",
-      "Casa Pia"
-     ],
+    "Gil Vicente": [
      [
       "W",
       "2-1",
-      "Marítimo"
-     ]
-    ],
-    "Benfica": [
-     [
-      "L",
-      "0-4",
-      "Viktoria Plzen"
-     ],
-     [
-      "W",
-      "4-0",
-      "Famalicão"
-     ],
-     [
-      "W",
-      "4-0",
-      "Nacional"
-     ],
-     [
-      "W",
-      "6-1",
-      "OFI Crete"
-     ],
-     [
-      "W",
-      "3-2",
-      "Braga"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401885360",
-    "league": "por.1",
-    "teams": [
-     "3822",
-     "1929"
-    ],
-    "us_tv": []
-   }
-  },
-  {
-   "id": "fd-567387",
-   "competition": "Primeira Liga",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-21T21:45:00+01:00",
-   "day": "2026-12-21",
-   "home": "Famalicão",
-   "away": "Porto",
-   "score": 44,
-   "base": 40.7,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Wins in last 5: 2 v 4 · 3.1 goals per game lately",
-   "story_sides": {
-    "home": [
-     "3.2 goals per game lately"
-    ],
-    "away": [
-     "3.0 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.667,
-     "points": 16.7,
-     "kind": "form",
-     "reason": "Wins in last 5: 2 v 4"
-    },
-    "stakes": {
-     "value": 0.425,
-     "points": 8.5,
-     "kind": "stakes_title"
-    },
-    "entertainment": {
-     "value": 0.775,
-     "points": 11.6,
-     "kind": "entertainment",
-     "reason": "3.1 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.522,
-     "points": 2.6
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.133,
-     "points": 1.3,
-     "kind": "par_under"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Famalicão": 10,
-    "Porto": 1
-   },
-   "forms": {
-    "Famalicão": [
-     [
-      "L",
-      "0-3",
-      "Braga"
-     ],
-     [
-      "W",
-      "1-0",
-      "Arouca"
-     ],
-     [
-      "L",
-      "0-4",
-      "Benfica"
-     ],
-     [
-      "W",
-      "3-1",
-      "Acad. Viseu"
-     ],
-     [
-      "D",
-      "2-2",
-      "Moreirense"
-     ]
-    ],
-    "Porto": [
-     [
-      "W",
-      "1-0",
-      "Feyenoord"
-     ],
-     [
-      "W",
-      "2-0",
-      "Sporting CP"
-     ],
-     [
-      "D",
-      "2-2",
       "Santa Clara"
      ],
      [
       "W",
-      "2-1",
-      "Liverpool"
+      "4-1",
+      "Estoril Praia"
+     ],
+     [
+      "L",
+      "0-1",
+      "Amadora"
+     ],
+     [
+      "L",
+      "0-4",
+      "Sporting CP"
      ],
      [
       "W",
-      "3-2",
-      "Amadora"
+      "1-0",
+      "Alverca"
+     ]
+    ],
+    "Arouca": [
+     [
+      "L",
+      "0-1",
+      "Famalicão"
+     ],
+     [
+      "D",
+      "0-0",
+      "Rio Ave"
+     ],
+     [
+      "L",
+      "2-3",
+      "Braga"
+     ],
+     [
+      "D",
+      "1-1",
+      "Acad. Viseu"
+     ],
+     [
+      "D",
+      "1-1",
+      "Casa Pia"
      ]
     ]
    },
    "espn": {
-    "id": "401885362",
+    "id": "401885355",
     "league": "por.1",
     "teams": [
-     "12698",
-     "437"
+     "3699",
+     "15784"
     ],
     "us_tv": []
    }
@@ -1442,19 +1014,19 @@
    "day": "2026-12-22",
    "home": "Sporting CP",
    "away": "Estoril Praia",
-   "score": 42,
-   "base": 38.2,
+   "score": 45,
+   "base": 41.6,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "3.0 goals per game lately · Sporting CP 10 pts off the top: under par",
+   "story": "3.0 goals per game lately · Sporting CP 13 pts off the top: under par",
    "story_sides": {
     "home": [
      "3.0 goals per game lately",
-     "10 pts off the top: under par"
+     "13 pts off the top: under par"
     ],
     "away": [
      "3.0 goals per game lately"
@@ -1467,8 +1039,8 @@
      "points": 10.0
     },
     "stakes": {
-     "value": 0.425,
-     "points": 8.5,
+     "value": 0.431,
+     "points": 8.6,
      "kind": "stakes_relegation"
     },
     "entertainment": {
@@ -1494,10 +1066,10 @@
      "points": 0.0
     },
     "par": {
-     "value": 0.667,
-     "points": 6.7,
+     "value": 1.0,
+     "points": 10.0,
      "kind": "giant_gap",
-     "reason": "Sporting CP 10 pts off the top: under par"
+     "reason": "Sporting CP 13 pts off the top: under par"
     }
    },
    "tier1_rivalry": false,
@@ -1580,7 +1152,7 @@
    "home": "Santa Clara",
    "away": "Amadora",
    "score": 42,
-   "base": 38.4,
+   "base": 38.5,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -1604,8 +1176,8 @@
      "points": 8.3
     },
     "stakes": {
-     "value": 0.425,
-     "points": 8.5,
+     "value": 0.431,
+     "points": 8.6,
      "kind": "stakes_europe"
     },
     "entertainment": {
@@ -1709,6 +1281,145 @@
    }
   },
   {
+   "id": "fd-560706",
+   "competition": "Premier League",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-27T15:00:00+01:00",
+   "day": "2026-12-27",
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "score": 40,
+   "base": 36.6,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "3.6 goals per game lately · Evenly matched",
+   "story_sides": {
+    "home": [
+     "3.4 goals per game lately"
+    ],
+    "away": [
+     "3.8 goals per game lately"
+    ],
+    "both": [
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.367,
+     "points": 9.2
+    },
+    "stakes": {
+     "value": 0.421,
+     "points": 8.4,
+     "kind": "stakes_europe"
+    },
+    "entertainment": {
+     "value": 0.9,
+     "points": 13.5,
+     "kind": "entertainment",
+     "reason": "3.6 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.762,
+     "points": 3.8,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.167,
+     "points": 1.7,
+     "kind": "par_under"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Coventry City": 15,
+    "Chelsea": 10
+   },
+   "forms": {
+    "Coventry City": [
+     [
+      "L",
+      "0-3",
+      "Leeds United"
+     ],
+     [
+      "W",
+      "2-0",
+      "Ipswich Town"
+     ],
+     [
+      "L",
+      "1-3",
+      "Manchester United"
+     ],
+     [
+      "L",
+      "0-6",
+      "Aston Villa"
+     ],
+     [
+      "D",
+      "1-1",
+      "AFC Bournemouth"
+     ]
+    ],
+    "Chelsea": [
+     [
+      "L",
+      "2-3",
+      "Nottingham Forest"
+     ],
+     [
+      "W",
+      "2-1",
+      "Crystal Palace"
+     ],
+     [
+      "W",
+      "3-0",
+      "Liverpool"
+     ],
+     [
+      "D",
+      "3-3",
+      "Manchester City"
+     ],
+     [
+      "L",
+      "0-2",
+      "Aston Villa"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401878736",
+    "league": "eng.1",
+    "teams": [
+     "388",
+     "363"
+    ],
+    "us_tv": []
+   }
+  },
+  {
    "id": "fd-560708",
    "competition": "Premier League",
    "stage": "REGULAR_SEASON",
@@ -1741,7 +1452,7 @@
      "points": 9.2
     },
     "stakes": {
-     "value": 0.418,
+     "value": 0.421,
      "points": 8.4,
      "kind": "stakes_relegation"
     },
@@ -1854,7 +1565,7 @@
    "home": "Hull City",
    "away": "Liverpool",
    "score": 39,
-   "base": 36.3,
+   "base": 36.1,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -1881,7 +1592,7 @@
      "reason": "Wins in last 5: 3 v 2"
     },
     "stakes": {
-     "value": 0.418,
+     "value": 0.421,
      "points": 8.4,
      "kind": "stakes_europe"
     },
@@ -1896,8 +1607,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.794,
-     "points": 4.0,
+     "value": 0.762,
+     "points": 3.8,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -1916,7 +1627,7 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Hull City": 8,
+    "Hull City": 9,
     "Liverpool": 4
    },
    "forms": {
@@ -1986,28 +1697,29 @@
    }
   },
   {
-   "id": "fd-560706",
+   "id": "fd-560709",
    "competition": "Premier League",
    "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-27T15:00:00+01:00",
-   "day": "2026-12-27",
-   "home": "Coventry City",
-   "away": "Chelsea",
-   "score": 39,
-   "base": 35.9,
+   "kickoff_paris": "2026-12-26T16:00:00+01:00",
+   "day": "2026-12-26",
+   "home": "Tottenham Hotspur",
+   "away": "AFC Bournemouth",
+   "score": 38,
+   "base": 35.1,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "3.9 goals per game lately · Evenly matched",
+   "story": "Marcos Senesi faces his former club · 2.5 goals per game lately · Evenly matched",
    "story_sides": {
     "home": [
-     "3.4 goals per game lately"
+     "Marcos Senesi faces his former club",
+     "2.2 goals per game lately"
     ],
     "away": [
-     "4.4 goals per game lately"
+     "2.8 goals per game lately"
     ],
     "both": [
      "Evenly matched"
@@ -2015,37 +1727,38 @@
    },
    "breakdown": {
     "form": {
-     "value": 0.367,
-     "points": 9.2
+     "value": 0.233,
+     "points": 5.8
     },
     "stakes": {
-     "value": 0.418,
-     "points": 8.4,
-     "kind": "stakes_europe"
+     "value": 0.0,
+     "points": 0.0
     },
     "entertainment": {
-     "value": 0.975,
-     "points": 14.6,
+     "value": 0.625,
+     "points": 9.4,
      "kind": "entertainment",
-     "reason": "3.9 goals per game lately"
+     "reason": "2.5 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.731,
-     "points": 3.7,
+     "value": 0.888,
+     "points": 4.4,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
     "revenge": {
-     "value": 0.0,
-     "points": 0.0
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "revenge",
+     "reason": "Marcos Senesi faces his former club"
     },
     "big_match": {
-     "value": 0.0,
-     "points": 0.0
+     "value": 0.277,
+     "points": 5.5
     },
     "par": {
      "value": 0.0,
@@ -2054,71 +1767,71 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Coventry City": 15,
-    "Chelsea": 9
+    "Tottenham Hotspur": 12,
+    "AFC Bournemouth": 11
    },
    "forms": {
-    "Coventry City": [
-     [
-      "L",
-      "0-3",
-      "Leeds United"
-     ],
+    "Tottenham Hotspur": [
      [
       "W",
       "2-0",
-      "Ipswich Town"
-     ],
-     [
-      "L",
-      "1-3",
-      "Manchester United"
-     ],
-     [
-      "L",
-      "0-6",
-      "Aston Villa"
+      "Sunderland"
      ],
      [
       "D",
       "1-1",
-      "AFC Bournemouth"
-     ]
-    ],
-    "Chelsea": [
+      "Fulham"
+     ],
+     [
+      "D",
+      "1-1",
+      "Arsenal"
+     ],
      [
       "L",
-      "1-4",
-      "Leeds United"
+      "0-2",
+      "Hull City"
+     ],
+     [
+      "L",
+      "1-2",
+      "Liverpool"
+     ]
+    ],
+    "AFC Bournemouth": [
+     [
+      "D",
+      "0-0",
+      "Brighton & Hove Albion"
+     ],
+     [
+      "L",
+      "0-2",
+      "Hull City"
      ],
      [
       "L",
       "2-3",
-      "Nottingham Forest"
+      "Viktoria Plzen"
      ],
      [
-      "W",
-      "2-1",
-      "Crystal Palace"
-     ],
-     [
-      "W",
-      "3-0",
-      "Liverpool"
+      "L",
+      "1-4",
+      "Arsenal"
      ],
      [
       "D",
-      "3-3",
-      "Manchester City"
+      "1-1",
+      "Coventry City"
      ]
     ]
    },
    "espn": {
-    "id": "401878736",
+    "id": "401878731",
     "league": "eng.1",
     "teams": [
-     "388",
-     "363"
+     "367",
+     "349"
     ],
     "us_tv": []
    }
@@ -2156,7 +1869,7 @@
      "points": 7.5
     },
     "stakes": {
-     "value": 0.418,
+     "value": 0.421,
      "points": 8.4,
      "kind": "stakes_europe"
     },
@@ -2261,6 +1974,141 @@
    }
   },
   {
+   "id": "fd-567399",
+   "competition": "Primeira Liga",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2026-12-28T19:00:00+01:00",
+   "day": "2026-12-28",
+   "home": "Marítimo",
+   "away": "Braga",
+   "score": 35,
+   "base": 32.5,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "3.4 goals per game lately",
+   "story_sides": {
+    "home": [
+     "3.0 goals per game lately"
+    ],
+    "away": [
+     "3.8 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.267,
+     "points": 6.7
+    },
+    "stakes": {
+     "value": 0.431,
+     "points": 8.6,
+     "kind": "stakes_europe"
+    },
+    "entertainment": {
+     "value": 0.85,
+     "points": 12.8,
+     "kind": "entertainment",
+     "reason": "3.4 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.487,
+     "points": 2.4
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.2,
+     "points": 2.0,
+     "kind": "par_under"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Marítimo": 17,
+    "Braga": 7
+   },
+   "forms": {
+    "Marítimo": [
+     [
+      "L",
+      "0-2",
+      "Santa Clara"
+     ],
+     [
+      "L",
+      "1-2",
+      "Nacional"
+     ],
+     [
+      "L",
+      "2-3",
+      "Sporting CP"
+     ],
+     [
+      "L",
+      "1-2",
+      "Rio Ave"
+     ],
+     [
+      "D",
+      "1-1",
+      "Amadora"
+     ]
+    ],
+    "Braga": [
+     [
+      "D",
+      "1-1",
+      "Casa Pia"
+     ],
+     [
+      "W",
+      "3-2",
+      "Arouca"
+     ],
+     [
+      "L",
+      "0-1",
+      "SK Brann"
+     ],
+     [
+      "L",
+      "2-3",
+      "Benfica"
+     ],
+     [
+      "W",
+      "4-2",
+      "Egnatia"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401885354",
+    "league": "por.1",
+    "teams": [
+     "552",
+     "2994"
+    ],
+    "us_tv": []
+   }
+  },
+  {
    "id": "fd-560705",
    "competition": "Premier League",
    "stage": "REGULAR_SEASON",
@@ -2294,7 +2142,7 @@
      "points": 5.8
     },
     "stakes": {
-     "value": 0.418,
+     "value": 0.421,
      "points": 8.4,
      "kind": "stakes_relegation"
     },
@@ -2404,38 +2252,37 @@
   "Conference League: 0 matches between 3 days ago and 10 days ahead"
  ],
  "crests": {
-  "Liverpool": "https://crests.football-data.org/64.png",
-  "Brentford": "https://crests.football-data.org/402.png",
-  "Sunderland": "https://crests.football-data.org/71.png",
-  "Fulham": "https://crests.football-data.org/63.png",
-  "Leeds United": "https://crests.football-data.org/341.png",
-  "Everton": "https://crests.football-data.org/62.png",
-  "Sporting CP": "https://crests.football-data.org/498.png",
-  "Crystal Palace": "https://crests.football-data.org/354.png",
-  "Benfica": "https://crests.football-data.org/1903.png",
-  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
   "Arsenal": "https://crests.football-data.org/57.png",
-  "Newcastle United": "https://crests.football-data.org/67.png",
-  "Manchester United": "https://crests.football-data.org/66.png",
-  "Porto": "https://crests.football-data.org/503.png",
-  "Manchester City": "https://crests.football-data.org/65.png",
-  "Amadora": "https://crests.football-data.org/9136.png",
-  "Rio Ave": "https://crests.football-data.org/496.png",
+  "Liverpool": "https://crests.football-data.org/64.png",
   "Nottingham Forest": "https://crests.football-data.org/351.png",
-  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
-  "Hull City": "https://crests.football-data.org/322.png",
+  "Brentford": "https://crests.football-data.org/402.png",
+  "Manchester City": "https://crests.football-data.org/65.png",
+  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
+  "Marítimo": "https://crests.football-data.org/5575.png",
   "Braga": "https://crests.football-data.org/5613.png",
   "Santa Clara": "https://crests.football-data.org/5530.png",
-  "Famalicão": "https://crests.football-data.org/5531.png",
+  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
   "Chelsea": "https://crests.football-data.org/61.png",
-  "Aston Villa": "https://crests.football-data.org/58.png",
-  "Athletic Club": "https://crests.football-data.org/77.png",
-  "Coventry City": "https://crests.football-data.org/1076.png",
-  "Estoril Praia": "https://crests.football-data.org/582.png",
-  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
   "Ipswich Town": "https://crests.football-data.org/349.png",
+  "Nacional": "https://crests.football-data.org/5529.png",
+  "Estoril Praia": "https://crests.football-data.org/582.png",
+  "Hull City": "https://crests.football-data.org/322.png",
+  "Sunderland": "https://crests.football-data.org/71.png",
+  "Newcastle United": "https://crests.football-data.org/67.png",
+  "Manchester United": "https://crests.football-data.org/66.png",
+  "Sporting CP": "https://crests.football-data.org/498.png",
+  "Everton": "https://crests.football-data.org/62.png",
+  "Leeds United": "https://crests.football-data.org/341.png",
+  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
+  "Arouca": "https://crests.football-data.org/712.png",
+  "Crystal Palace": "https://crests.football-data.org/354.png",
+  "Aston Villa": "https://crests.football-data.org/58.png",
   "Acad. Viseu": "https://crests.football-data.org/5527.png",
-  "Real Betis": "https://crests.football-data.org/90.png"
+  "Gil Vicente": "https://crests.football-data.org/5533.png",
+  "Amadora": "https://crests.football-data.org/9136.png",
+  "Coventry City": "https://crests.football-data.org/1076.png",
+  "Porto": "https://crests.football-data.org/503.png",
+  "Fulham": "https://crests.football-data.org/63.png"
  },
  "styles": {
   "AFC Bournemouth": {
@@ -2446,20 +2293,16 @@
    "style": "possession",
    "confidence": "medium"
   },
+  "Arouca": {
+   "style": "possession",
+   "confidence": "low"
+  },
   "Arsenal": {
    "style": "possession",
    "confidence": "high"
   },
   "Aston Villa": {
    "style": "pragmatic",
-   "confidence": "high"
-  },
-  "Athletic Club": {
-   "style": "press",
-   "confidence": "high"
-  },
-  "Benfica": {
-   "style": "possession",
    "confidence": "high"
   },
   "Braga": {
@@ -2472,6 +2315,10 @@
   },
   "Brighton & Hove Albion": {
    "style": "possession",
+   "confidence": "high"
+  },
+  "Nacional": {
+   "style": "chaos",
    "confidence": "high"
   },
   "Chelsea": {
@@ -2498,12 +2345,12 @@
    "style": "low_block",
    "confidence": "high"
   },
-  "Famalicão": {
+  "Fulham": {
    "style": "possession",
    "confidence": "high"
   },
-  "Fulham": {
-   "style": "possession",
+  "Gil Vicente": {
+   "style": "press",
    "confidence": "high"
   },
   "Hull City": {
@@ -2530,6 +2377,10 @@
    "style": "possession",
    "confidence": "high"
   },
+  "Marítimo": {
+   "style": "direct",
+   "confidence": "high"
+  },
   "Newcastle United": {
    "style": "press",
    "confidence": "high"
@@ -2541,14 +2392,6 @@
   "Porto": {
    "style": "pragmatic",
    "confidence": "high"
-  },
-  "Real Betis": {
-   "style": "press",
-   "confidence": "high"
-  },
-  "Rio Ave": {
-   "style": "possession",
-   "confidence": "medium"
   },
   "Santa Clara": {
    "style": "direct",
