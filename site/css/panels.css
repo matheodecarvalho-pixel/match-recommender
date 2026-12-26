@@ -37,7 +37,7 @@
 }
 #acct-code { letter-spacing: 0.3em; font-variant-numeric: tabular-nums; }
 #acct-status:empty { display: none; }
-.watch-where { display: grid; gap: 6px; margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
-.watch-where select { font: inherit; color: var(--ink); background: var(--raised); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; max-width: 100%; }
+.watch-where { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.watch-where select { width: 100%; min-width: 0; font: inherit; color: var(--ink); background: var(--raised); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; max-width: 100%; }
 #best { width: min(480px, calc(100vw - 24px)); }
 #best-body .card { margin: 0; }

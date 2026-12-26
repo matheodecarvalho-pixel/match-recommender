@@ -1,17 +1,27 @@
 <!doctype html>
-<!-- Source of site/brand/og-image.png (1200x630 share preview). Regenerate from the repo root with:
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=3000 --screenshot=site/brand/og-image.png "file://$PWD/brand/og-image.html" -->
+<!-- Source of the 1200x630 share previews. Open with ?football, ?nba or ?nfl; saved as
+site/brand/og-image.png, og-image-nba.png and og-image-nfl.png. Same command for each, from the repo root:
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=3000 --screenshot=site/brand/og-image-nba.png "file://$PWD/brand/og-image.html?nba" -->
 <html><head><meta charset="utf-8"><style>
 @font-face{font-family:"Bricolage Grotesque";font-weight:800;src:url(../site/fonts/bricolage-grotesque-800-latin.woff2)}
 @font-face{font-family:"Instrument Sans";font-weight:400 600;src:url(../site/fonts/instrument-sans-latin.woff2)}
-html,body{margin:0;width:1200px;height:630px;background:#0F1A14;overflow:hidden}
+html,body{margin:0;width:1200px;height:630px;background:var(--n);overflow:hidden}
+:root{--n:#0F1A14;--m:#A7B3A9;--a:#2FBF71}
+.nba{--n:#24150A;--m:#B8AB9C;--a:#EDBC4F}
+.nfl{--n:#0A1626;--m:#9FB0C6;--a:#6C9BEA}
 .w{display:flex;align-items:center;gap:64px;height:630px;padding:0 90px;box-sizing:border-box}
 img{width:340px;height:340px;flex:none}
 h1{font:800 132px/0.95 "Bricolage Grotesque";letter-spacing:-0.04em;color:#F2EFE6;margin:0 0 22px}
 .t{font:600 36px/1.2 "Instrument Sans";color:#F2EFE6;margin:0 0 18px}
-.p{font:400 27px/1.4 "Instrument Sans";color:#A7B3A9;margin:0;max-width:600px}
-.u{font:600 24px "Instrument Sans";color:#129A55;margin-top:26px;letter-spacing:.01em}
-</style></head><body><div class="w"><img src="logo.svg" alt=""><div>
-<h1>eyeball</h1><p class="t">Keep your eye on the right match.</p>
-<p class="p">Every match in Europe's top leagues and cups, scored 0 to 100, with the reason in one line.</p>
-<div class="u">eyeball.observer</div></div></div></body></html>
+.p{font:400 27px/1.4 "Instrument Sans";color:var(--m);margin:0;max-width:600px}
+.u{font:600 24px "Instrument Sans";color:var(--a);margin-top:26px;letter-spacing:.01em}
+</style></head><body><div class="w"><img alt=""><div>
+<h1>eyeball</h1><p class="t"></p><p class="p"></p><div class="u"></div></div></div>
+<script>
+const S={football:["logo.svg","Keep your eye on the ball.","Every football, NBA and NFL game of the week, scored 0 to 100, with the reasons in one line.","eyeball.observer"],
+nba:["logo-nba.svg","Which NBA game is worth watching?","Every game of the week, scored 0 to 100, with the reasons in one line.","eyeball.observer/nba"],
+nfl:["logo-nfl.svg","Which NFL game is worth watching?","Every game of the week, scored 0 to 100, with the reasons in one line.","eyeball.observer/nfl"]};
+const k=location.search.slice(1)||"football",[logo,line,text,url]=S[k];
+document.documentElement.className=k;document.querySelector("img").src=logo;
+document.querySelector(".t").textContent=line;document.querySelector(".p").textContent=text;document.querySelector(".u").textContent=url;
+</script></body></html>

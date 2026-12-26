@@ -139,6 +139,8 @@ Rules for scraping: identify the client in the User-Agent, wait at least 4 secon
 
 - Every button and field has a clear name, every image an `alt` (empty when decorative), and everything works with the keyboard alone.
 - Text contrast is at least 4.5:1. Use `--link`, not `--accent`, for coloured text.
+- Colour is never the only signal: add a word, a number or a shape (a loss in the form dots is an empty ring).
+- No text under 12 px. Colours come from the variables in `base.css` and the two theme files.
 - Nothing blinks or moves by itself for more than 5 seconds, and "reduce motion" switches movement off.
 - Nothing runs past the edge at 320 px wide. No two elements share an `id`.
 - After a visible change, run axe-core on the changed screens and fix every WCAG finding before merging.
@@ -147,7 +149,7 @@ Rules for scraping: identify the client in the User-Agent, wait at least 4 secon
 
 - No secret ever goes in the repo, public or private, nor in `site/`, which every visitor can read. Secrets live in GitHub Actions secrets or a local `.env` (ignored by Git). The Supabase publishable key is public by design; the Supabase secret key is never used.
 - Every Supabase table has row-level security on, and each policy checks `auth.uid()`. Never trust a user ID, price, role or limit sent by the browser: the database checks it.
-- Text from people or feeds goes on the page with `el()` or `textContent`, never `innerHTML`.
+- Text from people or feeds goes on the page with `el()` or `textContent`, never `innerHTML`. To refill a node use `fill()`, not `replaceChildren()` with empty slots (it prints "null").
 - No analytics or tracking (removed 26 Dec 2026 to avoid needing consent). Adding any means updating the privacy and cookies pages and checking the CNIL consent rules first.
 - No admin page, payments, uploads or AI chat today. Before adding one, plan its server-side checks first and ask Matheo.
 

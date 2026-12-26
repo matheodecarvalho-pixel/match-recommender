@@ -57,6 +57,7 @@
   --gold: #E8B931;
   --rec: #86C96B;
   --bar: #2A3D31;
+  --win: #2FBF71; --draw: #B9C2BB; --loss: #E5534B;  /* results: form dots, letters, points up or down */
   --live: #FF6B5E;
   --display: "Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
   --sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -85,10 +86,10 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 
 dialog {
   border: none; border-radius: 16px; padding: 0;
-  width: min(440px, calc(100vw - 32px)); max-height: min(640px, 85vh);
+  width: min(440px, calc(100vw - 32px)); max-height: min(640px, 85vh); max-height: min(640px, 85svh);
   background: var(--card); color: var(--ink);
 }
-dialog::backdrop { background: rgb(0 0 0 / 0.4); }
+dialog::backdrop { background: color-mix(in srgb, var(--night) 72%, transparent); }
 .fav-panel { display: flex; flex-direction: column; padding: 16px; gap: 10px; max-height: inherit; }
 .fav-head { display: flex; justify-content: space-between; align-items: center; }
 .fav-head h2 { margin: 0; font-size: 1.1rem; }

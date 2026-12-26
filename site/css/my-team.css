@@ -23,15 +23,15 @@
 .tm-list li:last-child { border-bottom: 0; }
 .tm-list .quiet { font-size: 0.8rem; }
 .tm-list .interest { margin-left: auto; }
-.res { display: inline-grid; place-items: center; min-width: 1.6em; height: 1.6em; padding: 0 4px; border-radius: 5px; font-size: 0.72rem; font-weight: 700; color: var(--night); }
-.res.W { background: #2FBF71; }
- .res.D { background: #B9C2BB; }
- .res.L { background: #E5534B; }
+.res { display: inline-grid; place-items: center; min-width: 1.6em; height: 1.6em; padding: 0 4px; border-radius: 5px; font-size: 0.75rem; font-weight: 700; color: var(--night); }
+.res.W { background: var(--win); }
+.res.D { background: var(--draw); }
+.res.L { background: var(--loss); }
 .tm-tally { display: flex; gap: 6px; align-items: center; margin: 0 0 8px; }
 .tm-when { font-variant-numeric: tabular-nums; min-width: 6.5em; color: var(--muted); }
 .delta { font-weight: 700; font-variant-numeric: tabular-nums; }
-.delta.up { color: #2FBF71; }
- .delta.down { color: #E5534B; }
+.delta.up { color: var(--win); }
+.delta.down { color: var(--loss); }
 .tm-table-wrap { overflow-x: auto; }
 .tm-table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; font-size: 0.9rem; }
 .tm-table td { padding: 9px 10px; border-bottom: 1px solid var(--line); }

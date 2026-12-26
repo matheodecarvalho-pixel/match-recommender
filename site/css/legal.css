@@ -10,3 +10,4 @@
 .legal th { color: var(--muted); font-weight: 600; }
 .legal td code { display: block; font-size: 0.82em; overflow-wrap: break-word; margin-bottom: 2px; }
 .legal-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.9rem; }
+.legal code { font-variant-numeric: slashed-zero; }

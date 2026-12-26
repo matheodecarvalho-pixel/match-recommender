@@ -48,7 +48,7 @@ function startQuiz() {
   const step = i => {
     if (i === QUIZ.length) return finish();
     const { q, a } = QUIZ[i];
-    view.replaceChildren(
+    fill(view,
       el("p", { class: "quiz-step" }, `Question ${i + 1} of ${QUIZ.length}`),
       el("div", { class: "quiz-bar" }, el("div", { style: `width:${(i / QUIZ.length) * 100}%` })),
       el("h3", {}, q),
@@ -60,7 +60,7 @@ function startQuiz() {
     const profile = top && top[1] > 1 ? PROFILES[top[0]] : "The All-Rounder";
     applyMults(answers, profile);
     const picks = data.matches.map(rescore).sort((x, y) => y.score - x.score).slice(0, 3);
-    view.replaceChildren(
+    fill(view,
       el("p", { class: "quiz-step" }, "Your football profile"),
       el("h3", { class: "profile" }, profile),
       el("p", {}, "Your top picks this week:"),

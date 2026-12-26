@@ -22,5 +22,9 @@ function weekReel(list, { score, isMust, card, one, many }) {
   const must = byScore.filter(isMust).slice(0, 8);
   const top = must.length >= 2 ? must : byScore.slice(0, 5);
   if (top.length < 2) return null;
-  return reel(must.length >= 2 ? "Must-watch this week" : "Best this week", countOf(top.length, one, many), top.map(card));
+  return reel(must.length >= 2 ? "Must-watch this week" : "Best this week", countOf(top.length, one, many), top.map(m => {
+    const node = card(m);
+    node.querySelector(".ko").prepend(shortDay(m.day) + ", ");  // the reel mixes days, so each card says its own
+    return node;
+  }));
 }
