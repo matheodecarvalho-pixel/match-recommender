@@ -145,9 +145,10 @@ Rules for scraping: identify the client in the User-Agent, wait at least 4 secon
 
 ## Security rules
 
-- The repo is public: no secret ever goes in it, nor in `site/`. Secrets live in GitHub Actions secrets or a local `.env` (ignored by Git). The Supabase publishable key and the analytics token are public by design; the Supabase secret key is never used.
+- No secret ever goes in the repo, public or private, nor in `site/`, which every visitor can read. Secrets live in GitHub Actions secrets or a local `.env` (ignored by Git). The Supabase publishable key is public by design; the Supabase secret key is never used.
 - Every Supabase table has row-level security on, and each policy checks `auth.uid()`. Never trust a user ID, price, role or limit sent by the browser: the database checks it.
 - Text from people or feeds goes on the page with `el()` or `textContent`, never `innerHTML`.
+- No analytics or tracking (removed 26 Dec 2026 to avoid needing consent). Adding any means updating the privacy and cookies pages and checking the CNIL consent rules first.
 - No admin page, payments, uploads or AI chat today. Before adding one, plan its server-side checks first and ask Matheo.
 
 ## Working rules
