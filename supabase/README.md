@@ -14,13 +14,13 @@ works exactly as before: settings stay in the browser's localStorage.
 - The site uses only the **publishable** key (public by design). The secret key is never used
   in this repo and must never be.
 
-## How the site uses it (`site/account.js`)
+## How the site uses it (`site/js/shared/account.js`)
 - The supabase-js library (pinned 2.119.2, with an integrity hash) is only downloaded when someone
   opens the 👤 panel or is already signed in.
 - First sign-in on a device: if the account has saved settings they replace this device's
   (one page reload); if not, this device's settings are uploaded. After that, every change is
   uploaded 1.5 s later. Last write wins.
-- Launch switch: `PUBLIC = false` in `account.js`. While false, the 👤 button only shows for
+- Launch switch: `PUBLIC` in `account.js`, now `true` (accounts are open to everyone). While false, the 👤 button only shows for
   someone who opened the site once with `?accounts` in the address.
 
 ## Before turning `PUBLIC` on

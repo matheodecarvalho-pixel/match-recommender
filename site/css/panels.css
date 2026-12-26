@@ -1,0 +1,43 @@
+/* What opens in a sheet: My Feed, My Style, quizzes, account, best match. */
+.quiz-cta {
+  all: unset; box-sizing: border-box; cursor: pointer; display: grid; gap: 4px; width: 100%;
+  padding: 14px; border-radius: 12px; background: var(--accent); color: var(--night);
+}
+.quiz-cta span { font-size: 0.85rem; opacity: 0.9; }
+.quiz-cta:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.feed-sub { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 16px 0 8px; }
+.slider { display: grid; gap: 2px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.slider-head { display: flex; justify-content: space-between; font-size: 0.9rem; }
+.slider-head output { color: var(--accent); font-size: 0.82rem; font-weight: 600; }
+.slider input { width: 100%; accent-color: var(--accent); }
+.slider .hint { font-size: 0.75rem; color: var(--muted); }
+#feed-main, #quiz { overflow-y: auto; }
+.quiz-step { color: var(--muted); font-size: 0.8rem; margin: 0; }
+.quiz-bar { height: 4px; background: var(--bar); border-radius: 2px; margin: 8px 0 12px; overflow: hidden; }
+.quiz-bar div { height: 100%; background: var(--accent); }
+#quiz h3 { margin: 0 0 12px; font-size: 1.1rem; }
+.answer {
+  display: block; width: 100%; text-align: left; font: inherit; cursor: pointer;
+  padding: 12px; margin-bottom: 8px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+}
+.answer:hover { border-color: var(--accent); }
+.profile { font-size: 1.4rem !important; color: var(--accent); }
+.picks { padding-left: 1.2em; margin: 4px 0 8px; }
+#feed-main { padding-right: 6px; }
+.style-cta { background: var(--rec); }
+.clash { display: flex; gap: 10px; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid var(--line); cursor: pointer; font-size: 0.9rem; }
+.clash input { width: 18px; height: 18px; accent-color: var(--rec); margin-top: 2px; }
+#style-main, #style-quiz { overflow-y: auto; padding-right: 6px; }
+.acct-form { margin: 12px 0 0; }
+.acct-label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 6px; }
+#acct-email-input, #acct-code {
+  width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); font: inherit; font-size: 16px;  /* 16px: no zoom on iOS */
+}
+#acct-code { letter-spacing: 0.3em; font-variant-numeric: tabular-nums; }
+#acct-status:empty { display: none; }
+.watch-where { display: grid; gap: 6px; margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.watch-where select { font: inherit; color: var(--ink); background: var(--raised); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; max-width: 100%; }
+#best { width: min(480px, calc(100vw - 24px)); }
+#best-body .card { margin: 0; }

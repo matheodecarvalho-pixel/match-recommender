@@ -1,0 +1,27 @@
+/* Results tab. */
+
+/* Results */
+.results-tools { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding-top: 14px; }
+#search {
+  flex: 1; min-width: 12em; font: inherit; padding: 9px 12px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink);
+}
+.spoiler { display: flex; gap: 6px; align-items: center; font-size: 0.85rem; color: var(--muted); cursor: pointer; }
+.result-line {
+  grid-column: 1 / -1; display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: center;
+  font-size: 0.98rem;
+}
+.result-line .side.away { text-align: right; }
+.result-line .won { font-weight: 700; }
+.result-score { font-weight: 750; font-variant-numeric: tabular-nums; padding: 2px 10px; border-radius: 8px; background: var(--bar); }
+.result-score.veiled { color: var(--muted); }
+.result-line .side.away .team { justify-content: flex-end; }
+.result-line .side { min-width: 0; }
+
+/* Frozen pre-match score on results */
+.interest { margin-left: auto; font-weight: 750; font-variant-numeric: tabular-nums; font-size: 0.8rem;
+  padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: #2FBF71; }
+.interest.must { background: var(--must-soft); color: #2FBF71; }
+.interest.rec { background: #1B2E1A; color: var(--rec); }
+.before { margin: 0 0 10px; font-size: 0.86rem; }
+.card.result .meta { width: 100%; }

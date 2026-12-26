@@ -26,7 +26,16 @@
 <link rel="apple-touch-icon" href="brand/app-icon.png">
 <link rel="preload" href="fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bricolage-grotesque-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/landing.css">
+<link rel="stylesheet" href="css/controls.css">
+<link rel="stylesheet" href="css/cards.css">
+<link rel="stylesheet" href="css/live.css">
+<link rel="stylesheet" href="css/panels.css">
+<link rel="stylesheet" href="css/results.css">
+<link rel="stylesheet" href="css/my-team.css">
+<link rel="stylesheet" href="css/motion.css">
 </head>
 <body>
 
@@ -240,12 +249,33 @@
 </footer>
 </div>
 
-<script src="icons.js"></script>
-<script src="app.js"></script>
-<script src="account.js"></script>
-<script src="reel.js"></script>
-<script src="ring.js"></script>
-<script src="genie.js"></script>
+<!-- Order matters: shared helpers, then football, then main.js, which starts the page. -->
+<script src="js/shared/icons.js"></script>
+<script src="js/shared/storage.js"></script>
+<script src="js/shared/dom.js"></script>
+<script src="js/shared/dates.js"></script>
+<script src="js/shared/form-dots.js"></script>
+<script src="js/shared/live-button.js"></script>
+<script src="js/shared/reel.js"></script>
+<script src="js/shared/ring.js"></script>
+<script src="js/shared/genie.js"></script>
+<script src="js/shared/account.js"></script>
+<script src="js/football/state.js"></script>
+<script src="js/football/feed-options.js"></script>
+<script src="js/football/style-options.js"></script>
+<script src="js/football/watch.js"></script>
+<script src="js/football/scoring.js"></script>
+<script src="js/football/live.js"></script>
+<script src="js/football/cards.js"></script>
+<script src="js/football/match-centre.js"></script>
+<script src="js/football/week.js"></script>
+<script src="js/football/results.js"></script>
+<script src="js/football/filters.js"></script>
+<script src="js/football/landing.js"></script>
+<script src="js/football/my-team.js"></script>
+<script src="js/football/my-feed.js"></script>
+<script src="js/football/my-style.js"></script>
+<script src="js/football/main.js"></script>
 <!-- Analytics: Cloudflare Web Analytics (free, no cookies, no fingerprinting, no personal data
      stored). Token from Cloudflare dashboard > Web Analytics > www.eyeball.observer. It is public
      by design (it ships in the page). Only runs on the live hostname, so local testing is not counted.

@@ -103,7 +103,7 @@
       : "Your settings are saved to your account.");
   }
 
-  // Called by app.js after every settings change.
+  // Called by save() in storage.js after every settings change.
   function changed(key) {
     if (!user || !SYNC_KEYS.includes(key)) return;
     clearTimeout(pushTimer);

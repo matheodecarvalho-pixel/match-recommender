@@ -1,0 +1,43 @@
+/* Top bar: logo, sport switcher, favourites and account buttons. */
+
+/* App bar */
+.appbar { position: sticky; top: 0; z-index: 3; background: var(--bg); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top, 0px); }
+.appbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 10px; }
+.brand-link { all: unset; display: flex; align-items: center; gap: 9px; cursor: pointer; color: var(--ink); }
+.brand-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
+.brand-link .wordmark { font-size: 1.6rem; }
+.appbar-tools { display: flex; align-items: center; gap: 8px; }
+
+/* Narrow phones: room for the account button next to country and favourites. */
+@media (max-width: 400px) {
+  .appbar-inner { gap: 8px; }
+  .appbar-tools { gap: 6px; }
+  .brand-link .wordmark { font-size: 1.4rem; }
+  .appbar .tool { padding: 0 8px; }
+  .appbar .tool select { max-width: 5em; }
+}
+.tool { display: flex; align-items: center; gap: 4px; height: 36px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 0.85rem; cursor: pointer; }
+.tool select { border: none; background: transparent; color: var(--ink); font: inherit; max-width: 7.5em; cursor: pointer; }
+.fav-btn { color: var(--gold); font-weight: 600; }
+
+/* Account (account.js) */
+.acct-btn.on { border-color: var(--accent); background: var(--accent-soft); }
+.fav-btn, .acct-btn, .country-pick { display: inline-flex; align-items: center; gap: 4px; }
+
+/* Sport switcher (football | NBA): two eyeball icons. */
+.switcher { display: flex; gap: 6px; }
+.switcher a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; border: 1px solid var(--line); opacity: 0.65; }
+.switcher a[aria-current="page"] { opacity: 1; border-color: var(--accent); background: var(--accent-soft); }
+.switcher a:focus-visible, .brand-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+@media (max-width: 400px) {
+  .brand-link .wordmark { font-size: 1.15rem; }
+  .brand-link img { width: 28px; height: 28px; }
+  .switcher { gap: 4px; }
+  .switcher a { width: 32px; height: 32px; }
+}
+
+.appbar { background: color-mix(in srgb, var(--bg) 82%, transparent); -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+.brand-link { padding-block: 6px; }
+.switcher a { height: 40px; }
+.appbar .tool { height: 40px; }
+@media (max-width: 400px) { .switcher a { width: 34px; height: 40px; } }
