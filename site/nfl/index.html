@@ -37,7 +37,7 @@
     <button class="tool fav-btn" id="open-favs" type="button" aria-label="Favourite teams"><span class="icon i-star" aria-hidden="true"></span> <span id="fav-count"></span></button>
   </div>
 </header>
-<div class="wrap controls-area">
+<section class="wrap controls-area" aria-label="Choose what to show">
   <h1 class="sr-only">NFL games worth watching this week</h1>
   <div class="sub-row">
     <p class="sub" id="updated">Loading…</p>
@@ -48,13 +48,14 @@
     <button type="button" data-sort="time" aria-pressed="false">By kickoff</button>
     <button type="button" data-sort="live" id="live-btn" aria-pressed="false"><span class="live-dot" aria-hidden="true"></span>Live now<span class="live-n" hidden></span></button>
   </div>
-</div>
+</section>
 <main class="wrap" id="days"></main>
 <main class="wrap" id="recent" hidden>
   <h2 class="recent-title">Worth a replay: last night</h2>
   <label class="spoiler"><input type="checkbox" id="show-final"> Show final scores</label>
   <div id="recent-list"></div>
 </main>
+<footer>
 <p class="wrap foot">Times are Paris time. Sunday evening games in the US kick off late at night in Paris, so some days start in the evening and run past midnight. Scores come from ESPN data (records, standings, injuries, leaders) and a public scoring recipe: tap a game to see every signal.</p>
 <nav class="wrap legal-links" aria-label="Legal"><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../cookies.html">Cookies and storage</a> · <a href="../legal.html">Legal notice</a></nav>
 <div class="socials wrap">
@@ -64,6 +65,7 @@
     <a href="https://www.tiktok.com/@eyeball.observer" target="_blank" rel="noopener"><span class="icon i-tiktok" aria-hidden="true"></span> TikTok</a>
   </div>
 </div>
+</footer>
 <dialog id="best" aria-labelledby="best-title">
   <form method="dialog" class="fav-panel">
     <div class="fav-head"><h2 id="best-title">Best game today</h2><button class="close" value="close" aria-label="Close">×</button></div>

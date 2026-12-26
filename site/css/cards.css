@@ -64,11 +64,11 @@
 /* Where to watch */
 .watch { grid-column: 1 / -1; font-size: 0.8rem; color: var(--muted); }
 .watch-detail { margin: 0; padding: 10px 14px 0; font-size: 0.85rem; }
-.watch-detail a, .extras a { color: var(--accent); }
+.watch-detail a, .extras a { color: var(--link); }
 
 /* Recommended tier */
 .badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
-.mult { color: var(--accent); font-weight: 600; }
+.mult { color: var(--link); font-weight: 600; }
 
 /* Club badges */
 .team { display: inline-flex; align-items: center; gap: 7px; vertical-align: middle; }

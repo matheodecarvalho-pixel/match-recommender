@@ -41,3 +41,13 @@
 .switcher a { height: 40px; }
 .appbar .tool { height: 40px; }
 @media (max-width: 400px) { .switcher a { width: 34px; height: 40px; } }
+
+/* Smallest phones: the favourites count must not push the account button off the screen. */
+@media (max-width: 360px) {
+  .appbar-inner { gap: 6px; }
+  .appbar-tools { gap: 4px; }
+  .appbar .tool { padding: 0 5px; }
+  .appbar-inner .switcher { gap: 2px; }
+  .brand-link { gap: 5px; }
+  .brand-link .wordmark { font-size: 1rem; }
+}

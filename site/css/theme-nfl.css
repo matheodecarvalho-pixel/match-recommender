@@ -5,3 +5,6 @@ body.nfl {
   --accent: #D62839; --accent-soft: #3A1620; --must: #22C55E; --must-soft: #12301E;
   --gold: #6C9BEA; --fav: #6C9BEA; --rec: #86C96B;
 }
+
+/* White on this red reaches 4.9:1; the dark text used on the other sports only 3.7:1. */
+.nfl .track .pts.on-fill { color: #FFFFFF; }

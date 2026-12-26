@@ -88,8 +88,9 @@ function breakdown(m) {
     extras.length || tvSource ? el("p", { class: "extras" }, extras.join(" · "), tvSource ? [extras.length ? " · TV: " : "TV: ", tvSource] : null) : null);
 }
 
+let cardCount = 0;
 function card(m) {
-  const id = "b-" + m.id;
+  const id = `b-${m.id}-${++cardCount}`;  // the same match can be in the reel and in the list: each card needs its own id
   const centre = el("div", { class: "centre" });
   centre.hidden = true;
   const detail = el("div", { id }, centre, watchDetail(m), breakdown(m));
