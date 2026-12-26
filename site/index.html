@@ -276,23 +276,5 @@
 <script src="js/football/my-feed.js"></script>
 <script src="js/football/my-style.js"></script>
 <script src="js/football/main.js"></script>
-<!-- Analytics: Cloudflare Web Analytics (free, no cookies, no fingerprinting, no personal data
-     stored). Token from Cloudflare dashboard > Web Analytics > www.eyeball.observer. It is public
-     by design (it ships in the page). Only runs on the live hostname, so local testing is not counted.
-     Empty the token to turn it off. -->
-<script>
-(function () {
-  var CF_WEB_ANALYTICS_TOKEN = "2a2d5d24e25948dca81eacf234665747";
-  if (!CF_WEB_ANALYTICS_TOKEN || location.hostname !== "www.eyeball.observer") return;
-  // Respect Do Not Track, Global Privacy Control and the choice on the cookies and storage page.
-  if (navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true) return;
-  try { if (localStorage.getItem("eyeball.noAnalytics") === "1") return; } catch (e) { /* storage blocked: count nothing extra, keep going */ }
-  var s = document.createElement("script");
-  s.defer = true;
-  s.src = "https://static.cloudflareinsights.com/beacon.min.js";
-  s.setAttribute("data-cf-beacon", JSON.stringify({ token: CF_WEB_ANALYTICS_TOKEN }));
-  document.body.appendChild(s);
-})();
-</script>
 </body>
 </html>

@@ -34,4 +34,3 @@ templates can't be edited. For real users, either:
    (free), then Supabase › Authentication › Sign In / Providers › Google. `account.js` would need
    a "Continue with Google" button (small change).
 
-Update `site/privacy.html` if analytics is turned on.
