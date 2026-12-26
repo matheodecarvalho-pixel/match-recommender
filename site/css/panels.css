@@ -3,12 +3,12 @@
   all: unset; box-sizing: border-box; cursor: pointer; display: grid; gap: 4px; width: 100%;
   padding: 14px; border-radius: 12px; background: var(--accent); color: var(--night);
 }
-.quiz-cta span { font-size: 0.85rem; opacity: 0.9; }
+.quiz-cta span { font-size: 0.85rem; }
 .quiz-cta:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .feed-sub { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 16px 0 8px; }
 .slider { display: grid; gap: 2px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .slider-head { display: flex; justify-content: space-between; font-size: 0.9rem; }
-.slider-head output { color: var(--accent); font-size: 0.82rem; font-weight: 600; }
+.slider-head output { color: var(--link); font-size: 0.82rem; font-weight: 600; }
 .slider input { width: 100%; accent-color: var(--accent); }
 .slider .hint { font-size: 0.75rem; color: var(--muted); }
 #feed-main, #quiz { overflow-y: auto; }
@@ -22,7 +22,7 @@
   border: 1px solid var(--line); background: var(--bg); color: var(--ink);
 }
 .answer:hover { border-color: var(--accent); }
-.profile { font-size: 1.4rem !important; color: var(--accent); }
+.profile { font-size: 1.4rem !important; color: var(--link); }
 .picks { padding-left: 1.2em; margin: 4px 0 8px; }
 #feed-main { padding-right: 6px; }
 .style-cta { background: var(--rec); }

@@ -39,7 +39,7 @@
 </head>
 <body>
 
-<section id="landing" class="landing" hidden>
+<main id="landing" class="landing" hidden>
   <div class="landing-inner">
     <img class="landing-logo" src="brand/logo.svg" alt="eyeball logo: a football with an eye at its centre" width="220" height="220">
     <h1 class="wordmark big">eyeball</h1>
@@ -63,7 +63,7 @@
     </div>
   </div>
   </div>
-</section>
+</main>
 
 <div id="app">
 <a class="skip" href="#days">Skip to the matches</a>
@@ -85,7 +85,7 @@
   </div>
 </header>
 
-<div class="wrap controls-area">
+<section class="wrap controls-area" aria-label="Choose what to show">
   <h1 class="sr-only">Football matches worth watching this week</h1>
   <div class="sub-row">
     <p class="sub" id="updated">Loading…</p>
@@ -108,7 +108,7 @@
       <button type="button" data-sort="live" id="live-btn" aria-pressed="false"><span class="live-dot" aria-hidden="true"></span>Live now<span class="live-n" hidden></span></button>
     </div>
   </div>
-</div>
+</section>
 
 <main class="wrap" id="days"></main>
 

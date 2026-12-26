@@ -135,6 +135,14 @@ Rules for scraping: identify the client in the User-Agent, wait at least 4 secon
 - A new file goes in the page's script list (before `main.js`) and in the map above.
 - Tidying never changes what the site does. Do it in its own pull request, one folder at a time.
 
+## Accessibility rules
+
+- Every button and field has a clear name, every image an `alt` (empty when decorative), and everything works with the keyboard alone.
+- Text contrast is at least 4.5:1. Use `--link`, not `--accent`, for coloured text.
+- Nothing blinks or moves by itself for more than 5 seconds, and "reduce motion" switches movement off.
+- Nothing runs past the edge at 320 px wide. No two elements share an `id`.
+- After a visible change, run axe-core on the changed screens and fix every WCAG finding before merging.
+
 ## Security rules
 
 - The repo is public: no secret ever goes in it, nor in `site/`. Secrets live in GitHub Actions secrets or a local `.env` (ignored by Git). The Supabase publishable key and the analytics token are public by design; the Supabase secret key is never used.

@@ -11,7 +11,8 @@
   padding: 2px 7px; border-radius: 6px;
   background: var(--bar); color: var(--ink);
 }
-.live.on .live-tag { background: var(--live); color: var(--night); animation: pulse 2s ease-in-out infinite; }
+.live.on .live-tag { background: var(--live); color: var(--night); animation: pulse 2s ease-in-out 2; }
+/* Two pulses, then still: nothing may blink for more than 5 seconds (WCAG 2.2.2). */
 @keyframes pulse { 50% { opacity: 0.6; } }
 @media (prefers-reduced-motion: reduce) { .live.on .live-tag { animation: none; } }
 
