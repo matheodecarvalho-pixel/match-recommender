@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:48:27.750866+01:00",
+ "generated_at": "2026-12-26T11:23:48.885939+01:00",
  "window_days": 7,
  "favourites": [],
  "favourite_boost": 0,
@@ -1322,6 +1322,146 @@
      "USA Net",
      "Tele"
     ]
+   }
+  },
+  {
+   "id": "fd-560724",
+   "competition": "Premier League",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2027-01-01T21:00:00+01:00",
+   "day": "2027-01-01",
+   "home": "Leeds United",
+   "away": "Everton",
+   "score": 55,
+   "base": 50.7,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Dominic Calvert-Lewin faces his former club · Leeds United usually finish 17th: punching above their weight · 2.6 goals per game lately",
+   "story_sides": {
+    "home": [
+     "Dominic Calvert-Lewin faces his former club",
+     "Usually finish 17th: punching above their weight",
+     "2.2 goals per game lately"
+    ],
+    "away": [
+     "3.0 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.4,
+     "points": 10.0
+    },
+    "stakes": {
+     "value": 0.421,
+     "points": 8.4,
+     "kind": "stakes_europe"
+    },
+    "entertainment": {
+     "value": 0.65,
+     "points": 9.8,
+     "kind": "entertainment",
+     "reason": "2.6 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.502,
+     "points": 2.5
+    },
+    "revenge": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "revenge",
+     "reason": "Dominic Calvert-Lewin faces his former club"
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "par_over",
+     "reason": "Leeds United usually finish 17th: punching above their weight"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Leeds United": 5,
+    "Everton": 14
+   },
+   "forms": {
+    "Leeds United": [
+     [
+      "W",
+      "3-0",
+      "Coventry City"
+     ],
+     [
+      "L",
+      "0-2",
+      "Manchester City"
+     ],
+     [
+      "W",
+      "2-1",
+      "Ipswich Town"
+     ],
+     [
+      "D",
+      "0-0",
+      "Liverpool"
+     ],
+     [
+      "W",
+      "3-0",
+      "Fulham"
+     ]
+    ],
+    "Everton": [
+     [
+      "D",
+      "1-1",
+      "Liverpool"
+     ],
+     [
+      "L",
+      "1-2",
+      "Aston Villa"
+     ],
+     [
+      "D",
+      "2-2",
+      "Fulham"
+     ],
+     [
+      "L",
+      "1-2",
+      "Brighton & Hove Albion"
+     ],
+     [
+      "L",
+      "1-2",
+      "Nottingham Forest"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401879182",
+    "league": "eng.1",
+    "teams": [
+     "357",
+     "368"
+    ],
+    "us_tv": []
    }
   },
   {
@@ -3836,40 +3976,40 @@
   "Conference League: 0 matches between 3 days ago and 10 days ahead"
  ],
  "crests": {
-  "Benfica": "https://crests.football-data.org/1903.png",
-  "Manchester City": "https://crests.football-data.org/65.png",
-  "Estoril Praia": "https://crests.football-data.org/582.png",
-  "Ipswich Town": "https://crests.football-data.org/349.png",
-  "Braga": "https://crests.football-data.org/5613.png",
-  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
-  "Alverca": "https://crests.football-data.org/7822.png",
-  "Marítimo": "https://crests.football-data.org/5575.png",
-  "Arsenal": "https://crests.football-data.org/57.png",
-  "Sunderland": "https://crests.football-data.org/71.png",
-  "Amadora": "https://crests.football-data.org/9136.png",
-  "Everton": "https://crests.football-data.org/62.png",
-  "Liverpool": "https://crests.football-data.org/64.png",
-  "Leeds United": "https://crests.football-data.org/341.png",
-  "Gil Vicente": "https://crests.football-data.org/5533.png",
   "Santa Clara": "https://crests.football-data.org/5530.png",
+  "Manchester City": "https://crests.football-data.org/65.png",
+  "Everton": "https://crests.football-data.org/62.png",
+  "Gil Vicente": "https://crests.football-data.org/5533.png",
   "Famalicão": "https://crests.football-data.org/5531.png",
-  "Crystal Palace": "https://crests.football-data.org/354.png",
-  "Fulham": "https://crests.football-data.org/63.png",
-  "Nacional": "https://crests.football-data.org/5529.png",
-  "Nottingham Forest": "https://crests.football-data.org/351.png",
-  "Brentford": "https://crests.football-data.org/402.png",
-  "Newcastle United": "https://crests.football-data.org/67.png",
-  "Hull City": "https://crests.football-data.org/322.png",
-  "Aston Villa": "https://crests.football-data.org/58.png",
   "Manchester United": "https://crests.football-data.org/66.png",
-  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
-  "Sporting CP": "https://crests.football-data.org/498.png",
-  "Arouca": "https://crests.football-data.org/712.png",
-  "Chelsea": "https://crests.football-data.org/61.png",
-  "Casa Pia": "https://crests.football-data.org/6618.png",
+  "Nottingham Forest": "https://crests.football-data.org/351.png",
+  "Marítimo": "https://crests.football-data.org/5575.png",
   "Porto": "https://crests.football-data.org/503.png",
+  "Leeds United": "https://crests.football-data.org/341.png",
+  "Aston Villa": "https://crests.football-data.org/58.png",
+  "Nacional": "https://crests.football-data.org/5529.png",
+  "Ipswich Town": "https://crests.football-data.org/349.png",
+  "Fulham": "https://crests.football-data.org/63.png",
+  "Brentford": "https://crests.football-data.org/402.png",
+  "Braga": "https://crests.football-data.org/5613.png",
+  "Amadora": "https://crests.football-data.org/9136.png",
+  "Casa Pia": "https://crests.football-data.org/6618.png",
+  "Alverca": "https://crests.football-data.org/7822.png",
+  "Benfica": "https://crests.football-data.org/1903.png",
+  "Arsenal": "https://crests.football-data.org/57.png",
+  "Estoril Praia": "https://crests.football-data.org/582.png",
+  "Sunderland": "https://crests.football-data.org/71.png",
+  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
+  "Liverpool": "https://crests.football-data.org/64.png",
+  "Newcastle United": "https://crests.football-data.org/67.png",
+  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
+  "Chelsea": "https://crests.football-data.org/61.png",
+  "Sporting CP": "https://crests.football-data.org/498.png",
+  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
+  "Arouca": "https://crests.football-data.org/712.png",
   "Coventry City": "https://crests.football-data.org/1076.png",
-  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png"
+  "Hull City": "https://crests.football-data.org/322.png",
+  "Crystal Palace": "https://crests.football-data.org/354.png"
  },
  "styles": {
   "AFC Bournemouth": {
