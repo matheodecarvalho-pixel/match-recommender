@@ -1,0 +1,161 @@
+/* Match cards: teams, score ring, form dots, story line, breakdown, and the day headings. */
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+.card.must { border: 2px solid var(--must); }
+.card.rec { border-color: var(--rec); }
+.card.fav { border: 2px solid var(--gold); }
+.card.must.fav { border-color: var(--must); box-shadow: 0 0 0 2px var(--gold); }
+.card > button {
+  all: unset; box-sizing: border-box; width: 100%;
+  display: grid; grid-template-columns: 1fr auto; gap: 4px 12px;
+  padding: 12px 14px; cursor: pointer;
+}
+.card > button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 14px; }
+.meta { font-size: 0.78rem; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.teams { font-weight: 650; font-size: 1.02rem; grid-column: 1; }
+.teams .fav { color: var(--fav); }
+.story { grid-column: 1 / -1; color: var(--muted); font-size: 0.88rem; }
+.story.both { text-align: center; color: var(--ink); font-weight: 500; }
+
+/* Home | away: each team over the facts about it, a line between */
+.versus { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr auto 1fr; gap: 0 12px; align-items: start; }
+.vs-side { display: grid; gap: 8px; justify-items: center; text-align: center; min-width: 0; }
+.vs-team { display: grid; gap: 6px; justify-items: center; }
+.vs-team .crest { width: 40px; height: 40px; }
+.crest-gap { height: 40px; }
+.vs-name { font-weight: 650; font-size: 1rem; display: block; text-wrap: balance; overflow-wrap: anywhere; }
+.vs-name .pos { display: inline-block; margin-left: 6px; vertical-align: 2px; }
+.vs-name.fav { color: var(--fav); }
+.vs-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 0.82rem; line-height: 1.35; color: var(--muted); }
+.vs-line { align-self: stretch; display: grid; place-items: center; position: relative; min-height: 100%; }
+.vs-line::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: var(--line); }
+.vs-line span { position: relative; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; color: var(--muted); background: var(--card); padding: 4px 0; align-self: start; margin-top: 12px; }
+.vs-line .vs-mid.scored { font-size: 1.25rem; font-weight: 750; color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; padding: 2px 0; margin-top: 6px; }
+.versus.compact { margin-top: 10px; }
+.form-bar { display: inline-flex; gap: 4px; }
+.form-bar .dot { width: 10px; height: 10px; border-radius: 50%; }
+.form-bar .W { background: #2FBF71; }
+.form-bar .D { background: #B9C2BB; }
+.form-bar .L { background: #E5534B; }
+.versus.compact .vs-name { font-size: 0.85rem; }
+
+.breakdown { padding: 0 14px 12px; border-top: 1px dashed var(--line); }
+
+/* One row per signal: label with its reason under it, then a bar that carries the points. */
+.row { display: grid; grid-template-columns: 1fr 7.6em; gap: 10px; padding-right: 22px; align-items: center; margin-top: 6px; font-size: 0.85rem; }
+.row .lbl { display: grid; gap: 1px; min-width: 0; }
+.row .name { color: var(--ink); }
+.row .why { font-size: 0.75rem; line-height: 1.3; color: var(--muted); }
+
+/* The bar carries its own number. */
+.track { position: relative; height: 22px; background: var(--bar); border-radius: 6px; overflow: hidden; }
+.fill { position: absolute; inset: 0 auto 0 0; background: var(--accent); }
+.track .pts { position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.78rem; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--ink); white-space: nowrap; }
+.track .pts.on-fill { color: var(--night); }
+.zero { margin: 10px 0 0; font-size: 0.75rem; color: var(--muted); }
+.extras { margin: 10px 0 0; font-size: 0.75rem; color: var(--muted); }
+
+/* Where to watch */
+.watch { grid-column: 1 / -1; font-size: 0.8rem; color: var(--muted); }
+.watch-detail { margin: 0; padding: 10px 14px 0; font-size: 0.85rem; }
+.watch-detail a, .extras a { color: var(--accent); }
+
+/* Recommended tier */
+.badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
+.mult { color: var(--accent); font-weight: 600; }
+
+/* Club badges */
+.team { display: inline-flex; align-items: center; gap: 7px; vertical-align: middle; }
+.crest { width: 28px; height: 28px; object-fit: contain; flex: none; filter: drop-shadow(0 0 1px rgba(242, 239, 230, 0.55)); }
+.pos { font-size: 0.7rem; font-weight: 600; font-variant-numeric: tabular-nums; min-width: 1.7em; padding: 1px 4px; text-align: center; border-radius: 4px; border: 1px solid var(--line); background: var(--raised); color: var(--muted); line-height: 1.4; }
+.teams { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.styles-line { font-size: 0.75rem; color: var(--muted); margin: 8px 0 2px; }
+.vs-side .form-bar { justify-content: center; margin: 2px 0 4px; }
+
+/* One memorable thing: the score is a ring that fills to the score, like a centre circle being drawn.
+   Must-watch games get a soft floodlight; everything else stays quiet. */
+@property --p { syntax: "<number>"; inherits: false; initial-value: 0; }
+
+/* Days: sentence-case display type on a touchline */
+.day h2 {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  font-family: var(--display); font-weight: 800; font-size: 1.55rem; letter-spacing: -0.035em; line-height: 1.1;
+  color: var(--ink); margin: 34px 0 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line);
+}
+.day:first-child h2 { margin-top: 22px; }
+.day h2 .count { font-family: var(--sans); font-weight: 500; font-size: 0.82rem; letter-spacing: 0; color: var(--muted); }
+
+/* Cards */
+.card {
+  border-radius: 20px; margin-bottom: 12px;
+  transition: transform 0.16s var(--ease-out), border-color 0.2s;
+}
+.card:has(> button:active) { scale: 0.985; }
+.card > button { padding: 16px 16px 18px; gap: 6px 12px; transition: background-color 0.15s; }
+.card > button:active { background: color-mix(in srgb, var(--ink) 4%, transparent); }
+.card > button:focus-visible { border-radius: 20px; }
+.card.must { border: 1px solid color-mix(in srgb, var(--must) 70%, transparent);
+  background: radial-gradient(120% 80% at 50% -25%, color-mix(in srgb, var(--must) 28%, var(--card)), var(--card) 65%);
+  box-shadow: 0 16px 40px -22px color-mix(in srgb, var(--must) 70%, transparent); }
+.card.rec { border-color: color-mix(in srgb, var(--rec) 55%, var(--line)); }
+.card.must.fav { border-color: var(--must); }
+
+.meta { font-size: 0.82rem; align-self: center; gap: 4px 8px; }
+.meta .ko { color: var(--ink); font-weight: 650; font-variant-numeric: tabular-nums; }
+.badge { font-size: 0.72rem; font-weight: 650; padding: 2px 9px; border-radius: 999px; background: var(--must); color: var(--night); }
+.badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
+
+/* The score ring */
+.score {
+  --ring: color-mix(in srgb, var(--ink) 55%, transparent);
+  position: relative; isolation: isolate;
+  grid-row: 1; grid-column: 2; align-self: center;
+  width: 56px; height: 56px; border-radius: 50%;
+  display: grid; place-items: center;
+  font-family: var(--display); font-weight: 800; font-size: 1.35rem; letter-spacing: -0.03em; font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.score::before {
+  content: ""; position: absolute; inset: 0; border-radius: 50%; z-index: -1;
+  --p: var(--s, 0);
+  background: conic-gradient(var(--ring) calc(var(--p) * 1%), color-mix(in srgb, var(--ink) 12%, transparent) 0);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
+  transition: --p 0.9s var(--ease-out) var(--delay, 0ms);
+}
+
+/* With JavaScript a ring waits empty until it is on screen (ring.js adds .lit), then fills to the score. */
+.rings-js .score:not(.lit)::before { --p: 0; transition: none; }
+.score.now::before { transition: none; }
+.score[data-band="must"] { --ring: var(--heat-must); }
+.score[data-band="rec"] { --ring: var(--heat-rec); }
+.score[data-band="yellow"] { --ring: var(--heat-yellow); }
+.score[data-band="orange"] { --ring: var(--heat-orange); }
+.score[data-band="dark"] { --ring: var(--heat-dark); }
+.score[data-band="low"] { --ring: var(--heat-low); }
+
+/* Teams */
+.vs-name { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; font-size: 1.08rem; line-height: 1.15; }
+.versus.compact .vs-name { font-size: 0.9rem; }
+.vs-line::before { top: 30px; bottom: 4px; }
+.vs-line span { background: none; text-transform: none; font-size: 0.8rem; font-weight: 600; margin-top: 6px; padding: 0; }
+.story { font-size: 0.9rem; }
+.story.both { margin-top: 8px; padding-top: 12px; border-top: 1px solid color-mix(in srgb, var(--ink) 10%, transparent); font-size: 0.92rem; font-weight: 550; }
+
+/* Opening a card: it unfolds and the bars draw in */
+.breakdown, .centre, .watch-detail { animation: unfold 0.2s var(--ease-out) both; }
+@keyframes unfold { from { opacity: 0; transform: translateY(-6px); } }
+.breakdown .fill { transform-origin: left; animation: grow 0.35s var(--ease-out) 0.05s both; }
+.breakdown .pts.on-fill { animation: appear 0.15s ease-out 0.25s both; }
+@keyframes grow { from { transform: scaleX(0); } }
+@keyframes appear { from { opacity: 0; } }
+.track { border-radius: 8px; }
+.story { text-wrap: pretty; }
+.day h2 .count { white-space: nowrap; flex: none; }
+@media (max-width: 360px) { .day h2 .count { white-space: normal; flex: 0 1 auto; text-align: right; } }

@@ -1,10 +1,8 @@
 "use strict";
 // Live scores for NBA and NFL cards, read straight from ESPN's public scoreboard in the browser
 // (the same approach as the football page). Nothing is stored; if ESPN is unreachable the cards stay as they are.
-// Pages set window.EYEBALL_LIVE = { site: <ESPN sport URL>, hours: <how long after tip-off a game can still be on> }.
+// The ESPN address and how long a game can last come from SPORT (nba.js or nfl.js).
 (function () {
-  const cfg = window.EYEBALL_LIVE;
-  if (!cfg) return;
   const POLL_MS = 30000;
   const info = new Map();   // espn event id -> { state, detail, home, away, situation }
 
@@ -13,12 +11,12 @@
   const ymd = d => etDate.format(d).replaceAll("-", "");
   const cards = () => [...document.querySelectorAll("[data-game][data-kickoff]")];
 
-  // Games worth asking about now: from 10 minutes before tip-off to `hours` after, and not finished yet.
+  // Games worth asking about now: from 10 minutes before tip-off to `liveHours` after, and not finished yet.
   function wanted() {
     const now = Date.now();
     return cards().filter(c => {
       const k = new Date(c.dataset.kickoff).getTime();
-      return now >= k - 10 * 60e3 && now <= k + cfg.hours * 3600e3 && info.get(c.dataset.game)?.state !== "post";
+      return now >= k - 10 * 60e3 && now <= k + SPORT.liveHours * 3600e3 && info.get(c.dataset.game)?.state !== "post";
     });
   }
 
@@ -76,7 +74,7 @@
     const days = new Set(asked.map(c => ymd(new Date(c.dataset.kickoff))));
     await Promise.all([...days].map(async day => {
       try {
-        const r = await fetch(`${cfg.site}/scoreboard?dates=${day}`);
+        const r = await fetch(`${SPORT.espn}/scoreboard?dates=${day}`);
         if (!r.ok) return;
         for (const e of (await r.json()).events || []) { const v = read(e); if (v) info.set(String(e.id), v); }
       } catch { /* offline or feed down: keep what we last saw */ }

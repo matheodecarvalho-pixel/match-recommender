@@ -10,8 +10,16 @@
 <link rel="icon" href="../brand/logo-nba.svg" type="image/svg+xml">
 <link rel="preload" href="../fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/bricolage-grotesque-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css">
-<link rel="stylesheet" href="nba.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/controls.css">
+<link rel="stylesheet" href="../css/cards.css">
+<link rel="stylesheet" href="../css/live.css">
+<link rel="stylesheet" href="../css/panels.css">
+<link rel="stylesheet" href="../css/results.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../css/us-sports.css">
+<link rel="stylesheet" href="../css/theme-nba.css">
 </head>
 <body class="nba">
 <a class="skip" href="#days">Skip to the games</a>
@@ -69,13 +77,22 @@
     <div class="fav-list" id="fav-list"></div>
   </form>
 </dialog>
-<script src="../icons.js"></script>
-<script src="nba.js"></script>
-<script src="../account.js"></script>
-<script src="../reel.js"></script>
-<script src="../ring.js"></script>
-<script>window.EYEBALL_LIVE = { site: "https://site.api.espn.com/apis/site/v2/sports/basketball/nba", hours: 4 };</script>
-<script src="../live.js"></script>
-<script src="../genie.js"></script>
+<!-- Order matters: shared helpers, the sport, then main.js, which starts the page. -->
+<script src="../js/shared/icons.js"></script>
+<script src="../js/shared/storage.js"></script>
+<script src="../js/shared/dom.js"></script>
+<script src="../js/shared/dates.js"></script>
+<script src="../js/shared/form-dots.js"></script>
+<script src="../js/shared/live-button.js"></script>
+<script src="../js/shared/reel.js"></script>
+<script src="../js/shared/ring.js"></script>
+<script src="../js/shared/genie.js"></script>
+<script src="../js/shared/account.js"></script>
+<script src="../js/us-sports/nba.js"></script>
+<script src="../js/us-sports/state.js"></script>
+<script src="../js/us-sports/cards.js"></script>
+<script src="../js/us-sports/week.js"></script>
+<script src="../js/us-sports/live.js"></script>
+<script src="../js/us-sports/main.js"></script>
 </body>
 </html>

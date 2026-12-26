@@ -1,12 +1,5 @@
-/* NBA theme, option C "Cognac": brown night, orange accent, gold highlights. Dark text on orange (5.1:1);
-   white on this orange would only reach 3.4:1. */
-body.nba {
-  --night: #24150A; --bg: #24150A; --card: #34200F; --raised: #432A15; --line: #4A2F1B; --bar: #55361F;
-  --ink: #F2EFE6; --muted: #B8AB9C;
-  --accent: #DB6A27; --accent-soft: #3F2412; --must: #22C55E; --must-soft: #12301E;
-  --gold: #EDBC4F; --fav: #EDBC4F; --rec: #86C96B;
-}
-.nba .badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
+/* What the NBA and NFL pages share and football does not have. */
+
 .brand-link { text-decoration: none; color: inherit; }
 .controls-area .sort { justify-self: start; }
 .vs-row { display: flex; align-items: center; gap: 10px; }

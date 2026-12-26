@@ -1,4 +1,4 @@
-"""Bundle site/icons/*.svg into site/icons.js, so the site draws icons as inline SVG.
+"""Bundle site/icons/*.svg into site/js/shared/icons.js, so the site draws icons as inline SVG.
 
 Inline SVG renders crisply and identically in every browser (CSS-mask icons were unreliable
 in Safari) and needs no extra download per icon. Edit the .svg files, then run:
@@ -45,5 +45,5 @@ def bundle():
 
 
 if __name__ == "__main__":
-    (SITE / "icons.js").write_text(bundle(), encoding="utf-8")
-    print("wrote site/icons.js")
+    (SITE / "js" / "shared" / "icons.js").write_text(bundle(), encoding="utf-8")
+    print("wrote site/js/shared/icons.js")
