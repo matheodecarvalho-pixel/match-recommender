@@ -40,9 +40,10 @@
 .versus.compact { margin-top: 10px; }
 .form-bar { display: inline-flex; gap: 4px; }
 .form-bar .dot { width: 10px; height: 10px; border-radius: 50%; }
-.form-bar .W { background: #2FBF71; }
-.form-bar .D { background: #B9C2BB; }
-.form-bar .L { background: #E5534B; }
+/* Not only a colour: a loss is an empty ring, so red and green are never the only difference. */
+.form-bar .W { background: var(--win); }
+.form-bar .D { background: var(--draw); }
+.form-bar .L { border: 2.5px solid var(--loss); }
 .versus.compact .vs-name { font-size: 0.85rem; }
 
 .breakdown { padding: 0 14px 12px; border-top: 1px dashed var(--line); }
@@ -73,7 +74,7 @@
 /* Club badges */
 .team { display: inline-flex; align-items: center; gap: 7px; vertical-align: middle; }
 .crest { width: 28px; height: 28px; object-fit: contain; flex: none; filter: drop-shadow(0 0 1px rgba(242, 239, 230, 0.55)); }
-.pos { font-size: 0.7rem; font-weight: 600; font-variant-numeric: tabular-nums; min-width: 1.7em; padding: 1px 4px; text-align: center; border-radius: 4px; border: 1px solid var(--line); background: var(--raised); color: var(--muted); line-height: 1.4; }
+.pos { font-size: 0.75rem; font-weight: 600; font-variant-numeric: tabular-nums; min-width: 1.7em; padding: 1px 4px; text-align: center; border-radius: 4px; border: 1px solid var(--line); background: var(--raised); color: var(--muted); line-height: 1.4; }
 .teams { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
 .styles-line { font-size: 0.75rem; color: var(--muted); margin: 8px 0 2px; }
 .vs-side .form-bar { justify-content: center; margin: 2px 0 4px; }
@@ -101,14 +102,16 @@
 .card > button:active { background: color-mix(in srgb, var(--ink) 4%, transparent); }
 .card > button:focus-visible { border-radius: 20px; }
 .card.must { border: 1px solid color-mix(in srgb, var(--must) 70%, transparent);
-  background: radial-gradient(120% 80% at 50% -25%, color-mix(in srgb, var(--must) 28%, var(--card)), var(--card) 65%);
+  background: radial-gradient(120% 80% at 50% -25%,  /* eased stops: the glow fades out without a visible edge */
+    color-mix(in srgb, var(--must) 28%, var(--card)), color-mix(in srgb, var(--must) 20.7%, var(--card)) 17%,
+    color-mix(in srgb, var(--must) 11%, var(--card)) 33%, color-mix(in srgb, var(--must) 3.4%, var(--card)) 49%, var(--card) 65%);
   box-shadow: 0 16px 40px -22px color-mix(in srgb, var(--must) 70%, transparent); }
 .card.rec { border-color: color-mix(in srgb, var(--rec) 55%, var(--line)); }
 .card.must.fav { border-color: var(--must); }
 
 .meta { font-size: 0.82rem; align-self: center; gap: 4px 8px; }
 .meta .ko { color: var(--ink); font-weight: 650; font-variant-numeric: tabular-nums; }
-.badge { font-size: 0.72rem; font-weight: 650; padding: 2px 9px; border-radius: 999px; background: var(--must); color: var(--night); }
+.badge { font-size: 0.75rem; font-weight: 650; padding: 2px 9px; border-radius: 999px; background: var(--must); color: var(--night); }
 .badge.rec { background: transparent; color: var(--rec); border: 1px solid var(--rec); }
 
 /* The score ring */

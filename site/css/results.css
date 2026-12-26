@@ -20,8 +20,8 @@
 
 /* Frozen pre-match score on results */
 .interest { margin-left: auto; font-weight: 750; font-variant-numeric: tabular-nums; font-size: 0.8rem;
-  padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: #2FBF71; }
-.interest.must { background: var(--must-soft); color: #2FBF71; }
-.interest.rec { background: #1B2E1A; color: var(--rec); }
+  padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--link); }
+.interest.must { background: var(--must-soft); color: var(--link); }
+.interest.rec { background: color-mix(in srgb, var(--rec) 14%, var(--card)); color: var(--rec); }
 .before { margin: 0 0 10px; font-size: 0.86rem; }
 .card.result .meta { width: 100%; }

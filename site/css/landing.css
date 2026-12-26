@@ -37,7 +37,7 @@
 /* Landing: when the content is taller than the screen it scrolls from the top instead of being cut off */
 .landing { display: flex; }
 .landing-inner { margin: auto; }
-.landing-logo { width: min(220px, 56vw, 26vh); }
+.landing-logo { width: min(220px, 56vw, 26vh); width: min(220px, 56vw, 26svh); }
 @media (min-width: 720px) {
   .landing-inner { max-width: 720px; }
   .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }

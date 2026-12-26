@@ -214,7 +214,7 @@ async function renderTeam() {
     teamPages.set(mine, p);
   }
   if (load(MYTEAM_KEY, null) !== mine) return;  // picked another team while loading
-  root.replaceChildren(teamPicker(mine), teamHeader(p),
+  fill(root, teamPicker(mine), teamHeader(p),
     p.story.length ? section("Season so far", el("ul", { class: "tm-story" }, p.story.map(s => el("li", {}, s)))) : null,
     nextMatch(p, row), headToHead(p), tableSlice(p), lastSeason(p), numbers(p), recentResults(p), comingUp(p), playerLists(p));
 }

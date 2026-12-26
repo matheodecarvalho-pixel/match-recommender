@@ -75,7 +75,7 @@ async function renderResults() {
     if (!byDay.has(m.day)) byDay.set(m.day, []);
     byDay.get(m.day).push(m);
   }
-  list.replaceChildren(
+  fill(list,
     found.length ? el("p", { class: "quiet" }, `${found.length} match${found.length === 1 ? "" : "es"}${q ? ` for “${document.getElementById("search").value.trim()}”` : " this season"}`)
       : el("p", { class: "empty" }, "No results for this search."),
     ...[...byDay.entries()].map(([day, ms]) => el("section", { class: "day" }, el("h2", {}, dayLabel(day)),

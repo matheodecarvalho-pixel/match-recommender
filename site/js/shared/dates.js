@@ -13,6 +13,13 @@ function dayLabel(iso) {
   return dayFmt.format(new Date(iso + "T12:00:00Z"));  // noon UTC: the same date in Paris
 }
 
+// Short day for a card that has no day heading above it: "Today", "Tomorrow" or "Wed 30 Dec".
+const shortDayFmt = new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "Europe/Paris" });
+function shortDay(iso) {
+  const label = dayLabel(iso);
+  return label === "Today" || label === "Tomorrow" ? label : shortDayFmt.format(new Date(iso + "T12:00:00Z")).replace(",", "");
+}
+
 // "1 match", "3 matches", "2 games": one and many come from the sport.
 const countOf = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 

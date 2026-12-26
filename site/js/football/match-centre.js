@@ -38,7 +38,7 @@ async function paintCentre(node) {
     const f = fmt || (v => v ?? "–");
     return el("tr", {}, el("td", {}, f(stats.home[k])), el("th", { scope: "row" }, label), el("td", {}, f(stats.away[k])));
   }) : [];
-  centre.replaceChildren(
+  fill(centre,
     info.events.length ? el("ul", { class: "events" }, info.events.map(line)) : el("p", { class: "quiet" }, "No goals yet."),
     rows.length ? el("table", { class: "stats" },
       el("thead", {}, el("tr", {}, el("th", {}, m.home), el("th", {}), el("th", {}, m.away))),

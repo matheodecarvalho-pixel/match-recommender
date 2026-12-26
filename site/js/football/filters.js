@@ -21,8 +21,11 @@ function setupTabs() {
 function compsLabel() {
   const all = [...new Set(data.matches.map(m => m.competition))];
   const shown = all.filter(c => !hidden.has(c));
-  document.getElementById("comps-label").textContent =
-    shown.length === all.length ? "All competitions" : shown.length === 1 ? shown[0] : `${shown.length} of ${all.length} competitions`;
+  const text = shown.length === all.length ? "All competitions" : shown.length === 1 ? shown[0] : `${shown.length} of ${all.length} competitions`;
+  // Phones have no room for the full label next to the sort buttons: they show the short one, never a cut-off "A...".
+  document.getElementById("comps-label").textContent = text;
+  document.getElementById("comps-short").textContent = shown.length === all.length ? "All" : `${shown.length} of ${all.length}`;
+  document.getElementById("open-comps").setAttribute("aria-label", `Competitions: ${text}`);
 }
 
 function renderChips() {

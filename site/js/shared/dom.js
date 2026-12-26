@@ -15,3 +15,8 @@ function el(tag, attrs = {}, ...children) {
   for (const c of children.flat()) if (c != null) node.append(c);
   return node;
 }
+
+// Replaces what is inside a node. Empty slots (null) are skipped: replaceChildren() alone would print the word "null".
+function fill(node, ...children) {
+  node.replaceChildren(...children.flat().filter(c => c != null));
+}

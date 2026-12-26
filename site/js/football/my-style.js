@@ -38,7 +38,7 @@ function startStyleQuiz() {
   const step = i => {
     if (i === STYLE_QUIZ.length) return finish();
     const { q, a } = STYLE_QUIZ[i];
-    view.replaceChildren(
+    fill(view,
       el("p", { class: "quiz-step" }, `Question ${i + 1} of ${STYLE_QUIZ.length}`),
       el("div", { class: "quiz-bar" }, el("div", { style: `width:${(i / STYLE_QUIZ.length) * 100}%` })),
       el("h3", {}, q),
@@ -58,7 +58,7 @@ function startStyleQuiz() {
     saveStyle();
     const loved = Object.entries(prefs).filter(([, v]) => v > 0).sort((x, y) => y[1] - x[1]).map(([k]) => STYLE_INFO[k][1]);
     const picks = data.matches.map(rescore).filter(m => m.styleBonus.points > 0).sort((x, y) => y.score - x.score).slice(0, 3);
-    view.replaceChildren(
+    fill(view,
       el("p", { class: "quiz-step" }, "Your football style"),
       el("h3", { class: "profile" }, profile),
       loved.length ? el("p", {}, "You enjoy: " + loved.join(", ")) : null,
