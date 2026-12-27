@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:38:27.461683+01:00",
+ "generated_at": "2026-12-27T13:17:21.477243+01:00",
  "window_days": 7,
  "favourites": [],
  "favourite_boost": 0,
@@ -4400,6 +4400,144 @@
    }
   },
   {
+   "id": "fd-558476",
+   "competition": "Serie A",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2027-01-03T12:30:00+01:00",
+   "day": "2027-01-03",
+   "home": "Inter",
+   "away": "Sassuolo",
+   "score": 41,
+   "base": 38.0,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "3.8 goals per game lately · Wins in last 5: 2 v 2",
+   "story_sides": {
+    "home": [
+     "5.4 goals per game lately"
+    ],
+    "away": [
+     "2.2 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.5,
+     "points": 12.5,
+     "kind": "form",
+     "reason": "Wins in last 5: 2 v 2"
+    },
+    "stakes": {
+     "value": 0.421,
+     "points": 8.4,
+     "kind": "stakes_title"
+    },
+    "entertainment": {
+     "value": 0.95,
+     "points": 14.3,
+     "kind": "entertainment",
+     "reason": "3.8 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.563,
+     "points": 2.8
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Inter": 2,
+    "Sassuolo": 15
+   },
+   "forms": {
+    "Inter": [
+     [
+      "W",
+      "4-0",
+      "Genoa"
+     ],
+     [
+      "D",
+      "4-4",
+      "Frosinone"
+     ],
+     [
+      "L",
+      "1-2",
+      "Borussia Dortmund"
+     ],
+     [
+      "D",
+      "3-3",
+      "Torino"
+     ],
+     [
+      "W",
+      "5-1",
+      "Lecce"
+     ]
+    ],
+    "Sassuolo": [
+     [
+      "L",
+      "0-2",
+      "Genoa"
+     ],
+     [
+      "D",
+      "0-0",
+      "Napoli"
+     ],
+     [
+      "L",
+      "1-2",
+      "Venezia"
+     ],
+     [
+      "W",
+      "1-0",
+      "Lecce"
+     ],
+     [
+      "W",
+      "4-1",
+      "Parma"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401874793",
+    "league": "ita.1",
+    "teams": [
+     "110",
+     "3997"
+    ],
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
    "id": "fd-560706",
    "competition": "Premier League",
    "stage": "REGULAR_SEASON",
@@ -6047,68 +6185,70 @@
   "Conference League: 0 matches between 3 days ago and 10 days ahead"
  ],
  "crests": {
-  "Osasuna": "https://crests.football-data.org/79.png",
-  "Casa Pia": "https://crests.football-data.org/6618.png",
   "Leeds United": "https://crests.football-data.org/341.png",
-  "Frosinone": "https://crests.football-data.org/470.png",
-  "Rayo Vallecano": "https://crests.football-data.org/87.png",
-  "Auxerre": "https://crests.football-data.org/519.png",
-  "Real Sociedad": "https://crests.football-data.org/92.png",
-  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
-  "Coventry City": "https://crests.football-data.org/1076.png",
-  "Sunderland": "https://crests.football-data.org/71.png",
-  "Hull City": "https://crests.football-data.org/322.png",
   "Fulham": "https://crests.football-data.org/63.png",
+  "Newcastle United": "https://crests.football-data.org/67.png",
+  "Lorient": "https://crests.football-data.org/525.png",
+  "Lazio": "https://crests.football-data.org/110.png",
+  "Liverpool": "https://crests.football-data.org/64.png",
   "Famalicão": "https://crests.football-data.org/5531.png",
+  "Porto": "https://crests.football-data.org/503.png",
   "Gil Vicente": "https://crests.football-data.org/5533.png",
-  "Marítimo": "https://crests.football-data.org/5575.png",
-  "Valencia": "https://crests.football-data.org/95.png",
+  "Angers": "https://crests.football-data.org/532.png",
+  "Crystal Palace": "https://crests.football-data.org/354.png",
+  "Sunderland": "https://crests.football-data.org/71.png",
+  "Sporting CP": "https://crests.football-data.org/498.png",
+  "Casa Pia": "https://crests.football-data.org/6618.png",
+  "Marseille": "https://crests.football-data.org/516.png",
+  "Alverca": "https://crests.football-data.org/7822.png",
+  "Sassuolo": "https://crests.football-data.org/471.png",
+  "Manchester United": "https://crests.football-data.org/66.png",
+  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
+  "Arouca": "https://crests.football-data.org/712.png",
+  "AC Milan": "https://crests.football-data.org/98.png",
+  "Cagliari": "https://crests.football-data.org/104.png",
+  "Toulouse": "https://crests.football-data.org/511.png",
+  "Chelsea": "https://crests.football-data.org/61.png",
+  "Ipswich Town": "https://crests.football-data.org/349.png",
+  "Aston Villa": "https://crests.football-data.org/58.png",
+  "Amadora": "https://crests.football-data.org/9136.png",
+  "Auxerre": "https://crests.football-data.org/519.png",
+  "Hull City": "https://crests.football-data.org/322.png",
+  "Arsenal": "https://crests.football-data.org/57.png",
+  "Roma": "https://crests.football-data.org/100.png",
   "Troyes": "https://crests.football-data.org/531.png",
   "Fiorentina": "https://crests.football-data.org/99.png",
-  "Crystal Palace": "https://crests.football-data.org/354.png",
-  "Aston Villa": "https://crests.football-data.org/58.png",
-  "Everton": "https://crests.football-data.org/62.png",
-  "Chelsea": "https://crests.football-data.org/61.png",
-  "Arouca": "https://crests.football-data.org/712.png",
-  "Lorient": "https://crests.football-data.org/525.png",
-  "Espanyol": "https://crests.football-data.org/80.png",
-  "Manchester United": "https://crests.football-data.org/66.png",
+  "Coventry City": "https://crests.football-data.org/1076.png",
+  "Rayo Vallecano": "https://crests.football-data.org/87.png",
+  "Estoril Praia": "https://crests.football-data.org/582.png",
   "Venezia": "https://crests.football-data.org/454.png",
+  "Manchester City": "https://crests.football-data.org/65.png",
+  "Nottingham Forest": "https://crests.football-data.org/351.png",
+  "Osasuna": "https://crests.football-data.org/79.png",
+  "Everton": "https://crests.football-data.org/62.png",
+  "Marítimo": "https://crests.football-data.org/5575.png",
+  "Brest": "https://crests.football-data.org/512.png",
+  "Monaco": "https://crests.football-data.org/548.png",
+  "Brentford": "https://crests.football-data.org/402.png",
+  "Frosinone": "https://crests.football-data.org/470.png",
+  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
   "Braga": "https://crests.football-data.org/5613.png",
-  "Levante": "https://crests.football-data.org/88.png",
+  "Real Sociedad": "https://crests.football-data.org/92.png",
+  "Torino": "https://crests.football-data.org/586.png",
   "Rennes": "https://crests.football-data.org/529.png",
   "Nacional": "https://crests.football-data.org/5529.png",
-  "Amadora": "https://crests.football-data.org/9136.png",
-  "Monaco": "https://crests.football-data.org/548.png",
-  "Nottingham Forest": "https://crests.football-data.org/351.png",
-  "Arsenal": "https://crests.football-data.org/57.png",
-  "Barcelona": "https://crests.football-data.org/81.png",
-  "Estoril Praia": "https://crests.football-data.org/582.png",
-  "Newcastle United": "https://crests.football-data.org/67.png",
-  "Brentford": "https://crests.football-data.org/402.png",
-  "Manchester City": "https://crests.football-data.org/65.png",
-  "AC Milan": "https://crests.football-data.org/98.png",
   "Santa Clara": "https://crests.football-data.org/5530.png",
-  "Nice": "https://crests.football-data.org/522.png",
-  "Toulouse": "https://crests.football-data.org/511.png",
-  "Lazio": "https://crests.football-data.org/110.png",
-  "Alverca": "https://crests.football-data.org/7822.png",
-  "Cagliari": "https://crests.football-data.org/104.png",
-  "Angers": "https://crests.football-data.org/532.png",
-  "Roma": "https://crests.football-data.org/100.png",
-  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
-  "Sporting CP": "https://crests.football-data.org/498.png",
-  "Ipswich Town": "https://crests.football-data.org/349.png",
+  "Valencia": "https://crests.football-data.org/95.png",
   "Genoa": "https://crests.football-data.org/107.png",
-  "Brest": "https://crests.football-data.org/512.png",
-  "Monza": "https://crests.football-data.org/5911.png",
-  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
-  "Liverpool": "https://crests.football-data.org/64.png",
-  "Marseille": "https://crests.football-data.org/516.png",
-  "Benfica": "https://crests.football-data.org/1903.png",
-  "Torino": "https://crests.football-data.org/586.png",
+  "Inter": "https://crests.football-data.org/108.png",
   "Atlético Madrid": "https://crests.football-data.org/78.png",
-  "Porto": "https://crests.football-data.org/503.png"
+  "Nice": "https://crests.football-data.org/522.png",
+  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
+  "Espanyol": "https://crests.football-data.org/80.png",
+  "Monza": "https://crests.football-data.org/5911.png",
+  "Benfica": "https://crests.football-data.org/1903.png",
+  "Levante": "https://crests.football-data.org/88.png",
+  "Barcelona": "https://crests.football-data.org/81.png"
  },
  "styles": {
   "AC Milan": {
@@ -6239,6 +6379,10 @@
    "style": "low_block",
    "confidence": "high"
   },
+  "Inter": {
+   "style": "possession",
+   "confidence": "high"
+  },
   "Ipswich Town": {
    "style": "low_block",
    "confidence": "high"
@@ -6326,6 +6470,10 @@
   "Santa Clara": {
    "style": "direct",
    "confidence": "high"
+  },
+  "Sassuolo": {
+   "style": "possession",
+   "confidence": "medium"
   },
   "Sporting CP": {
    "style": "possession",
