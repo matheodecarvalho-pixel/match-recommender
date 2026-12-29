@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:00:19.186752+01:00",
+ "generated_at": "2026-12-29T12:24:09.028710+01:00",
  "window_days": 7,
  "favourites": [],
  "favourite_boost": 0,
@@ -31,8 +31,8 @@
    "day": "2026-12-29",
    "home": "Benfica",
    "away": "Sporting CP",
-   "score": 98,
-   "base": 90.5,
+   "score": 100,
+   "base": 94.0,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -61,8 +61,8 @@
      "reason": "Both teams in form"
     },
     "stakes": {
-     "value": 0.441,
-     "points": 8.8,
+     "value": 0.451,
+     "points": 9.0,
      "kind": "stakes_title"
     },
     "entertainment": {
@@ -94,10 +94,10 @@
      "reason": "Heavyweights: #18 v #15 in the UEFA rankings"
     },
     "par": {
-     "value": 0.667,
-     "points": 6.7,
+     "value": 1.0,
+     "points": 10.0,
      "kind": "giant_gap",
-     "reason": "Sporting CP 10 pts off the top: under par"
+     "reason": "Sporting CP 13 pts off the top: under par"
     }
    },
    "tier1_rivalry": true,
@@ -2486,6 +2486,149 @@
    }
   },
   {
+   "id": "fd-567409",
+   "competition": "Primeira Liga",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2027-01-02T21:30:00+01:00",
+   "day": "2027-01-02",
+   "home": "Sporting CP",
+   "away": "Santa Clara",
+   "score": 57,
+   "base": 52.4,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Wins in last 5: 3 v 2 · 2.9 goals per game lately · Sporting CP 13 pts off the top: under par",
+   "story_sides": {
+    "home": [
+     "3.0 goals per game lately",
+     "13 pts off the top: under par"
+    ],
+    "away": [
+     "2.8 goals per game lately"
+    ],
+    "both": [
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.6,
+     "points": 15.0,
+     "kind": "form",
+     "reason": "Wins in last 5: 3 v 2"
+    },
+    "stakes": {
+     "value": 0.451,
+     "points": 9.0,
+     "kind": "stakes_europe"
+    },
+    "entertainment": {
+     "value": 0.725,
+     "points": 10.9,
+     "kind": "entertainment",
+     "reason": "2.9 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.911,
+     "points": 4.6,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.143,
+     "points": 2.9
+    },
+    "par": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "giant_gap",
+     "reason": "Sporting CP 13 pts off the top: under par"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Sporting CP": 3,
+    "Santa Clara": 4
+   },
+   "forms": {
+    "Sporting CP": [
+     [
+      "L",
+      "0-2",
+      "Porto"
+     ],
+     [
+      "W",
+      "3-2",
+      "Marítimo"
+     ],
+     [
+      "D",
+      "0-0",
+      "Roma"
+     ],
+     [
+      "W",
+      "4-0",
+      "Gil Vicente"
+     ],
+     [
+      "W",
+      "3-1",
+      "Estoril Praia"
+     ]
+    ],
+    "Santa Clara": [
+     [
+      "W",
+      "2-0",
+      "Moreirense"
+     ],
+     [
+      "D",
+      "2-2",
+      "Porto"
+     ],
+     [
+      "L",
+      "0-2",
+      "Estoril Praia"
+     ],
+     [
+      "D",
+      "1-1",
+      "Vitória SC"
+     ],
+     [
+      "W",
+      "4-0",
+      "Amadora"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401885340",
+    "league": "por.1",
+    "teams": [
+     "2250",
+     "12215"
+    ],
+    "us_tv": []
+   }
+  },
+  {
    "id": "fd-560715",
    "competition": "Premier League",
    "stage": "REGULAR_SEASON",
@@ -2779,7 +2922,7 @@
    "home": "Vitória SC",
    "away": "Rio Ave",
    "score": 53,
-   "base": 48.4,
+   "base": 48.8,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -2805,8 +2948,8 @@
      "points": 9.2
     },
     "stakes": {
-     "value": 0.882,
-     "points": 17.6,
+     "value": 0.902,
+     "points": 18.0,
      "kind": "stakes_relegation",
      "reason": "Relegation battle"
     },
@@ -2921,7 +3064,7 @@
    "home": "Casa Pia",
    "away": "Famalicão",
    "score": 52,
-   "base": 48.1,
+   "base": 48.3,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -2946,8 +3089,8 @@
      "points": 9.2
     },
     "stakes": {
-     "value": 0.441,
-     "points": 8.8,
+     "value": 0.451,
+     "points": 9.0,
      "kind": "stakes_relegation"
     },
     "entertainment": {
@@ -3338,142 +3481,6 @@
      "ESPN Deportes",
      "ESPN+"
     ]
-   }
-  },
-  {
-   "id": "fd-567394",
-   "competition": "Primeira Liga",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-28T21:45:00+01:00",
-   "day": "2026-12-28",
-   "home": "Porto",
-   "away": "Nacional",
-   "score": 51,
-   "base": 46.5,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Both teams in form · 3.2 goals per game lately",
-   "story_sides": {
-    "home": [
-     "4.2 goals per game lately"
-    ],
-    "away": [
-     "2.2 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.917,
-     "points": 22.9,
-     "kind": "both_in_form",
-     "reason": "Both teams in form"
-    },
-    "stakes": {
-     "value": 0.441,
-     "points": 8.8,
-     "kind": "stakes_title"
-    },
-    "entertainment": {
-     "value": 0.8,
-     "points": 12.0,
-     "kind": "entertainment",
-     "reason": "3.2 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.567,
-     "points": 2.8
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Porto": 1,
-    "Nacional": 11
-   },
-   "forms": {
-    "Porto": [
-     [
-      "W",
-      "2-0",
-      "Sporting CP"
-     ],
-     [
-      "D",
-      "2-2",
-      "Santa Clara"
-     ],
-     [
-      "W",
-      "2-1",
-      "Liverpool"
-     ],
-     [
-      "W",
-      "3-2",
-      "Amadora"
-     ],
-     [
-      "W",
-      "4-3",
-      "Famalicão"
-     ]
-    ],
-    "Nacional": [
-     [
-      "W",
-      "1-0",
-      "Acad. Viseu"
-     ],
-     [
-      "W",
-      "2-1",
-      "Marítimo"
-     ],
-     [
-      "L",
-      "0-4",
-      "Benfica"
-     ],
-     [
-      "W",
-      "1-0",
-      "Casa Pia"
-     ],
-     [
-      "D",
-      "1-1",
-      "Moreirense"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401885352",
-    "league": "por.1",
-    "teams": [
-     "437",
-     "3472"
-    ],
-    "us_tv": []
    }
   },
   {
@@ -3902,145 +3909,145 @@
    }
   },
   {
-   "id": "fd-567398",
-   "competition": "Primeira Liga",
+   "id": "fd-564803",
+   "competition": "La Liga",
    "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-28T19:45:00+01:00",
-   "day": "2026-12-28",
-   "home": "Gil Vicente",
-   "away": "Arouca",
-   "score": 48,
-   "base": 44.0,
+   "kickoff_paris": "2027-01-04T21:00:00+01:00",
+   "day": "2027-01-04",
+   "home": "Real Betis",
+   "away": "Alavés",
+   "score": 49,
+   "base": 45.5,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Fight for Europe · 2.4 goals per game lately · Evenly matched",
+   "story": "3.6 goals per game lately · Wins in last 5: 1 v 3 · Alavés usually finish 15th: punching above their weight",
    "story_sides": {
     "home": [
-     "2.8 goals per game lately"
+     "3.4 goals per game lately"
     ],
     "away": [
-     "2.0 goals per game lately"
+     "3.8 goals per game lately",
+     "Usually finish 15th: punching above their weight"
     ],
-    "both": [
-     "Fight for Europe",
-     "Evenly matched"
-    ]
+    "both": []
    },
    "breakdown": {
     "form": {
-     "value": 0.4,
-     "points": 10.0
+     "value": 0.533,
+     "points": 13.3,
+     "kind": "form",
+     "reason": "Wins in last 5: 1 v 3"
     },
     "stakes": {
-     "value": 0.882,
-     "points": 17.6,
-     "kind": "stakes_europe",
-     "reason": "Fight for Europe"
+     "value": 0.453,
+     "points": 9.1,
+     "kind": "stakes_europe"
     },
     "entertainment": {
-     "value": 0.6,
-     "points": 9.0,
+     "value": 0.9,
+     "points": 13.5,
      "kind": "entertainment",
-     "reason": "2.4 goals per game lately"
+     "reason": "3.6 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.805,
-     "points": 4.0,
-     "kind": "closeness",
-     "reason": "Evenly matched"
+     "value": 0.682,
+     "points": 3.4
     },
     "revenge": {
      "value": 0.0,
      "points": 0.0
     },
     "big_match": {
-     "value": 0.022,
-     "points": 0.4
+     "value": 0.0,
+     "points": 0.0
     },
     "par": {
-     "value": 0.3,
-     "points": 3.0,
+     "value": 0.625,
+     "points": 6.2,
      "kind": "par_over",
-     "reason": "Gil Vicente usually finish 10th: punching above their weight"
+     "reason": "Alavés usually finish 15th: punching above their weight"
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Gil Vicente": 6,
-    "Arouca": 7
+    "Real Betis": 4,
+    "Alavés": 9
    },
    "forms": {
-    "Gil Vicente": [
-     [
-      "W",
-      "2-1",
-      "Santa Clara"
-     ],
-     [
-      "W",
-      "4-1",
-      "Estoril Praia"
-     ],
+    "Real Betis": [
      [
       "L",
       "0-1",
-      "Amadora"
-     ],
-     [
-      "L",
-      "0-4",
-      "Sporting CP"
+      "Rayo Vallecano"
      ],
      [
       "W",
-      "1-0",
-      "Alverca"
-     ]
-    ],
-    "Arouca": [
-     [
-      "L",
-      "0-1",
-      "Famalicão"
+      "6-5",
+      "Atlético Madrid"
      ],
      [
       "D",
       "0-0",
-      "Rio Ave"
+      "Como"
+     ],
+     [
+      "D",
+      "1-1",
+      "Racing Santander"
      ],
      [
       "L",
-      "2-3",
-      "Braga"
+      "1-2",
+      "Athletic Club"
+     ]
+    ],
+    "Alavés": [
+     [
+      "W",
+      "3-1",
+      "Deportivo La Coruña"
+     ],
+     [
+      "W",
+      "2-1",
+      "Real Madrid"
      ],
      [
       "D",
-      "1-1",
-      "Acad. Viseu"
+      "2-2",
+      "Espanyol"
      ],
      [
       "D",
-      "1-1",
-      "Casa Pia"
+      "3-3",
+      "Levante"
+     ],
+     [
+      "W",
+      "2-0",
+      "Elche"
      ]
     ]
    },
    "espn": {
-    "id": "401885355",
-    "league": "por.1",
+    "id": "401882756",
+    "league": "esp.1",
     "teams": [
-     "3699",
-     "15784"
+     "244",
+     "96"
     ],
-    "us_tv": []
+    "us_tv": [
+     "ESPN Deportes",
+     "ESPN+"
+    ]
    }
   },
   {
@@ -4596,148 +4603,6 @@
     "us_tv": [
      "Paramount+"
     ]
-   }
-  },
-  {
-   "id": "fd-567409",
-   "competition": "Primeira Liga",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2027-01-02T21:30:00+01:00",
-   "day": "2027-01-02",
-   "home": "Sporting CP",
-   "away": "Santa Clara",
-   "score": 45,
-   "base": 41.3,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Wins in last 5: 3 v 2 · 2.9 goals per game lately · Santa Clara usually finish 11th: punching above their weight",
-   "story_sides": {
-    "home": [
-     "3.0 goals per game lately"
-    ],
-    "away": [
-     "2.8 goals per game lately",
-     "Usually finish 11th: punching above their weight"
-    ],
-    "both": [
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.6,
-     "points": 15.0,
-     "kind": "form",
-     "reason": "Wins in last 5: 3 v 2"
-    },
-    "stakes": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "entertainment": {
-     "value": 0.725,
-     "points": 10.9,
-     "kind": "entertainment",
-     "reason": "2.9 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.911,
-     "points": 4.6,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.143,
-     "points": 2.9
-    },
-    "par": {
-     "value": 0.792,
-     "points": 7.9,
-     "kind": "par_over",
-     "reason": "Santa Clara usually finish 11th: punching above their weight"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Sporting CP": 3,
-    "Santa Clara": 4
-   },
-   "forms": {
-    "Sporting CP": [
-     [
-      "L",
-      "0-2",
-      "Porto"
-     ],
-     [
-      "W",
-      "3-2",
-      "Marítimo"
-     ],
-     [
-      "D",
-      "0-0",
-      "Roma"
-     ],
-     [
-      "W",
-      "4-0",
-      "Gil Vicente"
-     ],
-     [
-      "W",
-      "3-1",
-      "Estoril Praia"
-     ]
-    ],
-    "Santa Clara": [
-     [
-      "W",
-      "2-0",
-      "Moreirense"
-     ],
-     [
-      "D",
-      "2-2",
-      "Porto"
-     ],
-     [
-      "L",
-      "0-2",
-      "Estoril Praia"
-     ],
-     [
-      "D",
-      "1-1",
-      "Vitória SC"
-     ],
-     [
-      "W",
-      "4-0",
-      "Amadora"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401885340",
-    "league": "por.1",
-    "teams": [
-     "2250",
-     "12215"
-    ],
-    "us_tv": []
    }
   },
   {
@@ -5849,6 +5714,146 @@
    }
   },
   {
+   "id": "fd-567348",
+   "competition": "Primeira Liga",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2027-01-04T21:15:00+01:00",
+   "day": "2027-01-04",
+   "home": "Estoril Praia",
+   "away": "Marítimo",
+   "score": 41,
+   "base": 37.8,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Relegation battle · 3.0 goals per game lately · Evenly matched",
+   "story_sides": {
+    "home": [
+     "3.0 goals per game lately"
+    ],
+    "away": [
+     "3.0 goals per game lately"
+    ],
+    "both": [
+     "Relegation battle",
+     "Evenly matched"
+    ]
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.167,
+     "points": 4.2
+    },
+    "stakes": {
+     "value": 0.902,
+     "points": 18.0,
+     "kind": "stakes_relegation",
+     "reason": "Relegation battle"
+    },
+    "entertainment": {
+     "value": 0.75,
+     "points": 11.2,
+     "kind": "entertainment",
+     "reason": "3.0 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.885,
+     "points": 4.4,
+     "kind": "closeness",
+     "reason": "Evenly matched"
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Estoril Praia": 18,
+    "Marítimo": 17
+   },
+   "forms": {
+    "Estoril Praia": [
+     [
+      "L",
+      "0-4",
+      "Porto"
+     ],
+     [
+      "L",
+      "1-4",
+      "Gil Vicente"
+     ],
+     [
+      "D",
+      "0-0",
+      "Vitória SC"
+     ],
+     [
+      "W",
+      "2-0",
+      "Santa Clara"
+     ],
+     [
+      "L",
+      "1-3",
+      "Sporting CP"
+     ]
+    ],
+    "Marítimo": [
+     [
+      "L",
+      "1-2",
+      "Nacional"
+     ],
+     [
+      "L",
+      "2-3",
+      "Sporting CP"
+     ],
+     [
+      "L",
+      "1-2",
+      "Rio Ave"
+     ],
+     [
+      "D",
+      "1-1",
+      "Amadora"
+     ],
+     [
+      "L",
+      "0-2",
+      "Braga"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401885400",
+    "league": "por.1",
+    "teams": [
+     "12216",
+     "552"
+    ],
+    "us_tv": []
+   }
+  },
+  {
    "id": "fd-558472",
    "competition": "Serie A",
    "stage": "REGULAR_SEASON",
@@ -6403,140 +6408,6 @@
    }
   },
   {
-   "id": "fd-567399",
-   "competition": "Primeira Liga",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2026-12-28T19:00:00+01:00",
-   "day": "2026-12-28",
-   "home": "Marítimo",
-   "away": "Braga",
-   "score": 36,
-   "base": 32.8,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "3.7 goals per game lately",
-   "story_sides": {
-    "home": [
-     "3.0 goals per game lately"
-    ],
-    "away": [
-     "4.4 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.333,
-     "points": 8.3
-    },
-    "stakes": {
-     "value": 0.441,
-     "points": 8.8,
-     "kind": "stakes_europe"
-    },
-    "entertainment": {
-     "value": 0.925,
-     "points": 13.9,
-     "kind": "entertainment",
-     "reason": "3.7 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.363,
-     "points": 1.8
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Marítimo": 17,
-    "Braga": 5
-   },
-   "forms": {
-    "Marítimo": [
-     [
-      "L",
-      "0-2",
-      "Santa Clara"
-     ],
-     [
-      "L",
-      "1-2",
-      "Nacional"
-     ],
-     [
-      "L",
-      "2-3",
-      "Sporting CP"
-     ],
-     [
-      "L",
-      "1-2",
-      "Rio Ave"
-     ],
-     [
-      "D",
-      "1-1",
-      "Amadora"
-     ]
-    ],
-    "Braga": [
-     [
-      "W",
-      "3-2",
-      "Arouca"
-     ],
-     [
-      "L",
-      "0-1",
-      "SK Brann"
-     ],
-     [
-      "L",
-      "2-3",
-      "Benfica"
-     ],
-     [
-      "W",
-      "4-2",
-      "Egnatia"
-     ],
-     [
-      "W",
-      "3-2",
-      "Acad. Viseu"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401885354",
-    "league": "por.1",
-    "teams": [
-     "552",
-     "2994"
-    ],
-    "us_tv": []
-   }
-  },
-  {
    "id": "fd-559589",
    "competition": "Ligue 1",
    "stage": "REGULAR_SEASON",
@@ -6679,7 +6550,7 @@
    "home": "Estoril Praia",
    "away": "Alverca",
    "score": 35,
-   "base": 32.2,
+   "base": 32.4,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -6702,8 +6573,8 @@
      "points": 9.2
     },
     "stakes": {
-     "value": 0.441,
-     "points": 8.8,
+     "value": 0.451,
+     "points": 9.0,
      "kind": "stakes_relegation"
     },
     "entertainment": {
@@ -7762,8 +7633,8 @@
    "day": "2027-01-03",
    "home": "Moreirense",
    "away": "Acad. Viseu",
-   "score": 29,
-   "base": 27.1,
+   "score": 30,
+   "base": 27.3,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -7788,8 +7659,8 @@
      "points": 2.5
     },
     "stakes": {
-     "value": 0.441,
-     "points": 8.8,
+     "value": 0.451,
+     "points": 9.0,
      "kind": "stakes_europe"
     },
     "entertainment": {
@@ -8039,99 +7910,96 @@
   "Conference League: 0 matches between 3 days ago and 10 days ahead"
  ],
  "crests": {
-  "Lille": "https://crests.football-data.org/521.png",
-  "Como": "https://crests.football-data.org/7397.png",
-  "Sporting CP": "https://crests.football-data.org/498.png",
-  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
-  "Liverpool": "https://crests.football-data.org/64.png",
-  "Atalanta": "https://crests.football-data.org/102.png",
-  "Nottingham Forest": "https://crests.football-data.org/351.png",
-  "Frosinone": "https://crests.football-data.org/470.png",
-  "Racing Santander": "https://crests.football-data.org/5335.png",
-  "Le Havre": "https://crests.football-data.org/533.png",
-  "Barcelona": "https://crests.football-data.org/81.png",
-  "Nacional": "https://crests.football-data.org/5529.png",
-  "Real Madrid": "https://crests.football-data.org/86.png",
-  "Venezia": "https://crests.football-data.org/454.png",
-  "Osasuna": "https://crests.football-data.org/79.png",
-  "Parma": "https://crests.football-data.org/112.png",
-  "Deportivo La Coruña": "https://crests.football-data.org/560.png",
   "Brest": "https://crests.football-data.org/512.png",
+  "Valencia": "https://crests.football-data.org/95.png",
+  "Acad. Viseu": "https://crests.football-data.org/5527.png",
+  "Everton": "https://crests.football-data.org/62.png",
+  "Nice": "https://crests.football-data.org/522.png",
   "Fiorentina": "https://crests.football-data.org/99.png",
-  "Leeds United": "https://crests.football-data.org/341.png",
-  "Santa Clara": "https://crests.football-data.org/5530.png",
-  "Espanyol": "https://crests.football-data.org/80.png",
-  "Napoli": "https://crests.football-data.org/113.png",
-  "Lecce": "https://crests.football-data.org/5890.png",
-  "Chelsea": "https://crests.football-data.org/61.png",
-  "Strasbourg": "https://crests.football-data.org/576.png",
-  "Coventry City": "https://crests.football-data.org/1076.png",
-  "Alverca": "https://crests.football-data.org/7822.png",
-  "Athletic Club": "https://crests.football-data.org/77.png",
   "Rennes": "https://crests.football-data.org/529.png",
-  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
-  "Málaga": "https://crests.football-data.org/84.png",
-  "Angers": "https://crests.football-data.org/532.png",
-  "Aston Villa": "https://crests.football-data.org/58.png",
+  "Chelsea": "https://crests.football-data.org/61.png",
   "Lorient": "https://crests.football-data.org/525.png",
+  "Sevilla": "https://crests.football-data.org/559.png",
+  "Vitória SC": "https://crests.football-data.org/5543.png",
+  "Paris FC": "https://crests.football-data.org/1045.png",
+  "Elche": "https://crests.football-data.org/285.png",
+  "Bologna": "https://crests.football-data.org/103.png",
+  "Famalicão": "https://crests.football-data.org/5531.png",
+  "Atalanta": "https://crests.football-data.org/102.png",
+  "Brentford": "https://crests.football-data.org/402.png",
+  "Lille": "https://crests.football-data.org/521.png",
+  "Udinese": "https://crests.football-data.org/115.png",
+  "Le Havre": "https://crests.football-data.org/533.png",
+  "Racing Santander": "https://crests.football-data.org/5335.png",
+  "AC Milan": "https://crests.football-data.org/98.png",
+  "Sunderland": "https://crests.football-data.org/71.png",
+  "Nottingham Forest": "https://crests.football-data.org/351.png",
+  "Torino": "https://crests.football-data.org/586.png",
+  "Parma": "https://crests.football-data.org/112.png",
+  "Santa Clara": "https://crests.football-data.org/5530.png",
+  "Fulham": "https://crests.football-data.org/63.png",
+  "Auxerre": "https://crests.football-data.org/519.png",
+  "Aston Villa": "https://crests.football-data.org/58.png",
+  "Napoli": "https://crests.football-data.org/113.png",
+  "Barcelona": "https://crests.football-data.org/81.png",
+  "Benfica": "https://crests.football-data.org/1903.png",
+  "Lyon": "https://crests.football-data.org/523.png",
+  "Troyes": "https://crests.football-data.org/531.png",
+  "Strasbourg": "https://crests.football-data.org/576.png",
+  "Leeds United": "https://crests.football-data.org/341.png",
+  "Inter": "https://crests.football-data.org/108.png",
+  "Lens": "https://crests.football-data.org/546.png",
+  "Sassuolo": "https://crests.football-data.org/471.png",
+  "Venezia": "https://crests.football-data.org/454.png",
+  "Espanyol": "https://crests.football-data.org/80.png",
   "Hull City": "https://crests.football-data.org/322.png",
+  "Alavés": "https://crests.football-data.org/263.png",
+  "Roma": "https://crests.football-data.org/100.png",
+  "Athletic Club": "https://crests.football-data.org/77.png",
+  "Real Madrid": "https://crests.football-data.org/86.png",
   "Villarreal": "https://crests.football-data.org/94.png",
   "Levante": "https://crests.football-data.org/88.png",
-  "Paris Saint-Germain": "https://crests.football-data.org/524.png",
-  "Everton": "https://crests.football-data.org/62.png",
-  "Valencia": "https://crests.football-data.org/95.png",
-  "Marseille": "https://crests.football-data.org/516.png",
-  "Lyon": "https://crests.football-data.org/523.png",
-  "Gil Vicente": "https://crests.football-data.org/5533.png",
-  "Paris FC": "https://crests.football-data.org/1045.png",
-  "AC Milan": "https://crests.football-data.org/98.png",
-  "Manchester United": "https://crests.football-data.org/66.png",
-  "Elche": "https://crests.football-data.org/285.png",
-  "Acad. Viseu": "https://crests.football-data.org/5527.png",
-  "Toulouse": "https://crests.football-data.org/511.png",
-  "Sunderland": "https://crests.football-data.org/71.png",
-  "Rayo Vallecano": "https://crests.football-data.org/87.png",
-  "Cagliari": "https://crests.football-data.org/104.png",
-  "Braga": "https://crests.football-data.org/5613.png",
-  "Juventus": "https://crests.football-data.org/109.png",
-  "Arsenal": "https://crests.football-data.org/57.png",
-  "Ipswich Town": "https://crests.football-data.org/349.png",
-  "Moreirense": "https://crests.football-data.org/583.png",
   "Manchester City": "https://crests.football-data.org/65.png",
-  "Benfica": "https://crests.football-data.org/1903.png",
-  "Marítimo": "https://crests.football-data.org/5575.png",
-  "Roma": "https://crests.football-data.org/100.png",
-  "Celta Vigo": "https://crests.football-data.org/558.png",
-  "Monaco": "https://crests.football-data.org/548.png",
+  "Marseille": "https://crests.football-data.org/516.png",
+  "Juventus": "https://crests.football-data.org/109.png",
+  "Rayo Vallecano": "https://crests.football-data.org/87.png",
+  "Paris Saint-Germain": "https://crests.football-data.org/524.png",
   "Estoril Praia": "https://crests.football-data.org/582.png",
-  "Troyes": "https://crests.football-data.org/531.png",
-  "Casa Pia": "https://crests.football-data.org/6618.png",
-  "Sassuolo": "https://crests.football-data.org/471.png",
-  "Torino": "https://crests.football-data.org/586.png",
-  "Rio Ave": "https://crests.football-data.org/496.png",
-  "Crystal Palace": "https://crests.football-data.org/354.png",
-  "Brentford": "https://crests.football-data.org/402.png",
-  "Vitória SC": "https://crests.football-data.org/5543.png",
-  "Genoa": "https://crests.football-data.org/107.png",
-  "Arouca": "https://crests.football-data.org/712.png",
-  "Inter": "https://crests.football-data.org/108.png",
-  "Sevilla": "https://crests.football-data.org/559.png",
-  "Bologna": "https://crests.football-data.org/103.png",
-  "Auxerre": "https://crests.football-data.org/519.png",
-  "Lazio": "https://crests.football-data.org/110.png",
-  "Atlético Madrid": "https://crests.football-data.org/78.png",
-  "Famalicão": "https://crests.football-data.org/5531.png",
-  "Le Mans": "https://crests.football-data.org/535.png",
-  "Newcastle United": "https://crests.football-data.org/67.png",
-  "Getafe": "https://crests.football-data.org/82.png",
-  "Fulham": "https://crests.football-data.org/63.png",
+  "Coventry City": "https://crests.football-data.org/1076.png",
+  "Lecce": "https://crests.football-data.org/5890.png",
+  "Sporting CP": "https://crests.football-data.org/498.png",
   "Monza": "https://crests.football-data.org/5911.png",
-  "Udinese": "https://crests.football-data.org/115.png",
-  "Lens": "https://crests.football-data.org/546.png",
-  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
+  "Crystal Palace": "https://crests.football-data.org/354.png",
+  "Cagliari": "https://crests.football-data.org/104.png",
+  "Como": "https://crests.football-data.org/7397.png",
+  "Deportivo La Coruña": "https://crests.football-data.org/560.png",
+  "Marítimo": "https://crests.football-data.org/5575.png",
+  "Newcastle United": "https://crests.football-data.org/67.png",
+  "Ipswich Town": "https://crests.football-data.org/349.png",
+  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
+  "Alverca": "https://crests.football-data.org/7822.png",
+  "Genoa": "https://crests.football-data.org/107.png",
+  "Toulouse": "https://crests.football-data.org/511.png",
+  "Liverpool": "https://crests.football-data.org/64.png",
+  "Osasuna": "https://crests.football-data.org/79.png",
   "Real Sociedad": "https://crests.football-data.org/92.png",
-  "Porto": "https://crests.football-data.org/503.png",
-  "Nice": "https://crests.football-data.org/522.png"
+  "Málaga": "https://crests.football-data.org/84.png",
+  "Arsenal": "https://crests.football-data.org/57.png",
+  "Atlético Madrid": "https://crests.football-data.org/78.png",
+  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
+  "Lazio": "https://crests.football-data.org/110.png",
+  "Angers": "https://crests.football-data.org/532.png",
+  "Manchester United": "https://crests.football-data.org/66.png",
+  "Monaco": "https://crests.football-data.org/548.png",
+  "Le Mans": "https://crests.football-data.org/535.png",
+  "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
+  "Frosinone": "https://crests.football-data.org/470.png",
+  "Rio Ave": "https://crests.football-data.org/496.png",
+  "Moreirense": "https://crests.football-data.org/583.png",
+  "Casa Pia": "https://crests.football-data.org/6618.png",
+  "Celta Vigo": "https://crests.football-data.org/558.png",
+  "Getafe": "https://crests.football-data.org/82.png",
+  "Real Betis": "https://crests.football-data.org/90.png"
  },
  "styles": {
   "AC Milan": {
@@ -8146,6 +8014,10 @@
    "style": "possession",
    "confidence": "medium"
   },
+  "Alavés": {
+   "style": "low_block",
+   "confidence": "high"
+  },
   "Alverca": {
    "style": "direct",
    "confidence": "high"
@@ -8153,10 +8025,6 @@
   "Angers": {
    "style": "chaos",
    "confidence": "medium"
-  },
-  "Arouca": {
-   "style": "possession",
-   "confidence": "low"
   },
   "Arsenal": {
    "style": "possession",
@@ -8194,10 +8062,6 @@
    "style": "pragmatic",
    "confidence": "high"
   },
-  "Braga": {
-   "style": "possession",
-   "confidence": "high"
-  },
   "Brentford": {
    "style": "direct",
    "confidence": "high"
@@ -8208,10 +8072,6 @@
   },
   "Brighton & Hove Albion": {
    "style": "possession",
-   "confidence": "high"
-  },
-  "Nacional": {
-   "style": "chaos",
    "confidence": "high"
   },
   "Cagliari": {
@@ -8284,10 +8144,6 @@
   },
   "Getafe": {
    "style": "direct",
-   "confidence": "high"
-  },
-  "Gil Vicente": {
-   "style": "press",
    "confidence": "high"
   },
   "Hull City": {
@@ -8414,16 +8270,16 @@
    "style": "low_block",
    "confidence": "high"
   },
-  "Porto": {
-   "style": "pragmatic",
-   "confidence": "high"
-  },
   "Racing Santander": {
    "style": "chaos",
    "confidence": "high"
   },
   "Rayo Vallecano": {
    "style": "chaos",
+   "confidence": "high"
+  },
+  "Real Betis": {
+   "style": "press",
    "confidence": "high"
   },
   "Real Madrid": {
