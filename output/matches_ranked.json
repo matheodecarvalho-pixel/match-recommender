@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:41:30.197745+01:00",
+ "generated_at": "2027-01-02T13:47:15.802115+01:00",
  "window_days": 7,
  "favourites": [],
  "favourite_boost": 0,
@@ -32,7 +32,7 @@
    "home": "Lazio",
    "away": "Inter",
    "score": 90,
-   "base": 82.6,
+   "base": 82.7,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -61,8 +61,8 @@
      "reason": "Wins in last 5: 4 v 2"
     },
     "stakes": {
-     "value": 0.842,
-     "points": 16.8,
+     "value": 0.847,
+     "points": 16.9,
      "kind": "stakes_title",
      "reason": "Title race: 5 pts between them"
     },
@@ -329,8 +329,8 @@
    "day": "2027-01-06",
    "home": "Crystal Palace",
    "away": "Chelsea",
-   "score": 76,
-   "base": 70.3,
+   "score": 77,
+   "base": 70.4,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -357,8 +357,8 @@
      "reason": "Wins in last 5: 1 v 3"
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
+     "value": 0.479,
+     "points": 9.6,
      "kind": "stakes_europe"
     },
     "entertainment": {
@@ -474,7 +474,7 @@
    "home": "Brighton & Hove Albion",
    "away": "Manchester United",
    "score": 73,
-   "base": 66.9,
+   "base": 66.8,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -501,9 +501,9 @@
      "reason": "Wins in last 5: 3 v 2"
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
-     "kind": "stakes_relegation"
+     "value": 0.479,
+     "points": 9.6,
+     "kind": "stakes_title"
     },
     "entertainment": {
      "value": 0.725,
@@ -516,8 +516,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.514,
-     "points": 2.6
+     "value": 0.483,
+     "points": 2.4
     },
     "revenge": {
      "value": 1.0,
@@ -538,7 +538,7 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Brighton & Hove Albion": 3,
+    "Brighton & Hove Albion": 2,
     "Manchester United": 15
    },
    "forms": {
@@ -619,7 +619,7 @@
    "home": "Bologna",
    "away": "Juventus",
    "score": 71,
-   "base": 65.3,
+   "base": 65.4,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -647,8 +647,8 @@
      "reason": "Wins in last 5: 2 v 3"
     },
     "stakes": {
-     "value": 0.842,
-     "points": 16.8,
+     "value": 0.847,
+     "points": 16.9,
      "kind": "stakes_europe",
      "reason": "Fight for Europe"
     },
@@ -765,7 +765,7 @@
    "home": "AC Milan",
    "away": "Fiorentina",
    "score": 70,
-   "base": 64.1,
+   "base": 64.2,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -790,8 +790,8 @@
      "points": 11.7
     },
     "stakes": {
-     "value": 0.421,
-     "points": 8.4,
+     "value": 0.424,
+     "points": 8.5,
      "kind": "stakes_relegation"
     },
     "entertainment": {
@@ -909,7 +909,7 @@
    "home": "Fiorentina",
    "away": "Lazio",
    "score": 68,
-   "base": 62.4,
+   "base": 62.5,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -937,8 +937,8 @@
      "reason": "Wins in last 5: 1 v 4"
     },
     "stakes": {
-     "value": 0.421,
-     "points": 8.4,
+     "value": 0.424,
+     "points": 8.5,
      "kind": "stakes_title"
     },
     "entertainment": {
@@ -1191,6 +1191,149 @@
    }
   },
   {
+   "id": "fd-560731",
+   "competition": "Premier League",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2027-01-03T17:30:00+01:00",
+   "day": "2027-01-03",
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
+   "score": 66,
+   "base": 60.5,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Heavyweights: #7 v #20 in the UEFA rankings · Sávio faces his former club · 2.5 goals per game lately",
+   "story_sides": {
+    "home": [
+     "#7 in the UEFA rankings",
+     "3.0 goals per game lately"
+    ],
+    "away": [
+     "#20 in the UEFA rankings",
+     "Sávio faces his former club",
+     "2.0 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.433,
+     "points": 10.8
+    },
+    "stakes": {
+     "value": 0.479,
+     "points": 9.6,
+     "kind": "stakes_title"
+    },
+    "entertainment": {
+     "value": 0.625,
+     "points": 9.4,
+     "kind": "entertainment",
+     "reason": "2.5 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.636,
+     "points": 3.2
+    },
+    "revenge": {
+     "value": 1.0,
+     "points": 10.0,
+     "kind": "revenge",
+     "reason": "Sávio faces his former club"
+    },
+    "big_match": {
+     "value": 0.877,
+     "points": 17.5,
+     "kind": "big_match",
+     "reason": "Heavyweights: #7 v #20 in the UEFA rankings"
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Manchester City": 3,
+    "Tottenham Hotspur": 12
+   },
+   "forms": {
+    "Manchester City": [
+     [
+      "L",
+      "1-2",
+      "Barcelona"
+     ],
+     [
+      "D",
+      "3-3",
+      "Chelsea"
+     ],
+     [
+      "W",
+      "2-1",
+      "Hull City"
+     ],
+     [
+      "W",
+      "2-1",
+      "Newcastle United"
+     ],
+     [
+      "D",
+      "0-0",
+      "Everton"
+     ]
+    ],
+    "Tottenham Hotspur": [
+     [
+      "D",
+      "1-1",
+      "Arsenal"
+     ],
+     [
+      "L",
+      "0-2",
+      "Hull City"
+     ],
+     [
+      "L",
+      "1-2",
+      "Liverpool"
+     ],
+     [
+      "W",
+      "1-0",
+      "AFC Bournemouth"
+     ],
+     [
+      "D",
+      "1-1",
+      "Brighton & Hove Albion"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401879180",
+    "league": "eng.1",
+    "teams": [
+     "382",
+     "367"
+    ],
+    "us_tv": [
+     "USA Net"
+    ]
+   }
+  },
+  {
    "id": "fd-560728",
    "competition": "Premier League",
    "stage": "REGULAR_SEASON",
@@ -1199,7 +1342,7 @@
    "home": "Chelsea",
    "away": "Newcastle United",
    "score": 65,
-   "base": 60.1,
+   "base": 60.2,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -1227,8 +1370,8 @@
      "reason": "Wins in last 5: 3 v 2"
     },
     "stakes": {
-     "value": 0.953,
-     "points": 19.1,
+     "value": 0.958,
+     "points": 19.2,
      "kind": "stakes_europe",
      "reason": "Fight for Europe"
     },
@@ -1336,149 +1479,6 @@
    }
   },
   {
-   "id": "fd-560731",
-   "competition": "Premier League",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2027-01-03T17:30:00+01:00",
-   "day": "2027-01-03",
-   "home": "Manchester City",
-   "away": "Tottenham Hotspur",
-   "score": 65,
-   "base": 60.2,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Heavyweights: #7 v #20 in the UEFA rankings · Sávio faces his former club · 2.5 goals per game lately",
-   "story_sides": {
-    "home": [
-     "#7 in the UEFA rankings",
-     "3.0 goals per game lately"
-    ],
-    "away": [
-     "#20 in the UEFA rankings",
-     "Sávio faces his former club",
-     "2.0 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.433,
-     "points": 10.8
-    },
-    "stakes": {
-     "value": 0.476,
-     "points": 9.5,
-     "kind": "stakes_title"
-    },
-    "entertainment": {
-     "value": 0.625,
-     "points": 9.4,
-     "kind": "entertainment",
-     "reason": "2.5 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.604,
-     "points": 3.0
-    },
-    "revenge": {
-     "value": 1.0,
-     "points": 10.0,
-     "kind": "revenge",
-     "reason": "Sávio faces his former club"
-    },
-    "big_match": {
-     "value": 0.877,
-     "points": 17.5,
-     "kind": "big_match",
-     "reason": "Heavyweights: #7 v #20 in the UEFA rankings"
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Manchester City": 2,
-    "Tottenham Hotspur": 12
-   },
-   "forms": {
-    "Manchester City": [
-     [
-      "L",
-      "1-2",
-      "Barcelona"
-     ],
-     [
-      "D",
-      "3-3",
-      "Chelsea"
-     ],
-     [
-      "W",
-      "2-1",
-      "Hull City"
-     ],
-     [
-      "W",
-      "2-1",
-      "Newcastle United"
-     ],
-     [
-      "D",
-      "0-0",
-      "Everton"
-     ]
-    ],
-    "Tottenham Hotspur": [
-     [
-      "D",
-      "1-1",
-      "Arsenal"
-     ],
-     [
-      "L",
-      "0-2",
-      "Hull City"
-     ],
-     [
-      "L",
-      "1-2",
-      "Liverpool"
-     ],
-     [
-      "W",
-      "1-0",
-      "AFC Bournemouth"
-     ],
-     [
-      "D",
-      "1-1",
-      "Brighton & Hove Albion"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401879180",
-    "league": "eng.1",
-    "teams": [
-     "382",
-     "367"
-    ],
-    "us_tv": [
-     "USA Net"
-    ]
-   }
-  },
-  {
    "id": "fd-560733",
    "competition": "Premier League",
    "stage": "REGULAR_SEASON",
@@ -1487,7 +1487,7 @@
    "home": "Leeds United",
    "away": "Manchester City",
    "score": 65,
-   "base": 59.8,
+   "base": 60.1,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -1514,8 +1514,8 @@
      "reason": "Wins in last 5: 3 v 2"
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
+     "value": 0.479,
+     "points": 9.6,
      "kind": "stakes_title"
     },
     "entertainment": {
@@ -1529,8 +1529,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.884,
-     "points": 4.4,
+     "value": 0.915,
+     "points": 4.6,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -1554,7 +1554,7 @@
    "tier1_rivalry": false,
    "positions": {
     "Leeds United": 4,
-    "Manchester City": 2
+    "Manchester City": 3
    },
    "forms": {
     "Leeds United": [
@@ -2068,7 +2068,7 @@
    "home": "Manchester United",
    "away": "Newcastle United",
    "score": 61,
-   "base": 55.7,
+   "base": 55.8,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -2094,8 +2094,8 @@
      "points": 11.7
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
+     "value": 0.479,
+     "points": 9.6,
      "kind": "stakes_europe"
     },
     "entertainment": {
@@ -2356,7 +2356,7 @@
    "home": "AFC Bournemouth",
    "away": "Aston Villa",
    "score": 58,
-   "base": 53.7,
+   "base": 53.8,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -2382,8 +2382,8 @@
      "points": 11.7
     },
     "stakes": {
-     "value": 0.953,
-     "points": 19.1,
+     "value": 0.958,
+     "points": 19.2,
      "kind": "stakes_europe",
      "reason": "Fight for Europe"
     },
@@ -2784,7 +2784,7 @@
    "home": "Atalanta",
    "away": "Como",
    "score": 54,
-   "base": 49.9,
+   "base": 50.0,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -2811,8 +2811,8 @@
      "reason": "Wins in last 5: 3 v 2"
     },
     "stakes": {
-     "value": 0.421,
-     "points": 8.4,
+     "value": 0.424,
+     "points": 8.5,
      "kind": "stakes_europe"
     },
     "entertainment": {
@@ -3208,7 +3208,7 @@
    "home": "Frosinone",
    "away": "Bologna",
    "score": 53,
-   "base": 49.0,
+   "base": 49.1,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -3236,8 +3236,8 @@
      "reason": "Wins in last 5: 2 v 2"
     },
     "stakes": {
-     "value": 0.842,
-     "points": 16.8,
+     "value": 0.847,
+     "points": 16.9,
      "kind": "stakes_europe",
      "reason": "Fight for Europe"
     },
@@ -3352,7 +3352,7 @@
    "home": "Sassuolo",
    "away": "Udinese",
    "score": 53,
-   "base": 48.7,
+   "base": 48.8,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -3378,8 +3378,8 @@
      "points": 11.7
     },
     "stakes": {
-     "value": 0.842,
-     "points": 16.8,
+     "value": 0.847,
+     "points": 16.9,
      "kind": "stakes_relegation",
      "reason": "Relegation battle"
     },
@@ -3496,7 +3496,7 @@
    "home": "Nottingham Forest",
    "away": "Fulham",
    "score": 52,
-   "base": 47.6,
+   "base": 47.7,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -3521,8 +3521,8 @@
      "points": 5.8
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
+     "value": 0.479,
+     "points": 9.6,
      "kind": "stakes_relegation"
     },
     "entertainment": {
@@ -3786,7 +3786,7 @@
    "home": "Ipswich Town",
    "away": "Coventry City",
    "score": 52,
-   "base": 48.1,
+   "base": 48.2,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -3812,8 +3812,8 @@
      "points": 1.7
     },
     "stakes": {
-     "value": 0.953,
-     "points": 19.1,
+     "value": 0.958,
+     "points": 19.2,
      "kind": "stakes_relegation",
      "reason": "Relegation battle"
     },
@@ -4065,7 +4065,7 @@
    "home": "Arsenal",
    "away": "Brentford",
    "score": 51,
-   "base": 46.9,
+   "base": 47.0,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -4093,8 +4093,8 @@
      "reason": "Wins in last 5: 3 v 2"
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
+     "value": 0.479,
+     "points": 9.6,
      "kind": "stakes_title"
     },
     "entertainment": {
@@ -4195,6 +4195,145 @@
     "teams": [
      "359",
      "337"
+    ],
+    "us_tv": []
+   }
+  },
+  {
+   "id": "fd-560735",
+   "competition": "Premier League",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2027-01-05T20:30:00+01:00",
+   "day": "2027-01-05",
+   "home": "Brighton & Hove Albion",
+   "away": "AFC Bournemouth",
+   "score": 51,
+   "base": 46.8,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Wins in last 5: 3 v 1 · 3.0 goals per game lately · Brighton & Hove Albion usually finish 8th: punching above their weight",
+   "story_sides": {
+    "home": [
+     "3.0 goals per game lately",
+     "Usually finish 8th: punching above their weight"
+    ],
+    "away": [
+     "3.0 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.5,
+     "points": 12.5,
+     "kind": "form",
+     "reason": "Wins in last 5: 3 v 1"
+    },
+    "stakes": {
+     "value": 0.479,
+     "points": 9.6,
+     "kind": "stakes_title"
+    },
+    "entertainment": {
+     "value": 0.75,
+     "points": 11.2,
+     "kind": "entertainment",
+     "reason": "3.0 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.561,
+     "points": 2.8
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.168,
+     "points": 3.4
+    },
+    "par": {
+     "value": 0.733,
+     "points": 7.3,
+     "kind": "par_over",
+     "reason": "Brighton & Hove Albion usually finish 8th: punching above their weight"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Brighton & Hove Albion": 2,
+    "AFC Bournemouth": 10
+   },
+   "forms": {
+    "Brighton & Hove Albion": [
+     [
+      "W",
+      "2-1",
+      "Everton"
+     ],
+     [
+      "D",
+      "1-1",
+      "Panathinaikos"
+     ],
+     [
+      "W",
+      "4-0",
+      "Ipswich Town"
+     ],
+     [
+      "W",
+      "4-0",
+      "Fulham"
+     ],
+     [
+      "D",
+      "1-1",
+      "Tottenham Hotspur"
+     ]
+    ],
+    "AFC Bournemouth": [
+     [
+      "L",
+      "2-3",
+      "Viktoria Plzen"
+     ],
+     [
+      "L",
+      "1-4",
+      "Arsenal"
+     ],
+     [
+      "D",
+      "1-1",
+      "Coventry City"
+     ],
+     [
+      "L",
+      "0-1",
+      "Tottenham Hotspur"
+     ],
+     [
+      "W",
+      "2-0",
+      "Crystal Palace"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401879176",
+    "league": "eng.1",
+    "teams": [
+     "331",
+     "349"
     ],
     "us_tv": []
    }
@@ -4352,7 +4491,7 @@
    "home": "Udinese",
    "away": "Atalanta",
    "score": 50,
-   "base": 46.2,
+   "base": 46.3,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -4378,8 +4517,8 @@
      "reason": "Wins in last 5: 2 v 3"
     },
     "stakes": {
-     "value": 0.421,
-     "points": 8.4,
+     "value": 0.424,
+     "points": 8.5,
      "kind": "stakes_europe"
     },
     "entertainment": {
@@ -4481,149 +4620,6 @@
     ],
     "us_tv": [
      "CBSSN",
-     "Paramount+"
-    ]
-   }
-  },
-  {
-   "id": "fd-558465",
-   "competition": "Serie A",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2027-01-06T12:30:00+01:00",
-   "day": "2027-01-06",
-   "home": "Juventus",
-   "away": "Torino",
-   "score": 50,
-   "base": 45.6,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "3.4 goals per game lately · Derby della Mole · Evenly matched",
-   "story_sides": {
-    "home": [
-     "3.8 goals per game lately"
-    ],
-    "away": [
-     "3.0 goals per game lately"
-    ],
-    "both": [
-     "Derby della Mole",
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.467,
-     "points": 11.7
-    },
-    "stakes": {
-     "value": 0.421,
-     "points": 8.4,
-     "kind": "stakes_europe"
-    },
-    "entertainment": {
-     "value": 0.85,
-     "points": 12.8,
-     "kind": "entertainment",
-     "reason": "3.4 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.6,
-     "points": 9.0,
-     "kind": "rivalry",
-     "reason": "Derby della Mole"
-    },
-    "closeness": {
-     "value": 0.735,
-     "points": 3.7,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.0,
-     "points": 0.0
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Juventus": 6,
-    "Torino": 11
-   },
-   "forms": {
-    "Juventus": [
-     [
-      "L",
-      "0-3",
-      "Como"
-     ],
-     [
-      "W",
-      "4-0",
-      "Udinese"
-     ],
-     [
-      "W",
-      "5-1",
-      "Hapoel Be'er"
-     ],
-     [
-      "L",
-      "1-2",
-      "Monza"
-     ],
-     [
-      "W",
-      "3-0",
-      "Roma"
-     ]
-    ],
-    "Torino": [
-     [
-      "L",
-      "0-1",
-      "Napoli"
-     ],
-     [
-      "L",
-      "1-2",
-      "Lazio"
-     ],
-     [
-      "D",
-      "2-2",
-      "Genoa"
-     ],
-     [
-      "D",
-      "3-3",
-      "Inter"
-     ],
-     [
-      "W",
-      "1-0",
-      "Cagliari"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401875070",
-    "league": "ita.1",
-    "teams": [
-     "111",
-     "239"
-    ],
-    "us_tv": [
      "Paramount+"
     ]
    }
@@ -4771,142 +4767,285 @@
    }
   },
   {
-   "id": "fd-560735",
-   "competition": "Premier League",
+   "id": "fd-558465",
+   "competition": "Serie A",
    "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2027-01-05T20:30:00+01:00",
-   "day": "2027-01-05",
-   "home": "Brighton & Hove Albion",
-   "away": "AFC Bournemouth",
+   "kickoff_paris": "2027-01-06T12:30:00+01:00",
+   "day": "2027-01-06",
+   "home": "Juventus",
+   "away": "Torino",
    "score": 49,
-   "base": 45.3,
+   "base": 45.5,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "Wins in last 5: 3 v 1 · 3.0 goals per game lately · Brighton & Hove Albion usually finish 8th: punching above their weight",
+   "story": "3.4 goals per game lately · Derby della Mole · Evenly matched",
    "story_sides": {
     "home": [
-     "3.0 goals per game lately",
-     "Usually finish 8th: punching above their weight"
+     "3.8 goals per game lately"
     ],
     "away": [
      "3.0 goals per game lately"
     ],
-    "both": []
+    "both": [
+     "Derby della Mole",
+     "Evenly matched"
+    ]
    },
    "breakdown": {
     "form": {
-     "value": 0.5,
-     "points": 12.5,
-     "kind": "form",
-     "reason": "Wins in last 5: 3 v 1"
+     "value": 0.467,
+     "points": 11.7
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
+     "value": 0.424,
+     "points": 8.5,
      "kind": "stakes_europe"
     },
     "entertainment": {
-     "value": 0.75,
-     "points": 11.2,
+     "value": 0.85,
+     "points": 12.8,
      "kind": "entertainment",
-     "reason": "3.0 goals per game lately"
+     "reason": "3.4 goals per game lately"
     },
     "rivalry": {
-     "value": 0.0,
-     "points": 0.0
+     "value": 0.6,
+     "points": 9.0,
+     "kind": "rivalry",
+     "reason": "Derby della Mole"
     },
     "closeness": {
-     "value": 0.592,
-     "points": 3.0
+     "value": 0.704,
+     "points": 3.5,
+     "kind": "closeness",
+     "reason": "Evenly matched"
     },
     "revenge": {
      "value": 0.0,
      "points": 0.0
     },
     "big_match": {
-     "value": 0.168,
-     "points": 3.4
+     "value": 0.0,
+     "points": 0.0
     },
     "par": {
-     "value": 0.567,
-     "points": 5.7,
-     "kind": "par_over",
-     "reason": "Brighton & Hove Albion usually finish 8th: punching above their weight"
+     "value": 0.0,
+     "points": 0.0
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Brighton & Hove Albion": 3,
-    "AFC Bournemouth": 10
+    "Juventus": 6,
+    "Torino": 12
    },
    "forms": {
-    "Brighton & Hove Albion": [
+    "Juventus": [
      [
-      "W",
-      "2-1",
-      "Everton"
-     ],
-     [
-      "D",
-      "1-1",
-      "Panathinaikos"
+      "L",
+      "0-3",
+      "Como"
      ],
      [
       "W",
       "4-0",
-      "Ipswich Town"
+      "Udinese"
      ],
      [
       "W",
-      "4-0",
-      "Fulham"
+      "5-1",
+      "Hapoel Be'er"
      ],
      [
-      "D",
-      "1-1",
-      "Tottenham Hotspur"
+      "L",
+      "1-2",
+      "Monza"
+     ],
+     [
+      "W",
+      "3-0",
+      "Roma"
      ]
     ],
-    "AFC Bournemouth": [
-     [
-      "L",
-      "2-3",
-      "Viktoria Plzen"
-     ],
-     [
-      "L",
-      "1-4",
-      "Arsenal"
-     ],
-     [
-      "D",
-      "1-1",
-      "Coventry City"
-     ],
+    "Torino": [
      [
       "L",
       "0-1",
-      "Tottenham Hotspur"
+      "Napoli"
+     ],
+     [
+      "L",
+      "1-2",
+      "Lazio"
+     ],
+     [
+      "D",
+      "2-2",
+      "Genoa"
+     ],
+     [
+      "D",
+      "3-3",
+      "Inter"
      ],
      [
       "W",
-      "2-0",
-      "Crystal Palace"
+      "1-0",
+      "Cagliari"
      ]
     ]
    },
    "espn": {
-    "id": "401879176",
+    "id": "401875070",
+    "league": "ita.1",
+    "teams": [
+     "111",
+     "239"
+    ],
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
+   "id": "fd-560723",
+   "competition": "Premier League",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2027-01-02T16:00:00+01:00",
+   "day": "2027-01-02",
+   "home": "Brentford",
+   "away": "Crystal Palace",
+   "score": 47,
+   "base": 42.8,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "2.8 goals per game lately · Crystal Palace usually finish 12th: under par",
+   "story_sides": {
+    "home": [
+     "2.6 goals per game lately"
+    ],
+    "away": [
+     "3.0 goals per game lately",
+     "Usually finish 12th: under par"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.467,
+     "points": 11.7
+    },
+    "stakes": {
+     "value": 0.479,
+     "points": 9.6,
+     "kind": "stakes_europe"
+    },
+    "entertainment": {
+     "value": 0.7,
+     "points": 10.5,
+     "kind": "entertainment",
+     "reason": "2.8 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.536,
+     "points": 2.7
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.833,
+     "points": 8.3,
+     "kind": "par_under",
+     "reason": "Crystal Palace usually finish 12th: under par"
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Brentford": 6,
+    "Crystal Palace": 19
+   },
+   "forms": {
+    "Brentford": [
+     [
+      "D",
+      "1-1",
+      "Manchester City"
+     ],
+     [
+      "W",
+      "2-0",
+      "Fulham"
+     ],
+     [
+      "L",
+      "1-4",
+      "Newcastle United"
+     ],
+     [
+      "D",
+      "0-0",
+      "Ipswich Town"
+     ],
+     [
+      "W",
+      "3-1",
+      "Coventry City"
+     ]
+    ],
+    "Crystal Palace": [
+     [
+      "D",
+      "2-2",
+      "Jagiellonia Bialystok"
+     ],
+     [
+      "W",
+      "2-1",
+      "Manchester United"
+     ],
+     [
+      "D",
+      "2-2",
+      "Sunderland"
+     ],
+     [
+      "D",
+      "1-1",
+      "Arsenal"
+     ],
+     [
+      "L",
+      "0-2",
+      "AFC Bournemouth"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401879184",
     "league": "eng.1",
     "teams": [
-     "331",
-     "349"
+     "337",
+     "384"
     ],
-    "us_tv": []
+    "us_tv": [
+     "Peacock"
+    ]
    }
   },
   {
@@ -5191,145 +5330,6 @@
    }
   },
   {
-   "id": "fd-560723",
-   "competition": "Premier League",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2027-01-02T16:00:00+01:00",
-   "day": "2027-01-02",
-   "home": "Brentford",
-   "away": "Crystal Palace",
-   "score": 46,
-   "base": 42.7,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "2.8 goals per game lately · Crystal Palace usually finish 12th: under par",
-   "story_sides": {
-    "home": [
-     "2.6 goals per game lately"
-    ],
-    "away": [
-     "3.0 goals per game lately",
-     "Usually finish 12th: under par"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.467,
-     "points": 11.7
-    },
-    "stakes": {
-     "value": 0.476,
-     "points": 9.5,
-     "kind": "stakes_europe"
-    },
-    "entertainment": {
-     "value": 0.7,
-     "points": 10.5,
-     "kind": "entertainment",
-     "reason": "2.8 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.536,
-     "points": 2.7
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.833,
-     "points": 8.3,
-     "kind": "par_under",
-     "reason": "Crystal Palace usually finish 12th: under par"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Brentford": 6,
-    "Crystal Palace": 19
-   },
-   "forms": {
-    "Brentford": [
-     [
-      "D",
-      "1-1",
-      "Manchester City"
-     ],
-     [
-      "W",
-      "2-0",
-      "Fulham"
-     ],
-     [
-      "L",
-      "1-4",
-      "Newcastle United"
-     ],
-     [
-      "D",
-      "0-0",
-      "Ipswich Town"
-     ],
-     [
-      "W",
-      "3-1",
-      "Coventry City"
-     ]
-    ],
-    "Crystal Palace": [
-     [
-      "D",
-      "2-2",
-      "Jagiellonia Bialystok"
-     ],
-     [
-      "W",
-      "2-1",
-      "Manchester United"
-     ],
-     [
-      "D",
-      "2-2",
-      "Sunderland"
-     ],
-     [
-      "D",
-      "1-1",
-      "Arsenal"
-     ],
-     [
-      "L",
-      "0-2",
-      "AFC Bournemouth"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401879184",
-    "league": "eng.1",
-    "teams": [
-     "337",
-     "384"
-    ],
-    "us_tv": [
-     "Peacock"
-    ]
-   }
-  },
-  {
    "id": "fd-558471",
    "competition": "Serie A",
    "stage": "REGULAR_SEASON",
@@ -5338,7 +5338,7 @@
    "home": "Roma",
    "away": "Frosinone",
    "score": 45,
-   "base": 41.2,
+   "base": 41.3,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -5364,8 +5364,8 @@
      "points": 9.2
     },
     "stakes": {
-     "value": 0.421,
-     "points": 8.4,
+     "value": 0.424,
+     "points": 8.5,
      "kind": "stakes_europe"
     },
     "entertainment": {
@@ -5904,7 +5904,7 @@
    "home": "Sunderland",
    "away": "Liverpool",
    "score": 43,
-   "base": 39.3,
+   "base": 39.4,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -5927,8 +5927,8 @@
      "points": 10.8
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
+     "value": 0.479,
+     "points": 9.6,
      "kind": "stakes_europe"
     },
     "entertainment": {
@@ -6314,7 +6314,7 @@
    "home": "Inter",
    "away": "Sassuolo",
    "score": 41,
-   "base": 38.0,
+   "base": 38.1,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -6339,8 +6339,8 @@
      "reason": "Wins in last 5: 2 v 2"
     },
     "stakes": {
-     "value": 0.421,
-     "points": 8.4,
+     "value": 0.424,
+     "points": 8.5,
      "kind": "stakes_title"
     },
     "entertainment": {
@@ -6453,7 +6453,7 @@
    "home": "Lecce",
    "away": "Parma",
    "score": 41,
-   "base": 37.4,
+   "base": 37.5,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -6479,8 +6479,8 @@
      "points": 5.0
     },
     "stakes": {
-     "value": 0.842,
-     "points": 16.8,
+     "value": 0.847,
+     "points": 16.9,
      "kind": "stakes_relegation",
      "reason": "Relegation battle"
     },
@@ -6595,7 +6595,7 @@
    "home": "Parma",
    "away": "Napoli",
    "score": 40,
-   "base": 36.4,
+   "base": 36.5,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -6619,8 +6619,8 @@
      "points": 7.5
     },
     "stakes": {
-     "value": 0.421,
-     "points": 8.4,
+     "value": 0.424,
+     "points": 8.5,
      "kind": "stakes_europe"
     },
     "entertainment": {
@@ -6726,144 +6726,6 @@
    }
   },
   {
-   "id": "fd-558475",
-   "competition": "Serie A",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2027-01-02T20:45:00+01:00",
-   "day": "2027-01-02",
-   "home": "Monza",
-   "away": "AC Milan",
-   "score": 39,
-   "base": 35.9,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Both teams in form · 2.4 goals per game lately",
-   "story_sides": {
-    "home": [
-     "3.0 goals per game lately"
-    ],
-    "away": [
-     "1.8 goals per game lately"
-    ],
-    "both": []
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.917,
-     "points": 22.9,
-     "kind": "both_in_form",
-     "reason": "Both teams in form"
-    },
-    "stakes": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "entertainment": {
-     "value": 0.6,
-     "points": 9.0,
-     "kind": "entertainment",
-     "reason": "2.4 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.689,
-     "points": 3.4
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.056,
-     "points": 0.6,
-     "kind": "par_over"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Monza": 12,
-    "AC Milan": 3
-   },
-   "forms": {
-    "Monza": [
-     [
-      "W",
-      "3-0",
-      "Fiorentina"
-     ],
-     [
-      "L",
-      "0-4",
-      "Roma"
-     ],
-     [
-      "W",
-      "2-0",
-      "Como"
-     ],
-     [
-      "W",
-      "2-1",
-      "Juventus"
-     ],
-     [
-      "W",
-      "2-1",
-      "Venezia"
-     ]
-    ],
-    "AC Milan": [
-     [
-      "W",
-      "1-0",
-      "Cagliari"
-     ],
-     [
-      "W",
-      "1-0",
-      "Parma"
-     ],
-     [
-      "W",
-      "3-0",
-      "Sunderland"
-     ],
-     [
-      "D",
-      "1-1",
-      "Napoli"
-     ],
-     [
-      "D",
-      "1-1",
-      "Como"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401874986",
-    "league": "ita.1",
-    "teams": [
-     "4007",
-     "103"
-    ],
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
    "id": "fd-560737",
    "competition": "Premier League",
    "stage": "REGULAR_SEASON",
@@ -6872,7 +6734,7 @@
    "home": "Fulham",
    "away": "Tottenham Hotspur",
    "score": 39,
-   "base": 35.7,
+   "base": 35.8,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -6898,8 +6760,8 @@
      "points": 5.0
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
+     "value": 0.479,
+     "points": 9.6,
      "kind": "stakes_relegation"
     },
     "entertainment": {
@@ -7005,6 +6867,143 @@
    }
   },
   {
+   "id": "fd-558475",
+   "competition": "Serie A",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2027-01-02T20:45:00+01:00",
+   "day": "2027-01-02",
+   "home": "Monza",
+   "away": "AC Milan",
+   "score": 38,
+   "base": 35.2,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "Both teams in form · 2.4 goals per game lately",
+   "story_sides": {
+    "home": [
+     "3.0 goals per game lately"
+    ],
+    "away": [
+     "1.8 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.917,
+     "points": 22.9,
+     "kind": "both_in_form",
+     "reason": "Both teams in form"
+    },
+    "stakes": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "entertainment": {
+     "value": 0.6,
+     "points": 9.0,
+     "kind": "entertainment",
+     "reason": "2.4 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.658,
+     "points": 3.3
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Monza": 13,
+    "AC Milan": 3
+   },
+   "forms": {
+    "Monza": [
+     [
+      "W",
+      "3-0",
+      "Fiorentina"
+     ],
+     [
+      "L",
+      "0-4",
+      "Roma"
+     ],
+     [
+      "W",
+      "2-0",
+      "Como"
+     ],
+     [
+      "W",
+      "2-1",
+      "Juventus"
+     ],
+     [
+      "W",
+      "2-1",
+      "Venezia"
+     ]
+    ],
+    "AC Milan": [
+     [
+      "W",
+      "1-0",
+      "Cagliari"
+     ],
+     [
+      "W",
+      "1-0",
+      "Parma"
+     ],
+     [
+      "W",
+      "3-0",
+      "Sunderland"
+     ],
+     [
+      "D",
+      "1-1",
+      "Napoli"
+     ],
+     [
+      "D",
+      "1-1",
+      "Como"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401874986",
+    "league": "ita.1",
+    "teams": [
+     "4007",
+     "103"
+    ],
+    "us_tv": [
+     "Paramount+"
+    ]
+   }
+  },
+  {
    "id": "fd-560726",
    "competition": "Premier League",
    "stage": "REGULAR_SEASON",
@@ -7013,7 +7012,7 @@
    "home": "Sunderland",
    "away": "Hull City",
    "score": 37,
-   "base": 34.3,
+   "base": 34.4,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -7038,8 +7037,8 @@
      "points": 10.0
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
+     "value": 0.479,
+     "points": 9.6,
      "kind": "stakes_relegation"
     },
     "entertainment": {
@@ -7282,6 +7281,142 @@
    }
   },
   {
+   "id": "fd-560725",
+   "competition": "Premier League",
+   "stage": "REGULAR_SEASON",
+   "kickoff_paris": "2027-01-02T16:00:00+01:00",
+   "day": "2027-01-02",
+   "home": "Arsenal",
+   "away": "Ipswich Town",
+   "score": 36,
+   "base": 32.7,
+   "competition_bonus": 0,
+   "stage_bonus": 0,
+   "favourite_boost": 0,
+   "favourite": false,
+   "must_watch": false,
+   "recommended": false,
+   "story": "3.5 goals per game lately",
+   "story_sides": {
+    "home": [
+     "4.2 goals per game lately"
+    ],
+    "away": [
+     "2.8 goals per game lately"
+    ],
+    "both": []
+   },
+   "breakdown": {
+    "form": {
+     "value": 0.367,
+     "points": 9.2
+    },
+    "stakes": {
+     "value": 0.479,
+     "points": 9.6,
+     "kind": "stakes_title"
+    },
+    "entertainment": {
+     "value": 0.875,
+     "points": 13.1,
+     "kind": "entertainment",
+     "reason": "3.5 goals per game lately"
+    },
+    "rivalry": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "closeness": {
+     "value": 0.16,
+     "points": 0.8
+    },
+    "revenge": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "big_match": {
+     "value": 0.0,
+     "points": 0.0
+    },
+    "par": {
+     "value": 0.0,
+     "points": 0.0
+    }
+   },
+   "tier1_rivalry": false,
+   "positions": {
+    "Arsenal": 1,
+    "Ipswich Town": 20
+   },
+   "forms": {
+    "Arsenal": [
+     [
+      "L",
+      "2-4",
+      "Real Madrid"
+     ],
+     [
+      "W",
+      "4-1",
+      "AFC Bournemouth"
+     ],
+     [
+      "W",
+      "3-2",
+      "Manchester United"
+     ],
+     [
+      "D",
+      "1-1",
+      "Crystal Palace"
+     ],
+     [
+      "W",
+      "2-1",
+      "Fulham"
+     ]
+    ],
+    "Ipswich Town": [
+     [
+      "L",
+      "1-2",
+      "Leeds United"
+     ],
+     [
+      "L",
+      "0-3",
+      "Newcastle United"
+     ],
+     [
+      "L",
+      "0-4",
+      "Brighton & Hove Albion"
+     ],
+     [
+      "D",
+      "0-0",
+      "Brentford"
+     ],
+     [
+      "L",
+      "0-4",
+      "Chelsea"
+     ]
+    ]
+   },
+   "espn": {
+    "id": "401879185",
+    "league": "eng.1",
+    "teams": [
+     "359",
+     "373"
+    ],
+    "us_tv": [
+     "Peacock"
+    ]
+   }
+  },
+  {
    "id": "fd-559589",
    "competition": "Ligue 1",
    "stage": "REGULAR_SEASON",
@@ -7424,7 +7559,7 @@
    "home": "Everton",
    "away": "Aston Villa",
    "score": 36,
-   "base": 33.2,
+   "base": 33.3,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -7447,8 +7582,8 @@
      "points": 9.2
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
+     "value": 0.479,
+     "points": 9.6,
      "kind": "stakes_europe"
     },
     "entertainment": {
@@ -7550,54 +7685,59 @@
    }
   },
   {
-   "id": "fd-560725",
-   "competition": "Premier League",
+   "id": "fd-558463",
+   "competition": "Serie A",
    "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2027-01-02T16:00:00+01:00",
-   "day": "2027-01-02",
-   "home": "Arsenal",
-   "away": "Ipswich Town",
-   "score": 35,
-   "base": 32.6,
+   "kickoff_paris": "2027-01-07T20:45:00+01:00",
+   "day": "2027-01-07",
+   "home": "Napoli",
+   "away": "Cagliari",
+   "score": 36,
+   "base": 33.0,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "3.5 goals per game lately",
+   "story": "Napoli usually finish 3rd: under par · 1.8 goals per game lately · Evenly matched",
    "story_sides": {
     "home": [
-     "4.2 goals per game lately"
+     "Usually finish 3rd: under par",
+     "2.0 goals per game lately"
     ],
     "away": [
-     "2.8 goals per game lately"
+     "1.6 goals per game lately"
     ],
-    "both": []
+    "both": [
+     "Evenly matched"
+    ]
    },
    "breakdown": {
     "form": {
-     "value": 0.367,
-     "points": 9.2
+     "value": 0.233,
+     "points": 5.8
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
-     "kind": "stakes_title"
+     "value": 0.424,
+     "points": 8.5,
+     "kind": "stakes_europe"
     },
     "entertainment": {
-     "value": 0.875,
-     "points": 13.1,
+     "value": 0.45,
+     "points": 6.8,
      "kind": "entertainment",
-     "reason": "3.5 goals per game lately"
+     "reason": "1.8 goals per game lately"
     },
     "rivalry": {
      "value": 0.0,
      "points": 0.0
     },
     "closeness": {
-     "value": 0.16,
-     "points": 0.8
+     "value": 0.835,
+     "points": 4.2,
+     "kind": "closeness",
+     "reason": "Evenly matched"
     },
     "revenge": {
      "value": 0.0,
@@ -7608,80 +7748,82 @@
      "points": 0.0
     },
     "par": {
-     "value": 0.0,
-     "points": 0.0
+     "value": 0.767,
+     "points": 7.7,
+     "kind": "par_under",
+     "reason": "Napoli usually finish 3rd: under par"
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Arsenal": 1,
-    "Ipswich Town": 20
+    "Napoli": 10,
+    "Cagliari": 11
    },
    "forms": {
-    "Arsenal": [
-     [
-      "L",
-      "2-4",
-      "Real Madrid"
-     ],
-     [
-      "W",
-      "4-1",
-      "AFC Bournemouth"
-     ],
-     [
-      "W",
-      "3-2",
-      "Manchester United"
-     ],
+    "Napoli": [
      [
       "D",
-      "1-1",
-      "Crystal Palace"
+      "0-0",
+      "Sassuolo"
+     ],
+     [
+      "L",
+      "0-1",
+      "Lecce"
      ],
      [
       "W",
       "2-1",
-      "Fulham"
+      "Club Brugge"
+     ],
+     [
+      "D",
+      "1-1",
+      "AC Milan"
+     ],
+     [
+      "D",
+      "2-2",
+      "Atalanta"
      ]
     ],
-    "Ipswich Town": [
+    "Cagliari": [
      [
       "L",
-      "1-2",
-      "Leeds United"
+      "0-2",
+      "Como"
      ],
      [
       "L",
-      "0-3",
-      "Newcastle United"
+      "0-1",
+      "AC Milan"
      ],
      [
       "L",
-      "0-4",
-      "Brighton & Hove Albion"
+      "1-3",
+      "Fiorentina"
      ],
      [
       "D",
       "0-0",
-      "Brentford"
+      "Venezia"
      ],
      [
       "L",
-      "0-4",
-      "Chelsea"
+      "0-1",
+      "Torino"
      ]
     ]
    },
    "espn": {
-    "id": "401879185",
-    "league": "eng.1",
+    "id": "401874787",
+    "league": "ita.1",
     "teams": [
-     "359",
-     "373"
+     "114",
+     "2925"
     ],
     "us_tv": [
-     "Peacock"
+     "Paramount+"
     ]
    }
   },
@@ -7694,7 +7836,7 @@
    "home": "Liverpool",
    "away": "Coventry City",
    "score": 35,
-   "base": 32.3,
+   "base": 32.4,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -7717,8 +7859,8 @@
      "points": 7.5
     },
     "stakes": {
-     "value": 0.476,
-     "points": 9.5,
+     "value": 0.479,
+     "points": 9.6,
      "kind": "stakes_europe"
     },
     "entertainment": {
@@ -7960,149 +8102,6 @@
    }
   },
   {
-   "id": "fd-558463",
-   "competition": "Serie A",
-   "stage": "REGULAR_SEASON",
-   "kickoff_paris": "2027-01-07T20:45:00+01:00",
-   "day": "2027-01-07",
-   "home": "Napoli",
-   "away": "Cagliari",
-   "score": 35,
-   "base": 32.6,
-   "competition_bonus": 0,
-   "stage_bonus": 0,
-   "favourite_boost": 0,
-   "favourite": false,
-   "must_watch": false,
-   "recommended": false,
-   "story": "Napoli usually finish 3rd: under par · 1.8 goals per game lately · Evenly matched",
-   "story_sides": {
-    "home": [
-     "Usually finish 3rd: under par",
-     "2.0 goals per game lately"
-    ],
-    "away": [
-     "1.6 goals per game lately"
-    ],
-    "both": [
-     "Evenly matched"
-    ]
-   },
-   "breakdown": {
-    "form": {
-     "value": 0.233,
-     "points": 5.8
-    },
-    "stakes": {
-     "value": 0.421,
-     "points": 8.4,
-     "kind": "stakes_europe"
-    },
-    "entertainment": {
-     "value": 0.45,
-     "points": 6.8,
-     "kind": "entertainment",
-     "reason": "1.8 goals per game lately"
-    },
-    "rivalry": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "closeness": {
-     "value": 0.772,
-     "points": 3.9,
-     "kind": "closeness",
-     "reason": "Evenly matched"
-    },
-    "revenge": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "big_match": {
-     "value": 0.0,
-     "points": 0.0
-    },
-    "par": {
-     "value": 0.767,
-     "points": 7.7,
-     "kind": "par_under",
-     "reason": "Napoli usually finish 3rd: under par"
-    }
-   },
-   "tier1_rivalry": false,
-   "positions": {
-    "Napoli": 10,
-    "Cagliari": 13
-   },
-   "forms": {
-    "Napoli": [
-     [
-      "D",
-      "0-0",
-      "Sassuolo"
-     ],
-     [
-      "L",
-      "0-1",
-      "Lecce"
-     ],
-     [
-      "W",
-      "2-1",
-      "Club Brugge"
-     ],
-     [
-      "D",
-      "1-1",
-      "AC Milan"
-     ],
-     [
-      "D",
-      "2-2",
-      "Atalanta"
-     ]
-    ],
-    "Cagliari": [
-     [
-      "L",
-      "0-2",
-      "Como"
-     ],
-     [
-      "L",
-      "0-1",
-      "AC Milan"
-     ],
-     [
-      "L",
-      "1-3",
-      "Fiorentina"
-     ],
-     [
-      "D",
-      "0-0",
-      "Venezia"
-     ],
-     [
-      "L",
-      "0-1",
-      "Torino"
-     ]
-    ]
-   },
-   "espn": {
-    "id": "401874787",
-    "league": "ita.1",
-    "teams": [
-     "114",
-     "2925"
-    ],
-    "us_tv": [
-     "Paramount+"
-    ]
-   }
-  },
-  {
    "id": "fd-559591",
    "competition": "Ligue 1",
    "stage": "REGULAR_SEASON",
@@ -8245,8 +8244,8 @@
    "day": "2027-01-02",
    "home": "Torino",
    "away": "Venezia",
-   "score": 32,
-   "base": 29.8,
+   "score": 33,
+   "base": 30.1,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -8271,8 +8270,8 @@
      "points": 8.3
     },
     "stakes": {
-     "value": 0.421,
-     "points": 8.4,
+     "value": 0.424,
+     "points": 8.5,
      "kind": "stakes_relegation"
     },
     "entertainment": {
@@ -8286,8 +8285,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.747,
-     "points": 3.7,
+     "value": 0.779,
+     "points": 3.9,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -8306,7 +8305,7 @@
    },
    "tier1_rivalry": false,
    "positions": {
-    "Torino": 11,
+    "Torino": 12,
     "Venezia": 19
    },
    "forms": {
@@ -8386,7 +8385,7 @@
    "home": "Como",
    "away": "Lecce",
    "score": 32,
-   "base": 29.2,
+   "base": 29.3,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -8409,8 +8408,8 @@
      "points": 9.2
     },
     "stakes": {
-     "value": 0.421,
-     "points": 8.4,
+     "value": 0.424,
+     "points": 8.5,
      "kind": "stakes_relegation"
     },
     "entertainment": {
@@ -8522,7 +8521,7 @@
    "home": "Genoa",
    "away": "Monza",
    "score": 31,
-   "base": 28.7,
+   "base": 28.3,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -8563,8 +8562,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.724,
-     "points": 3.6,
+     "value": 0.755,
+     "points": 3.8,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -8577,15 +8576,14 @@
      "points": 0.0
     },
     "par": {
-     "value": 0.056,
-     "points": 0.6,
-     "kind": "par_over"
+     "value": 0.0,
+     "points": 0.0
     }
    },
    "tier1_rivalry": false,
    "positions": {
     "Genoa": 14,
-    "Monza": 12
+    "Monza": 13
    },
    "forms": {
     "Genoa": [
@@ -8803,7 +8801,7 @@
    "home": "Venezia",
    "away": "Roma",
    "score": 29,
-   "base": 26.3,
+   "base": 26.4,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
@@ -8826,8 +8824,8 @@
      "points": 7.5
     },
     "stakes": {
-     "value": 0.421,
-     "points": 8.4,
+     "value": 0.424,
+     "points": 8.5,
      "kind": "stakes_relegation"
     },
     "entertainment": {
@@ -9075,18 +9073,19 @@
    "day": "2027-01-02",
    "home": "Cagliari",
    "away": "Genoa",
-   "score": 20,
-   "base": 18.4,
+   "score": 23,
+   "base": 21.5,
    "competition_bonus": 0,
    "stage_bonus": 0,
    "favourite_boost": 0,
    "favourite": false,
    "must_watch": false,
    "recommended": false,
-   "story": "2.3 goals per game lately · Evenly matched",
+   "story": "2.3 goals per game lately · Cagliari usually finish 16th: punching above their weight · Evenly matched",
    "story_sides": {
     "home": [
-     "1.6 goals per game lately"
+     "1.6 goals per game lately",
+     "Usually finish 16th: punching above their weight"
     ],
     "away": [
      "3.0 goals per game lately"
@@ -9115,8 +9114,8 @@
      "points": 0.0
     },
     "closeness": {
-     "value": 0.888,
-     "points": 4.4,
+     "value": 0.825,
+     "points": 4.1,
      "kind": "closeness",
      "reason": "Evenly matched"
     },
@@ -9129,14 +9128,15 @@
      "points": 0.0
     },
     "par": {
-     "value": 0.125,
-     "points": 1.2,
-     "kind": "par_over"
+     "value": 0.458,
+     "points": 4.6,
+     "kind": "par_over",
+     "reason": "Cagliari usually finish 16th: punching above their weight"
     }
    },
    "tier1_rivalry": false,
    "positions": {
-    "Cagliari": 13,
+    "Cagliari": 11,
     "Genoa": 14
    },
    "forms": {
@@ -9213,96 +9213,96 @@
   "Conference League: 0 matches between 3 days ago and 10 days ahead"
  ],
  "crests": {
-  "Rayo Vallecano": "https://crests.football-data.org/87.png",
-  "Alavés": "https://crests.football-data.org/263.png",
-  "Valencia": "https://crests.football-data.org/95.png",
-  "Rennes": "https://crests.football-data.org/529.png",
-  "Borussia Dortmund": "https://crests.football-data.org/4.png",
-  "Napoli": "https://crests.football-data.org/113.png",
-  "Marítimo": "https://crests.football-data.org/5575.png",
-  "Chelsea": "https://crests.football-data.org/61.png",
-  "Elche": "https://crests.football-data.org/285.png",
-  "Atalanta": "https://crests.football-data.org/102.png",
-  "Strasbourg": "https://crests.football-data.org/576.png",
-  "Liverpool": "https://crests.football-data.org/64.png",
-  "Espanyol": "https://crests.football-data.org/80.png",
-  "Lille": "https://crests.football-data.org/521.png",
-  "Rio Ave": "https://crests.football-data.org/496.png",
-  "Le Mans": "https://crests.football-data.org/535.png",
-  "Mainz": "https://crests.football-data.org/15.png",
-  "Lens": "https://crests.football-data.org/546.png",
-  "Brest": "https://crests.football-data.org/512.png",
-  "Lorient": "https://crests.football-data.org/525.png",
-  "Sassuolo": "https://crests.football-data.org/471.png",
-  "Levante": "https://crests.football-data.org/88.png",
-  "Manchester United": "https://crests.football-data.org/66.png",
-  "Monza": "https://crests.football-data.org/5911.png",
-  "Parma": "https://crests.football-data.org/112.png",
-  "Fulham": "https://crests.football-data.org/63.png",
-  "Celta Vigo": "https://crests.football-data.org/558.png",
-  "Real Sociedad": "https://crests.football-data.org/92.png",
-  "Deportivo La Coruña": "https://crests.football-data.org/560.png",
-  "Málaga": "https://crests.football-data.org/84.png",
-  "Monaco": "https://crests.football-data.org/548.png",
-  "Frosinone": "https://crests.football-data.org/470.png",
-  "Lecce": "https://crests.football-data.org/5890.png",
-  "Bologna": "https://crests.football-data.org/103.png",
-  "Brentford": "https://crests.football-data.org/402.png",
-  "Troyes": "https://crests.football-data.org/531.png",
-  "Getafe": "https://crests.football-data.org/82.png",
-  "Coventry City": "https://crests.football-data.org/1076.png",
-  "Estoril Praia": "https://crests.football-data.org/582.png",
-  "Santa Clara": "https://crests.football-data.org/5530.png",
-  "Real Madrid": "https://crests.football-data.org/86.png",
-  "Nottingham Forest": "https://crests.football-data.org/351.png",
-  "Everton": "https://crests.football-data.org/62.png",
-  "Acad. Viseu": "https://crests.football-data.org/5527.png",
-  "Auxerre": "https://crests.football-data.org/519.png",
-  "Racing Santander": "https://crests.football-data.org/5335.png",
-  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
-  "Real Betis": "https://crests.football-data.org/90.png",
-  "Lazio": "https://crests.football-data.org/110.png",
-  "Aston Villa": "https://crests.football-data.org/58.png",
-  "Juventus": "https://crests.football-data.org/109.png",
-  "Moreirense": "https://crests.football-data.org/583.png",
-  "Villarreal": "https://crests.football-data.org/94.png",
-  "Crystal Palace": "https://crests.football-data.org/354.png",
-  "Inter": "https://crests.football-data.org/108.png",
-  "Le Havre": "https://crests.football-data.org/533.png",
-  "Fiorentina": "https://crests.football-data.org/99.png",
-  "Barcelona": "https://crests.football-data.org/81.png",
-  "Vitória SC": "https://crests.football-data.org/5543.png",
-  "FC Twente": "https://crests.football-data.org/666.png",
-  "Udinese": "https://crests.football-data.org/115.png",
-  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
   "AFC Bournemouth": "https://crests.football-data.org/bournemouth.png",
-  "Sunderland": "https://crests.football-data.org/71.png",
-  "Sporting CP": "https://crests.football-data.org/498.png",
-  "Atlético Madrid": "https://crests.football-data.org/78.png",
-  "Lyon": "https://crests.football-data.org/523.png",
-  "Sevilla": "https://crests.football-data.org/559.png",
-  "Como": "https://crests.football-data.org/7397.png",
-  "Newcastle United": "https://crests.football-data.org/67.png",
-  "Cagliari": "https://crests.football-data.org/104.png",
-  "Paris Saint-Germain": "https://crests.football-data.org/524.png",
-  "Roma": "https://crests.football-data.org/100.png",
-  "Hull City": "https://crests.football-data.org/322.png",
-  "Torino": "https://crests.football-data.org/586.png",
-  "Angers": "https://crests.football-data.org/532.png",
-  "Athletic Club": "https://crests.football-data.org/77.png",
-  "Leeds United": "https://crests.football-data.org/341.png",
   "Ipswich Town": "https://crests.football-data.org/349.png",
-  "Manchester City": "https://crests.football-data.org/65.png",
-  "Paris FC": "https://crests.football-data.org/1045.png",
-  "Venezia": "https://crests.football-data.org/454.png",
-  "Toulouse": "https://crests.football-data.org/511.png",
+  "Real Madrid": "https://crests.football-data.org/86.png",
+  "Rayo Vallecano": "https://crests.football-data.org/87.png",
+  "Frosinone": "https://crests.football-data.org/470.png",
+  "Mainz": "https://crests.football-data.org/15.png",
+  "Moreirense": "https://crests.football-data.org/583.png",
+  "Inter": "https://crests.football-data.org/108.png",
+  "Everton": "https://crests.football-data.org/62.png",
+  "Tottenham Hotspur": "https://crests.football-data.org/73.png",
+  "Rennes": "https://crests.football-data.org/529.png",
+  "Valencia": "https://crests.football-data.org/95.png",
+  "Chelsea": "https://crests.football-data.org/61.png",
+  "Napoli": "https://crests.football-data.org/113.png",
+  "Deportivo La Coruña": "https://crests.football-data.org/560.png",
+  "Estoril Praia": "https://crests.football-data.org/582.png",
+  "Leeds United": "https://crests.football-data.org/341.png",
   "Arsenal": "https://crests.football-data.org/57.png",
-  "Osasuna": "https://crests.football-data.org/79.png",
+  "Lecce": "https://crests.football-data.org/5890.png",
+  "Troyes": "https://crests.football-data.org/531.png",
+  "Sporting CP": "https://crests.football-data.org/498.png",
+  "Cagliari": "https://crests.football-data.org/104.png",
+  "Nottingham Forest": "https://crests.football-data.org/351.png",
+  "Lazio": "https://crests.football-data.org/110.png",
+  "Real Betis": "https://crests.football-data.org/90.png",
+  "Celta Vigo": "https://crests.football-data.org/558.png",
+  "Aston Villa": "https://crests.football-data.org/58.png",
+  "Roma": "https://crests.football-data.org/100.png",
+  "FC Twente": "https://crests.football-data.org/666.png",
+  "Lorient": "https://crests.football-data.org/525.png",
+  "Liverpool": "https://crests.football-data.org/64.png",
   "AC Milan": "https://crests.football-data.org/98.png",
-  "Nice": "https://crests.football-data.org/522.png",
+  "Torino": "https://crests.football-data.org/586.png",
+  "Parma": "https://crests.football-data.org/112.png",
+  "Lille": "https://crests.football-data.org/521.png",
+  "Venezia": "https://crests.football-data.org/454.png",
+  "Paris FC": "https://crests.football-data.org/1045.png",
+  "Villarreal": "https://crests.football-data.org/94.png",
+  "Auxerre": "https://crests.football-data.org/519.png",
+  "Barcelona": "https://crests.football-data.org/81.png",
+  "Monaco": "https://crests.football-data.org/548.png",
+  "Racing Santander": "https://crests.football-data.org/5335.png",
+  "Acad. Viseu": "https://crests.football-data.org/5527.png",
+  "Vitória SC": "https://crests.football-data.org/5543.png",
+  "Paris Saint-Germain": "https://crests.football-data.org/524.png",
+  "Lyon": "https://crests.football-data.org/523.png",
+  "Atlético Madrid": "https://crests.football-data.org/78.png",
+  "Angers": "https://crests.football-data.org/532.png",
+  "Le Havre": "https://crests.football-data.org/533.png",
+  "Bologna": "https://crests.football-data.org/103.png",
+  "Levante": "https://crests.football-data.org/88.png",
+  "Osasuna": "https://crests.football-data.org/79.png",
+  "Sassuolo": "https://crests.football-data.org/471.png",
+  "Espanyol": "https://crests.football-data.org/80.png",
+  "Crystal Palace": "https://crests.football-data.org/354.png",
+  "Brentford": "https://crests.football-data.org/402.png",
+  "Newcastle United": "https://crests.football-data.org/67.png",
+  "Rio Ave": "https://crests.football-data.org/496.png",
+  "Coventry City": "https://crests.football-data.org/1076.png",
+  "Sevilla": "https://crests.football-data.org/559.png",
+  "Manchester City": "https://crests.football-data.org/65.png",
   "Marseille": "https://crests.football-data.org/516.png",
   "Fortuna Sittard": "https://crests.football-data.org/1920.png",
-  "Genoa": "https://crests.football-data.org/107.png"
+  "Toulouse": "https://crests.football-data.org/511.png",
+  "Borussia Dortmund": "https://crests.football-data.org/4.png",
+  "Málaga": "https://crests.football-data.org/84.png",
+  "Getafe": "https://crests.football-data.org/82.png",
+  "Hull City": "https://crests.football-data.org/322.png",
+  "Athletic Club": "https://crests.football-data.org/77.png",
+  "Strasbourg": "https://crests.football-data.org/576.png",
+  "Juventus": "https://crests.football-data.org/109.png",
+  "Manchester United": "https://crests.football-data.org/66.png",
+  "Santa Clara": "https://crests.football-data.org/5530.png",
+  "Fulham": "https://crests.football-data.org/63.png",
+  "Udinese": "https://crests.football-data.org/115.png",
+  "Real Sociedad": "https://crests.football-data.org/92.png",
+  "Genoa": "https://crests.football-data.org/107.png",
+  "Como": "https://crests.football-data.org/7397.png",
+  "Atalanta": "https://crests.football-data.org/102.png",
+  "Brest": "https://crests.football-data.org/512.png",
+  "Fiorentina": "https://crests.football-data.org/99.png",
+  "Alavés": "https://crests.football-data.org/263.png",
+  "Elche": "https://crests.football-data.org/285.png",
+  "Nice": "https://crests.football-data.org/522.png",
+  "Brighton & Hove Albion": "https://crests.football-data.org/397.png",
+  "Lens": "https://crests.football-data.org/546.png",
+  "Le Mans": "https://crests.football-data.org/535.png",
+  "Monza": "https://crests.football-data.org/5911.png",
+  "Marítimo": "https://crests.football-data.org/5575.png",
+  "Sunderland": "https://crests.football-data.org/71.png"
  },
  "styles": {
   "AC Milan": {
